@@ -1,30 +1,42 @@
 import { motion } from "framer-motion";
 import { ArrowRight, CheckCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import shellLogo from "@/assets/partners/shell.png";
+import swissportLogo from "@/assets/partners/swissport.png";
+import gateGourmetLogo from "@/assets/partners/gate-gourmet.svg";
+import petronasLogo from "@/assets/partners/petronas.webp";
+import aramcoLogo from "@/assets/partners/aramco.jpeg";
+import ortegaLogo from "@/assets/partners/ortega-family.jpg";
 
 const partners = [
   {
     name: "Shell",
+    logo: shellLogo,
     description: "Exclusive fuel station licensee across Saudi Arabia. 500 stations planned.",
   },
   {
     name: "Swissport",
+    logo: swissportLogo,
     description: "51% JV partner, ground handling at 5 major airports.",
   },
   {
     name: "Gate Gourmet",
+    logo: gateGourmetLogo,
     description: "In-flight catering JV, Jeddah facility operational 2024.",
   },
   {
     name: "PETRONAS",
+    logo: petronasLogo,
     description: "Technical partner, aviation fueling services at KKIA.",
   },
   {
     name: "Aramco",
+    logo: aramcoLogo,
     description: "Strategic co-investor in Aramco PPP residential projects.",
   },
   {
     name: "Ortega Family",
+    logo: ortegaLogo,
     description: "Real estate co-investor, international assets.",
   },
 ];
@@ -84,30 +96,12 @@ export function GlobalPartnerships() {
               className="group p-8 bg-secondary/50 rounded-2xl hover:bg-secondary transition-all duration-300 hover:shadow-card border border-transparent hover:border-accent/20"
             >
               <div className="flex items-center gap-4 mb-4">
-                <div className="w-20 h-20 bg-white rounded-xl flex items-center justify-center shadow-sm border border-border/50 p-3">
-                  {partner.name === "Shell" && (
-                    <svg viewBox="0 0 100 100" className="w-full h-full">
-                      <path fill="#DD1D21" d="M50 5L10 85h80L50 5zm0 15l25 50H25l25-50z"/>
-                      <path fill="#FBCE07" d="M50 20l25 50H25l25-50z"/>
-                    </svg>
-                  )}
-                  {partner.name === "Swissport" && (
-                    <span className="font-bold text-primary text-sm tracking-tight">SWISSPORT</span>
-                  )}
-                  {partner.name === "Gate Gourmet" && (
-                    <span className="font-bold text-primary text-xs tracking-tight text-center leading-tight">GATE<br/>GOURMET</span>
-                  )}
-                  {partner.name === "PETRONAS" && (
-                    <svg viewBox="0 0 100 60" className="w-full h-full">
-                      <text x="50" y="35" textAnchor="middle" className="fill-[#00A19C] font-bold text-xs">PETRONAS</text>
-                    </svg>
-                  )}
-                  {partner.name === "Aramco" && (
-                    <span className="font-bold text-[#00843D] text-sm tracking-tight">aramco</span>
-                  )}
-                  {partner.name === "Ortega Family" && (
-                    <span className="font-bold text-primary text-xs tracking-tight text-center">ORTEGA<br/>FAMILY</span>
-                  )}
+                <div className="w-20 h-20 bg-white rounded-xl flex items-center justify-center shadow-sm border border-border/50 p-2">
+                  <img 
+                    src={partner.logo} 
+                    alt={partner.name} 
+                    className="w-full h-full object-contain"
+                  />
                 </div>
                 <h3 className="font-display text-xl font-semibold text-foreground">
                   {partner.name}
