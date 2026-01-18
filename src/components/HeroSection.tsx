@@ -2,11 +2,11 @@ import { motion } from "framer-motion";
 import { ArrowRight, Building2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/hero-image.jpg";
-import shellLogo from "@/assets/partners/shell.png";
+import shellLogo from "@/assets/partners/shell-new.png";
 import swissportLogo from "@/assets/partners/swissport.png";
 import gateGourmetLogo from "@/assets/partners/gate-gourmet.svg";
-import petronasLogo from "@/assets/partners/petronas.webp";
-import aramcoLogo from "@/assets/partners/aramco.jpeg";
+import petronasLogo from "@/assets/partners/petronas.png";
+import aramcoLogo from "@/assets/partners/aramco.png";
 
 const proofAnchors = [
   { value: "47", label: "Years", sublabel: "Of Operations Since 1975" },
