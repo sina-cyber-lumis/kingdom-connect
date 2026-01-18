@@ -2,6 +2,11 @@ import { motion } from "framer-motion";
 import { ArrowRight, Building2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/hero-image.jpg";
+import shellLogo from "@/assets/partners/shell.png";
+import swissportLogo from "@/assets/partners/swissport.png";
+import gateGourmetLogo from "@/assets/partners/gate-gourmet.svg";
+import petronasLogo from "@/assets/partners/petronas.webp";
+import aramcoLogo from "@/assets/partners/aramco.jpeg";
 
 const proofAnchors = [
   { value: "47", label: "Years", sublabel: "Of Operations Since 1975" },
@@ -112,20 +117,12 @@ export function HeroSection() {
           transition={{ duration: 0.8, delay: 0.6 }}
           className="mt-12 pt-8 border-t border-primary-foreground/10"
         >
-          <div className="flex flex-wrap gap-8 md:gap-14 items-center justify-start">
-            {/* Shell Logo */}
-            <svg className="h-8 md:h-10 w-auto opacity-60 grayscale brightness-200" viewBox="0 0 100 100" fill="currentColor">
-              <path className="fill-white" d="M50 5C25.1 5 5 25.1 5 50s20.1 45 45 45 45-20.1 45-45S74.9 5 50 5zm0 80c-19.3 0-35-15.7-35-35s15.7-35 35-35 35 15.7 35 35-15.7 35-35 35z"/>
-              <path className="fill-white" d="M50 20c-16.5 0-30 13.5-30 30s13.5 30 30 30 30-13.5 30-30-13.5-30-30-30zm0 50c-11 0-20-9-20-20s9-20 20-20 20 9 20 20-9 20-20 20z"/>
-            </svg>
-            {/* Swissport Text Logo */}
-            <span className="text-white/60 font-bold text-lg md:text-xl tracking-wider">SWISSPORT</span>
-            {/* Gate Gourmet Text Logo */}
-            <span className="text-white/60 font-bold text-lg md:text-xl tracking-wider">GATE GOURMET</span>
-            {/* PETRONAS Text Logo */}
-            <span className="text-white/60 font-bold text-lg md:text-xl tracking-wider">PETRONAS</span>
-            {/* Aramco Text Logo */}
-            <span className="text-white/60 font-bold text-lg md:text-xl tracking-wider">ARAMCO</span>
+          <div className="flex flex-wrap gap-8 md:gap-12 items-center justify-start">
+            <img src={shellLogo} alt="Shell" className="h-10 md:h-12 w-auto grayscale brightness-200 opacity-70" />
+            <img src={swissportLogo} alt="Swissport" className="h-8 md:h-10 w-auto grayscale brightness-200 opacity-70" />
+            <img src={gateGourmetLogo} alt="Gate Gourmet" className="h-6 md:h-8 w-auto grayscale brightness-200 opacity-70" />
+            <img src={petronasLogo} alt="PETRONAS" className="h-10 md:h-12 w-auto grayscale brightness-200 opacity-70" />
+            <img src={aramcoLogo} alt="Aramco" className="h-8 md:h-10 w-auto grayscale brightness-200 opacity-70" />
           </div>
         </motion.div>
       </div>
