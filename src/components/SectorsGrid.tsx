@@ -9,6 +9,7 @@ const sectors = [
     metrics: ["3,500+ Professionals", "40+ Years Experience", "ISO 9001 & 45001 Certified"],
     subsidiaries: ["Arabian Castles (ACGC)", "Four Corners International"],
     color: "from-blue-600 to-blue-800",
+    image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80",
   },
   {
     icon: Handshake,
@@ -16,6 +17,7 @@ const sectors = [
     metrics: ["SAR 2.75B+ Delivered", "10%+ IRR Hurdle Rate", "Aramco Projects Under Operation"],
     subsidiaries: ["East-West Pipeline Project", "Haradh & Wudayhi Compounds", "Abu Ali Residential"],
     color: "from-emerald-600 to-emerald-800",
+    image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80",
   },
   {
     icon: Plane,
@@ -23,6 +25,7 @@ const sectors = [
     metrics: ["5 Major Airports", "51% Swissport Partnership", "Gate Gourmet Jeddah Operational"],
     subsidiaries: ["Swissport Saudi Arabia", "Gate Gourmet AlSaudia", "United Fuel Company", "PrivatAir Saudi Arabia"],
     color: "from-sky-600 to-sky-800",
+    image: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80",
   },
   {
     icon: Zap,
@@ -30,6 +33,7 @@ const sectors = [
     metrics: ["500 Shell Stations Planned", "20+ Years Technology Services", "PETRONAS Partnership"],
     subsidiaries: ["Wafi Energy (Shell Licensee)", "SNC (Systems Integration)", "Hakeem Care (Health Tech)", "ATTS (Power & Water)"],
     color: "from-amber-600 to-amber-800",
+    image: "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800&q=80",
   },
   {
     icon: Home,
@@ -37,6 +41,7 @@ const sectors = [
     metrics: ["90% Yield-Generating Assets", "785 Rooms (M Hotel Makkah)", "952 Units (Sarah Village)"],
     subsidiaries: ["M Hotel by Millennium", "Sarah Village Compound", "Bulgari Hotel Paris", "Commercial Developments"],
     color: "from-rose-600 to-rose-800",
+    image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80",
   },
   {
     icon: Heart,
@@ -44,6 +49,7 @@ const sectors = [
     metrics: ["35+ Doctors, 3,000+ Patients", "24 Daily Surgeries (MRC Cure)", "8 Labs + 12 Centers Planned"],
     subsidiaries: ["European Medical Center", "Al-Manar Medical Center", "MRC Cure", "Deef Pharmaceutical", "Swiss Lab"],
     color: "from-violet-600 to-violet-800",
+    image: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&q=80",
   },
 ];
 
@@ -93,17 +99,25 @@ export function SectorsGrid() {
               transition={{ delay: index * 0.1 }}
               className="group bg-card rounded-2xl overflow-hidden shadow-card hover:shadow-elevated transition-all duration-500"
             >
-              {/* Header with gradient */}
-              <div className={`p-6 bg-gradient-to-br ${sector.color}`}>
-                <div className="flex items-start justify-between">
-                  <div className="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center backdrop-blur-sm">
-                    <sector.icon className="w-6 h-6 text-white" />
+              {/* Header with gradient and image */}
+              <div className={`relative h-48 overflow-hidden`}>
+                <img 
+                  src={sector.image} 
+                  alt={sector.title}
+                  className="w-full h-full object-cover"
+                />
+                <div className={`absolute inset-0 bg-gradient-to-br ${sector.color} opacity-80`} />
+                <div className="absolute inset-0 p-6 flex flex-col justify-between">
+                  <div className="flex items-start justify-between">
+                    <div className="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center backdrop-blur-sm">
+                      <sector.icon className="w-6 h-6 text-white" />
+                    </div>
+                    <ArrowRight className="w-5 h-5 text-white/60 group-hover:text-white group-hover:translate-x-1 transition-all" />
                   </div>
-                  <ArrowRight className="w-5 h-5 text-white/60 group-hover:text-white group-hover:translate-x-1 transition-all" />
+                  <h3 className="font-display text-xl font-bold text-white">
+                    {sector.title}
+                  </h3>
                 </div>
-                <h3 className="font-display text-xl font-bold text-white mt-4">
-                  {sector.title}
-                </h3>
               </div>
 
               {/* Content */}

@@ -10,13 +10,6 @@ const proofAnchors = [
   { value: "5", label: "Global", sublabel: "Fortune 500 Partners" },
 ];
 
-const partnerLogos = [
-  "Shell",
-  "Swissport",
-  "Gate Gourmet",
-  "PETRONAS",
-  "Aramco",
-];
 
 export function HeroSection() {
   return (
@@ -83,7 +76,7 @@ export function HeroSection() {
             <Button
               size="lg"
               variant="outline"
-              className="border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10 px-8 py-6 text-lg"
+              className="border-foreground bg-white text-foreground hover:bg-foreground hover:text-white px-8 py-6 text-lg font-semibold"
             >
               Partner With Us
             </Button>
@@ -112,27 +105,27 @@ export function HeroSection() {
           ))}
         </motion.div>
 
-        {/* Partner Logos */}
+        {/* Partner Logos - Monochrome */}
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.8, delay: 0.6 }}
           className="mt-12 pt-8 border-t border-primary-foreground/10"
         >
-          <p className="text-xs uppercase tracking-wider text-primary-foreground/50 mb-6">
-            Trusted by global leaders
-          </p>
-          <div className="flex flex-wrap gap-6 md:gap-12 items-center">
-            {partnerLogos.map((logo, index) => (
-              <div
-                key={index}
-                className="px-4 py-2 bg-primary-foreground/10 rounded-lg backdrop-blur-sm"
-              >
-                <span className="text-primary-foreground/80 font-semibold text-sm md:text-base">
-                  {logo}
-                </span>
-              </div>
-            ))}
+          <div className="flex flex-wrap gap-8 md:gap-14 items-center justify-start">
+            {/* Shell Logo */}
+            <svg className="h-8 md:h-10 w-auto opacity-60 grayscale brightness-200" viewBox="0 0 100 100" fill="currentColor">
+              <path className="fill-white" d="M50 5C25.1 5 5 25.1 5 50s20.1 45 45 45 45-20.1 45-45S74.9 5 50 5zm0 80c-19.3 0-35-15.7-35-35s15.7-35 35-35 35 15.7 35 35-15.7 35-35 35z"/>
+              <path className="fill-white" d="M50 20c-16.5 0-30 13.5-30 30s13.5 30 30 30 30-13.5 30-30-13.5-30-30-30zm0 50c-11 0-20-9-20-20s9-20 20-20 20 9 20 20-9 20-20 20z"/>
+            </svg>
+            {/* Swissport Text Logo */}
+            <span className="text-white/60 font-bold text-lg md:text-xl tracking-wider">SWISSPORT</span>
+            {/* Gate Gourmet Text Logo */}
+            <span className="text-white/60 font-bold text-lg md:text-xl tracking-wider">GATE GOURMET</span>
+            {/* PETRONAS Text Logo */}
+            <span className="text-white/60 font-bold text-lg md:text-xl tracking-wider">PETRONAS</span>
+            {/* Aramco Text Logo */}
+            <span className="text-white/60 font-bold text-lg md:text-xl tracking-wider">ARAMCO</span>
           </div>
         </motion.div>
       </div>
