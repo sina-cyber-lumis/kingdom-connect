@@ -69,7 +69,7 @@ export function FinalCTA() {
               </p>
               <Button
                 variant="outline"
-                className="w-full border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10"
+                className="w-full border-primary-foreground/30 text-black hover:bg-primary-foreground/10"
               >
                 Download PDF
                 <ArrowRight className="ml-2 w-4 h-4" />
