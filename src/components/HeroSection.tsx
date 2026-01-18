@@ -118,11 +118,11 @@ export function HeroSection() {
           className="mt-12 pt-8 border-t border-primary-foreground/10"
         >
           <div className="flex flex-wrap gap-8 md:gap-12 items-center justify-start">
-            <img src={shellLogo} alt="Shell" className="h-10 md:h-12 w-auto grayscale brightness-200 opacity-70" />
-            <img src={swissportLogo} alt="Swissport" className="h-8 md:h-10 w-auto grayscale brightness-200 opacity-70" />
-            <img src={gateGourmetLogo} alt="Gate Gourmet" className="h-6 md:h-8 w-auto grayscale brightness-200 opacity-70" />
-            <img src={petronasLogo} alt="PETRONAS" className="h-10 md:h-12 w-auto grayscale brightness-200 opacity-70" />
-            <img src={aramcoLogo} alt="Aramco" className="h-8 md:h-10 w-auto grayscale brightness-200 opacity-70" />
+            <img src={shellLogo} alt="Shell" className="h-10 md:h-12 w-auto grayscale invert brightness-0 invert opacity-60" />
+            <img src={swissportLogo} alt="Swissport" className="h-8 md:h-10 w-auto grayscale invert brightness-0 invert opacity-60" />
+            <img src={gateGourmetLogo} alt="Gate Gourmet" className="h-6 md:h-8 w-auto grayscale invert brightness-0 invert opacity-60" />
+            <img src={petronasLogo} alt="PETRONAS" className="h-10 md:h-12 w-auto grayscale invert brightness-0 invert opacity-60" />
+            <img src={aramcoLogo} alt="Aramco" className="h-8 md:h-10 w-auto grayscale invert brightness-0 invert opacity-60" />
           </div>
         </motion.div>
       </div>
