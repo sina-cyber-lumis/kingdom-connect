@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { ArrowRight, Building2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import heroImage from "@/assets/hero-riyadh.jpg";
+import heroImage from "@/assets/hero-riyadh.avif";
 import shellLogoColor from "@/assets/partners/shell-new.png";
 import shellLogoWhite from "@/assets/partners/shell-white.png";
 import swissportLogo from "@/assets/partners/swissport.png";
