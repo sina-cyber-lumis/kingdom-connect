@@ -5,6 +5,9 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
+import Heritage from "./pages/about/Heritage";
+import Governance from "./pages/about/Governance";
+import Vision2030Partnership from "./pages/about/Vision2030Partnership";
 
 const queryClient = new QueryClient();
 
@@ -16,6 +19,9 @@ const App = () => (
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Index />} />
+          <Route path="/about/heritage" element={<Heritage />} />
+          <Route path="/about/governance" element={<Governance />} />
+          <Route path="/about/vision-2030" element={<Vision2030Partnership />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
