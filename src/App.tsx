@@ -8,6 +8,9 @@ import NotFound from "./pages/NotFound";
 import Heritage from "./pages/about/Heritage";
 import Governance from "./pages/about/Governance";
 import Vision2030Partnership from "./pages/about/Vision2030Partnership";
+import Infrastructure from "./pages/sectors/Infrastructure";
+import PPP from "./pages/sectors/PPP";
+import Aviation from "./pages/sectors/Aviation";
 
 const queryClient = new QueryClient();
 
@@ -22,6 +25,9 @@ const App = () => (
           <Route path="/about/heritage" element={<Heritage />} />
           <Route path="/about/governance" element={<Governance />} />
           <Route path="/about/vision-2030" element={<Vision2030Partnership />} />
+          <Route path="/sectors/infrastructure" element={<Infrastructure />} />
+          <Route path="/sectors/ppp" element={<PPP />} />
+          <Route path="/sectors/aviation" element={<Aviation />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
