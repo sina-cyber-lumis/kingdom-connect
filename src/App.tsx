@@ -12,6 +12,7 @@ import Infrastructure from "./pages/sectors/Infrastructure";
 import PPP from "./pages/sectors/PPP";
 import Aviation from "./pages/sectors/Aviation";
 import EnergyTechnology from "./pages/sectors/EnergyTechnology";
+import RealEstate from "./pages/sectors/RealEstate";
 
 const queryClient = new QueryClient();
 
@@ -30,6 +31,7 @@ const App = () => (
           <Route path="/sectors/ppp" element={<PPP />} />
           <Route path="/sectors/aviation" element={<Aviation />} />
           <Route path="/sectors/energy-technology" element={<EnergyTechnology />} />
+          <Route path="/sectors/real-estate" element={<RealEstate />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
