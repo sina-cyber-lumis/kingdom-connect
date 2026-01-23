@@ -8,6 +8,7 @@ import NotFound from "./pages/NotFound";
 import Heritage from "./pages/about/Heritage";
 import Governance from "./pages/about/Governance";
 import Vision2030Partnership from "./pages/about/Vision2030Partnership";
+import Sectors from "./pages/Sectors";
 import Infrastructure from "./pages/sectors/Infrastructure";
 import PPP from "./pages/sectors/PPP";
 import Aviation from "./pages/sectors/Aviation";
@@ -28,6 +29,7 @@ const App = () => (
           <Route path="/about/heritage" element={<Heritage />} />
           <Route path="/about/governance" element={<Governance />} />
           <Route path="/about/vision-2030" element={<Vision2030Partnership />} />
+          <Route path="/sectors" element={<Sectors />} />
           <Route path="/sectors/infrastructure" element={<Infrastructure />} />
           <Route path="/sectors/ppp" element={<PPP />} />
           <Route path="/sectors/aviation" element={<Aviation />} />
