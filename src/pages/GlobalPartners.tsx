@@ -10,6 +10,7 @@ import { Footer } from "@/components/Footer";
 
 // Import partner logos
 import shellLogo from "@/assets/partners/shell.png";
+import shellWhiteLogo from "@/assets/partners/shell-white-hero.png";
 import swissportLogo from "@/assets/partners/swissport.png";
 import gateGourmetLogo from "@/assets/partners/gate-gourmet.svg";
 import petronasLogo from "@/assets/partners/petronas.png";
@@ -24,7 +25,7 @@ const proofAnchors = [
 ];
 
 const partnerLogos = [
-  { name: "Shell", logo: shellLogo },
+  { name: "Shell", logo: shellWhiteLogo },
   { name: "Swissport", logo: swissportLogo },
   { name: "Gate Gourmet", logo: gateGourmetLogo },
   { name: "PETRONAS", logo: petronasLogo },
