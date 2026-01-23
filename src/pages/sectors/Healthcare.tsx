@@ -873,10 +873,10 @@ const Healthcare = () => {
               Asyad's healthcare portfolio is built on a simple conviction: healthcare should be accessible, high-quality, and patient-centered. Less talk. More delivery.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" variant="secondary" className="text-black font-semibold">
+              <Button size="lg" className="bg-accent hover:bg-accent/90 text-black font-semibold">
                 Discuss Healthcare Opportunities
               </Button>
-              <Button size="lg" variant="outline" className="border-primary-foreground/30 text-black hover:bg-primary-foreground/10">
+              <Button size="lg" variant="outline" className="border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10">
                 Download Healthcare Portfolio Overview
               </Button>
             </div>

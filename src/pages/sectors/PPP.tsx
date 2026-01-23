@@ -113,7 +113,7 @@ export default function PPP() {
             animate={{ opacity: 1, y: 0 }}
             className="text-accent font-semibold tracking-wider uppercase text-sm mb-4"
           >
-            Sector 2
+            Public-Private Partnerships
           </motion.p>
           <motion.h1
             initial={{ opacity: 0, y: 30 }}

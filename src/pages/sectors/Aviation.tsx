@@ -97,7 +97,7 @@ export default function Aviation() {
             animate={{ opacity: 1, y: 0 }}
             className="text-accent font-semibold tracking-wider uppercase text-sm mb-4"
           >
-            Sector 3
+            Aviation Support Services
           </motion.p>
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
