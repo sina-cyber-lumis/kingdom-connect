@@ -111,7 +111,7 @@ export function Header() {
 
                 <NavigationMenuItem>
                   <a
-                    href="#partnerships"
+                    href="/partners"
                     className={`px-4 py-2 text-sm font-medium transition-colors ${
                       isScrolled ? "text-foreground hover:text-accent" : "text-primary-foreground hover:text-accent-light"
                     }`}
