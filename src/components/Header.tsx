@@ -12,18 +12,18 @@ import {
 } from "@/components/ui/navigation-menu";
 
 const sectors = [
-  { name: "Infrastructure & Facility Management", href: "#sectors" },
-  { name: "Public-Private Partnerships", href: "#sectors" },
-  { name: "Aviation Support Services", href: "#sectors" },
-  { name: "Energy & Technology", href: "#sectors" },
-  { name: "Real Estate & Hospitality", href: "#sectors" },
-  { name: "Healthcare & Pharmaceutical", href: "#sectors" },
+  { name: "Infrastructure & Facility Management", href: "/sectors/infrastructure" },
+  { name: "Public-Private Partnerships", href: "/sectors/ppp" },
+  { name: "Aviation Support Services", href: "/sectors/aviation" },
+  { name: "Energy & Technology", href: "/sectors/energy-technology" },
+  { name: "Real Estate & Hospitality", href: "/sectors/real-estate" },
+  { name: "Healthcare & Pharmaceutical", href: "/sectors/healthcare" },
 ];
 
 const aboutLinks = [
-  { name: "Our Heritage", href: "#about" },
-  { name: "Governance & Private Equity", href: "#about" },
-  { name: "Vision 2030 Partnership", href: "#vision" },
+  { name: "Our Heritage", href: "/about/heritage" },
+  { name: "Governance & Private Equity", href: "/about/governance" },
+  { name: "Vision 2030 Partnership", href: "/about/vision-2030" },
 ];
 
 export function Header() {
@@ -66,12 +66,12 @@ export function Header() {
                     About
                   </NavigationMenuTrigger>
                   <NavigationMenuContent>
-                    <ul className="grid w-[300px] gap-2 p-4">
+                    <ul className="grid w-[300px] gap-2 p-4 bg-background">
                       {aboutLinks.map((link) => (
                         <li key={link.name}>
                           <a
                             href={link.href}
-                            className="block px-4 py-2 text-sm rounded-md hover:bg-secondary transition-colors"
+                            className="block px-4 py-2 text-sm rounded-md hover:bg-secondary transition-colors text-foreground"
                           >
                             {link.name}
                           </a>
@@ -83,15 +83,23 @@ export function Header() {
 
                 <NavigationMenuItem>
                   <NavigationMenuTrigger className={`bg-transparent ${isScrolled ? "text-foreground" : "text-primary-foreground"} hover:bg-accent/10`}>
-                    Sectors
+                    <a href="/sectors" className="hover:text-accent transition-colors">Sectors</a>
                   </NavigationMenuTrigger>
                   <NavigationMenuContent>
-                    <ul className="grid w-[400px] gap-2 p-4 md:grid-cols-2">
+                    <ul className="grid w-[400px] gap-2 p-4 md:grid-cols-2 bg-background">
+                      <li className="col-span-2 border-b border-border pb-2 mb-2">
+                        <a
+                          href="/sectors"
+                          className="block px-4 py-2 text-sm font-semibold rounded-md hover:bg-secondary transition-colors text-foreground"
+                        >
+                          View All Sectors →
+                        </a>
+                      </li>
                       {sectors.map((sector) => (
                         <li key={sector.name}>
                           <a
                             href={sector.href}
-                            className="block px-4 py-2 text-sm rounded-md hover:bg-secondary transition-colors"
+                            className="block px-4 py-2 text-sm rounded-md hover:bg-secondary transition-colors text-foreground"
                           >
                             {sector.name}
                           </a>
