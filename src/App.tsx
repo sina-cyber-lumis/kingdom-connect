@@ -16,6 +16,9 @@ import Aviation from "./pages/sectors/Aviation";
 import EnergyTechnology from "./pages/sectors/EnergyTechnology";
 import RealEstate from "./pages/sectors/RealEstate";
 import Healthcare from "./pages/sectors/Healthcare";
+import StrategicApproach from "./pages/approach/StrategicApproach";
+import InvestmentMethodology from "./pages/approach/InvestmentMethodology";
+import FinancingSupport from "./pages/approach/FinancingSupport";
 
 const queryClient = new QueryClient();
 
@@ -38,6 +41,9 @@ const App = () => (
           <Route path="/sectors/energy-technology" element={<EnergyTechnology />} />
           <Route path="/sectors/real-estate" element={<RealEstate />} />
           <Route path="/sectors/healthcare" element={<Healthcare />} />
+          <Route path="/approach" element={<StrategicApproach />} />
+          <Route path="/approach/investment-methodology" element={<InvestmentMethodology />} />
+          <Route path="/approach/financing-support" element={<FinancingSupport />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>

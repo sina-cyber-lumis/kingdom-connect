@@ -26,6 +26,11 @@ const aboutLinks = [
   { name: "Vision 2030 Partnership", href: "/about/vision-2030" },
 ];
 
+const approachLinks = [
+  { name: "Investment Methodology", href: "/approach/investment-methodology" },
+  { name: "Financing & Business Support", href: "/approach/financing-support" },
+];
+
 export function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -68,6 +73,34 @@ export function Header() {
                   <NavigationMenuContent>
                     <ul className="grid w-[300px] gap-2 p-4 bg-background">
                       {aboutLinks.map((link) => (
+                        <li key={link.name}>
+                          <a
+                            href={link.href}
+                            className="block px-4 py-2 text-sm rounded-md hover:bg-secondary transition-colors text-foreground"
+                          >
+                            {link.name}
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </NavigationMenuContent>
+                </NavigationMenuItem>
+
+                <NavigationMenuItem>
+                  <NavigationMenuTrigger className={`bg-transparent ${isScrolled ? "text-foreground" : "text-primary-foreground"} hover:bg-accent/10`}>
+                    <a href="/approach" className="hover:text-accent transition-colors">Strategic Approach</a>
+                  </NavigationMenuTrigger>
+                  <NavigationMenuContent>
+                    <ul className="grid w-[300px] gap-2 p-4 bg-background">
+                      <li className="border-b border-border pb-2 mb-2">
+                        <a
+                          href="/approach"
+                          className="block px-4 py-2 text-sm font-semibold rounded-md hover:bg-secondary transition-colors text-foreground"
+                        >
+                          Overview →
+                        </a>
+                      </li>
+                      {approachLinks.map((link) => (
                         <li key={link.name}>
                           <a
                             href={link.href}
@@ -170,6 +203,26 @@ export function Header() {
               <div className="space-y-2">
                 <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">About</p>
                 {aboutLinks.map((link) => (
+                  <a
+                    key={link.name}
+                    href={link.href}
+                    className="block py-2 text-foreground hover:text-accent"
+                    onClick={() => setIsMobileMenuOpen(false)}
+                  >
+                    {link.name}
+                  </a>
+                ))}
+              </div>
+              <div className="space-y-2 pt-4 border-t border-border">
+                <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">Strategic Approach</p>
+                <a
+                  href="/approach"
+                  className="block py-2 text-foreground hover:text-accent font-medium"
+                  onClick={() => setIsMobileMenuOpen(false)}
+                >
+                  Overview
+                </a>
+                {approachLinks.map((link) => (
                   <a
                     key={link.name}
                     href={link.href}
