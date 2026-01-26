@@ -199,11 +199,7 @@ export default function InvestmentMethodology() {
               transition={{ duration: 0.6 }}
               className="max-w-4xl"
             >
-              <a href="/approach" className="inline-flex items-center gap-2 text-accent-light hover:text-accent transition-colors mb-6">
-                ← Back to Strategic Approach
-              </a>
-              
-              <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/20 text-accent-light text-sm font-medium mb-6 ml-4">
+              <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/20 text-accent-light text-sm font-medium mb-6">
                 <TrendingUp className="w-4 h-4" />
                 Investment Methodology
               </span>
