@@ -166,14 +166,16 @@ export function Header() {
               </NavigationMenuList>
             </NavigationMenu>
 
-            <Button
-              variant="outline"
-              className={`border-accent text-accent hover:bg-accent hover:text-accent-foreground transition-all ${
-                !isScrolled && "border-accent-light text-accent-light"
-              }`}
-            >
-              Contact Us
-            </Button>
+            <a href="/contact">
+              <Button
+                variant="outline"
+                className={`border-accent text-accent hover:bg-accent hover:text-accent-foreground transition-all ${
+                  !isScrolled && "border-accent-light text-accent-light"
+                }`}
+              >
+                Contact Us
+              </Button>
+            </a>
           </nav>
 
           {/* Mobile Menu Button */}
@@ -247,9 +249,11 @@ export function Header() {
                 ))}
               </div>
               <div className="pt-4 border-t border-border">
-                <Button className="w-full bg-accent hover:bg-accent-dark text-accent-foreground">
-                  Contact Us
-                </Button>
+                <a href="/contact" onClick={() => setIsMobileMenuOpen(false)}>
+                  <Button className="w-full bg-accent hover:bg-accent-dark text-accent-foreground">
+                    Contact Us
+                  </Button>
+                </a>
               </div>
             </nav>
           </motion.div>

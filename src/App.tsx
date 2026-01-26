@@ -19,6 +19,7 @@ import Healthcare from "./pages/sectors/Healthcare";
 import StrategicApproach from "./pages/approach/StrategicApproach";
 import InvestmentMethodology from "./pages/approach/InvestmentMethodology";
 import FinancingSupport from "./pages/approach/FinancingSupport";
+import Contact from "./pages/Contact";
 
 const queryClient = new QueryClient();
 
@@ -44,6 +45,7 @@ const App = () => (
           <Route path="/approach" element={<StrategicApproach />} />
           <Route path="/approach/investment-methodology" element={<InvestmentMethodology />} />
           <Route path="/approach/financing-support" element={<FinancingSupport />} />
+          <Route path="/contact" element={<Contact />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
