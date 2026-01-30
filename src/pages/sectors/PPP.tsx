@@ -501,7 +501,7 @@ export default function PPP() {
       </section>
 
       {/* CTA Section */}
-      <section className="section-padding bg-primary text-primary-foreground">
+      <section className="section-padding bg-black text-primary-foreground">
         <div className="container-elegant text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
