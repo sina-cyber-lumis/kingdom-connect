@@ -370,7 +370,7 @@ export default function GlobalPartners() {
       </section>
 
       {/* Why Global Leaders Partner With Asyad */}
-      <section className="section-padding bg-background">
+      <section className="py-12 lg:py-16 bg-background">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -433,7 +433,7 @@ export default function GlobalPartners() {
       </section>
 
       {/* Partner 1: Shell */}
-      <section className="section-padding bg-secondary/30">
+      <section className="py-12 lg:py-16 bg-secondary/30">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -515,7 +515,7 @@ export default function GlobalPartners() {
       </section>
 
       {/* Partner 2: Swissport */}
-      <section className="section-padding bg-background">
+      <section className="py-12 lg:py-16 bg-background">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -597,7 +597,7 @@ export default function GlobalPartners() {
       </section>
 
       {/* Partner 3: Gate Gourmet */}
-      <section className="section-padding bg-secondary/30">
+      <section className="py-12 lg:py-16 bg-secondary/30">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -679,7 +679,7 @@ export default function GlobalPartners() {
       </section>
 
       {/* Partner 4: PETRONAS */}
-      <section className="section-padding bg-background">
+      <section className="py-12 lg:py-16 bg-background">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -760,7 +760,7 @@ export default function GlobalPartners() {
       </section>
 
       {/* Partner 5: Wisayah (Aramco) */}
-      <section className="section-padding bg-secondary/30">
+      <section className="py-12 lg:py-16 bg-secondary/30">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -847,7 +847,7 @@ export default function GlobalPartners() {
       </section>
 
       {/* Partner 6: Ortega Family */}
-      <section className="section-padding bg-background">
+      <section className="py-12 lg:py-16 bg-background">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -929,7 +929,7 @@ export default function GlobalPartners() {
       </section>
 
       {/* Partner 7 & 8: Munich Airport & DAA */}
-      <section className="section-padding bg-secondary/30">
+      <section className="py-12 lg:py-16 bg-secondary/30">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -1051,7 +1051,7 @@ export default function GlobalPartners() {
       </section>
 
       {/* What These Partnerships Collectively Prove */}
-      <section className="section-padding bg-black text-primary-foreground">
+      <section className="py-12 lg:py-16 bg-black text-primary-foreground">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -1126,7 +1126,7 @@ export default function GlobalPartners() {
       </section>
 
       {/* What We Don't Do */}
-      <section className="section-padding bg-background">
+      <section className="py-12 lg:py-16 bg-background">
         <div className="container-elegant">
           <div className="max-w-4xl mx-auto text-center">
             <motion.div
@@ -1155,7 +1155,7 @@ export default function GlobalPartners() {
       </section>
 
       {/* CTA Section */}
-      <section className="section-padding bg-secondary/30">
+      <section className="py-12 lg:py-16 bg-secondary/30">
         <div className="container-elegant">
           <div className="max-w-4xl mx-auto">
             <motion.div
