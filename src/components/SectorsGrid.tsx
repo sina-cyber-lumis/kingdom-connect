@@ -16,7 +16,7 @@ const sectors = [
     title: "Public-Private Partnerships",
     metrics: ["SAR 2.75B+ Delivered", "10%+ IRR Hurdle Rate", "Aramco Projects Under Operation"],
     subsidiaries: ["East-West Pipeline Project", "Haradh & Wudayhi Compounds", "Abu Ali Residential"],
-    color: "from-emerald-600 to-emerald-800",
+    color: "bronze",
     image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80",
   },
   {
@@ -106,15 +106,15 @@ export function SectorsGrid() {
                   alt={sector.title}
                   className="w-full h-full object-cover"
                 />
-                <div className={`absolute inset-0 bg-gradient-to-br ${sector.color} opacity-80`} />
+                <div className={`absolute inset-0 ${sector.color === 'bronze' ? 'bg-accent' : `bg-gradient-to-br ${sector.color}`} opacity-80`} />
                 <div className="absolute inset-0 p-6 flex flex-col justify-between">
                   <div className="flex items-start justify-between">
-                    <div className="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center backdrop-blur-sm">
-                      <sector.icon className="w-6 h-6 text-white" />
+                    <div className={`w-12 h-12 ${sector.color === 'bronze' ? 'bg-foreground/20' : 'bg-white/20'} rounded-xl flex items-center justify-center backdrop-blur-sm`}>
+                      <sector.icon className={`w-6 h-6 ${sector.color === 'bronze' ? 'text-foreground' : 'text-white'}`} />
                     </div>
-                    <ArrowRight className="w-5 h-5 text-white/60 group-hover:text-white group-hover:translate-x-1 transition-all" />
+                    <ArrowRight className={`w-5 h-5 ${sector.color === 'bronze' ? 'text-foreground/60 group-hover:text-foreground' : 'text-white/60 group-hover:text-white'} group-hover:translate-x-1 transition-all`} />
                   </div>
-                  <h3 className="font-display text-xl font-bold text-white">
+                  <h3 className={`font-display text-xl font-bold ${sector.color === 'bronze' ? 'text-foreground' : 'text-white'}`}>
                     {sector.title}
                   </h3>
                 </div>
