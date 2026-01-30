@@ -42,7 +42,7 @@ const partners = [
 ];
 
 const reasons = [
-  "47 years of Saudi market knowledge",
+  "50 years of Saudi market knowledge",
   "Governance standards that meet international requirements",
   "Proven execution capability on billion-riyal projects",
   "Financial stability through diversified cash flows",

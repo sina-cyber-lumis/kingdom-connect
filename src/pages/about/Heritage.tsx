@@ -100,7 +100,7 @@ export default function Heritage() {
                 Our Heritage
               </span>
               <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-primary-foreground leading-tight mb-6">
-                47 Years of Building{" "}
+                50 Years of Building{" "}
                 <span className="text-accent-light">Saudi Arabia</span>
               </h1>
               <p className="text-lg md:text-xl text-primary-foreground/80 max-w-2xl leading-relaxed">
@@ -201,12 +201,12 @@ export default function Heritage() {
               className="max-w-4xl mx-auto text-center mb-16"
             >
               <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mb-6">
-                Building for the Next 47 Years
+                Building for the Next 50 Years
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed">
                 Nearly five decades later, Asyad's foundation remains unchanged: we build assets that last, 
                 partner with the best, and operate with the governance discipline our stakeholders expect. 
-                We are not trend-chasers. We are builders with 47-year horizons.
+                We are not trend-chasers. We are builders with 50-year horizons.
               </p>
             </motion.div>
 

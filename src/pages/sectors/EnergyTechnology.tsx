@@ -133,7 +133,7 @@ export default function EnergyTechnology() {
               </div>
               <p>
                 <strong>Why this matters:</strong> International energy and technology leaders cannot replicate 
-                Asyad's combination of 47 years of Saudi market knowledge, regulatory navigation capability 
+                Asyad's combination of 50 years of Saudi market knowledge, regulatory navigation capability 
                 (Ministry of Energy, CITC, MOH), workforce recruitment and Saudization compliance, and 
                 operational discipline meeting global brand standards.
               </p>

@@ -24,7 +24,7 @@ export function FinalCTA() {
           >
             Whether you're a global corporation seeking Saudi market entry, an investor evaluating 
             private equity opportunities, or a government entity exploring PPP structures, Asyad brings 
-            47 years of operational discipline and strategic partnerships to the table.
+            50 years of operational discipline and strategic partnerships to the table.
           </motion.p>
 
           {/* Action Grid */}

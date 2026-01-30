@@ -20,7 +20,7 @@ const proofAnchors = [
   { value: "SAR 2.75B+", label: "Deployed" },
   { value: "100%", label: "Financial Close Rate" },
   { value: "6", label: "Strategic Sectors" },
-  { value: "47", label: "Years Track Record" },
+  { value: "50", label: "Years Track Record" },
 ];
 
 const corePrinciples = [
@@ -74,7 +74,7 @@ const pillars = [
     href: "/approach/financing-support",
     icon: Shield,
     highlights: [
-      "47 years zero defaults",
+      "50 years zero defaults",
       "Major Saudi & international banks",
       "Comprehensive group services"
     ]
@@ -111,7 +111,7 @@ export default function StrategicApproach() {
               </h1>
               
               <p className="text-lg md:text-xl text-primary-foreground/80 max-w-3xl leading-relaxed mb-10">
-                For 47 years, Asyad has built value through systematic investment discipline and operational excellence. 
+                For 50 years, Asyad has built value through systematic investment discipline and operational excellence. 
                 We don't chase trends. We identify opportunities with conviction, structure them rigorously, execute them 
                 reliably, and operate them for long-term value creation.
               </p>

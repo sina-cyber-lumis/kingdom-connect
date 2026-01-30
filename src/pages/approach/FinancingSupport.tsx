@@ -21,7 +21,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 
 const proofAnchors = [
-  { value: "47", label: "Years Zero Defaults" },
+  { value: "50", label: "Years Zero Defaults" },
   { value: "SAR 2.75B+", label: "Mega-Projects Financed" },
   { value: "6", label: "Diversified Sectors" },
   { value: "100%", label: "Financial Close Rate" },
@@ -297,11 +297,11 @@ export default function FinancingSupport() {
                     <ul className="space-y-3">
                       <li className="flex items-center gap-3 text-muted-foreground">
                         <CheckCircle2 className="w-5 h-5 text-accent flex-shrink-0" />
-                        Founder-led stability (47 years continuous operations)
+                        Founder-led stability (50 years continuous operations)
                       </li>
                       <li className="flex items-center gap-3 text-muted-foreground">
                         <CheckCircle2 className="w-5 h-5 text-accent flex-shrink-0" />
-                        Retained earnings from 47 years of operations
+                        Retained earnings from 50 years of operations
                       </li>
                       <li className="flex items-center gap-3 text-muted-foreground">
                         <CheckCircle2 className="w-5 h-5 text-accent flex-shrink-0" />
@@ -376,7 +376,7 @@ export default function FinancingSupport() {
                 Established Banking Partnerships
               </h2>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-                Over 47 years, Asyad has built deep relationships with Saudi and international lenders.
+                Over 50 years, Asyad has built deep relationships with Saudi and international lenders.
               </p>
             </motion.div>
 
@@ -485,7 +485,7 @@ export default function FinancingSupport() {
                         <CheckCircle2 className="w-8 h-8 text-accent" />
                       </div>
                       <h4 className="font-semibold text-foreground mb-2">Track Record</h4>
-                      <p className="text-sm text-muted-foreground">47 years, zero defaults. Every debt obligation met on time.</p>
+                      <p className="text-sm text-muted-foreground">50 years, zero defaults. Every debt obligation met on time.</p>
                     </div>
                     <div className="text-center">
                       <div className="w-16 h-16 rounded-full bg-accent/10 flex items-center justify-center mx-auto mb-4">

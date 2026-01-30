@@ -469,7 +469,7 @@ export default function Contact() {
                     <ul className="space-y-2 mb-6">
                       <li className="flex items-center gap-2 text-sm text-muted-foreground">
                         <CheckCircle2 className="w-4 h-4 text-accent flex-shrink-0" />
-                        47-year operational history
+                        50-year operational history
                       </li>
                       <li className="flex items-center gap-2 text-sm text-muted-foreground">
                         <CheckCircle2 className="w-4 h-4 text-accent flex-shrink-0" />

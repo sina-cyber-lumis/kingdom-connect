@@ -54,7 +54,7 @@ const strategicRationale = [
   {
     icon: Award,
     title: "OPERATIONAL EXPERTISE",
-    description: "47 years accumulated expertise in each sector enables active ownership and value creation."
+    description: "50 years accumulated expertise in each sector enables active ownership and value creation."
   }
 ];
 
@@ -165,7 +165,7 @@ const diversificationBenefits = [
 ];
 
 const asyadDifference = [
-  { icon: Clock, title: "47 YEARS OF OPERATIONAL DISCIPLINE", description: "We are not financial engineers. We are operators who have built expertise sector by sector over nearly five decades." },
+  { icon: Clock, title: "50 YEARS OF OPERATIONAL DISCIPLINE", description: "We are not financial engineers. We are operators who have built expertise sector by sector over nearly five decades." },
   { icon: Handshake, title: "GLOBAL PARTNERS, LOCAL EXECUTION", description: "Shell, Swissport, Gate Gourmet, PETRONAS chose Asyad for our ability to navigate Saudi's regulatory environment and operate with international standards." },
   { icon: BadgeCheck, title: "GOVERNANCE & TRANSPARENCY", description: "ISO certifications, financial close track record, blue-chip partnerships. We operate with the governance discipline global partners and lenders require." },
   { icon: Target, title: "ALIGNED WITH NATIONAL PRIORITIES", description: "Every sector advances Vision 2030 objectives. We positioned our portfolio strategically (2015) before Vision 2030 was officially launched (2016)." },
@@ -234,7 +234,7 @@ export default function Sectors() {
             transition={{ delay: 0.2 }}
             className="text-xl text-primary-foreground/80 max-w-4xl mx-auto mb-8"
           >
-            For 47 years, Asyad has systematically built a diversified portfolio across infrastructure, public-private partnerships, aviation, energy, technology, real estate, and healthcare. Each sector advances Saudi Arabia's Vision 2030 objectives. Together, they create a resilient, family owned holding group.
+            For 50 years, Asyad has systematically built a diversified portfolio across infrastructure, public-private partnerships, aviation, energy, technology, real estate, and healthcare. Each sector advances Saudi Arabia's Vision 2030 objectives. Together, they create a resilient, family owned holding group.
           </motion.p>
           
           {/* Proof Anchors */}
@@ -604,7 +604,7 @@ export default function Sectors() {
               From infrastructure that powers the Kingdom to aviation that connects it, from healthcare that serves its people to energy that fuels its mobility, from real estate that houses its workforce to technology that secures its future—Asyad operates across the sectors that define Saudi Arabia's transformation.
             </p>
             <p className="text-xl font-display font-semibold text-accent">
-              This is what 47 years of disciplined, strategic building looks like.
+              This is what 50 years of disciplined, strategic building looks like.
             </p>
           </motion.div>
         </div>
