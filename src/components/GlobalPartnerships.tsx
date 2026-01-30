@@ -95,15 +95,15 @@ export function GlobalPartnerships() {
               transition={{ delay: index * 0.1 }}
               className="group p-8 bg-secondary/50 rounded-2xl hover:bg-secondary transition-all duration-300 hover:shadow-card border border-transparent hover:border-accent/20"
             >
-              <div className="flex items-center gap-4 mb-4">
-                <div className="w-20 h-20 bg-white rounded-xl flex items-center justify-center shadow-sm border border-border/50 p-2">
+              <div className="flex items-center gap-5 mb-4">
+                <div className="w-24 h-24 bg-white rounded-xl flex items-center justify-center shadow-sm border border-border/50 p-3">
                   <img 
                     src={partner.logo} 
                     alt={partner.name} 
                     className="w-full h-full object-contain"
                   />
                 </div>
-                <h3 className="font-display text-xl font-semibold text-foreground">
+                <h3 className="font-display text-2xl md:text-3xl font-bold text-foreground">
                   {partner.name}
                 </h3>
               </div>
