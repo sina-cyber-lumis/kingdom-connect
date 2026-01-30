@@ -51,7 +51,7 @@ const visionContributions = [
   },
   {
     title: "Fueling Services (UFC)",
-    content: "KKIA RIYADH INTO-PLANE FUELING OPERATIONAL. Expansion plans to additional airports. PETRONAS safety and environmental standards."
+    content: "KKIA RIYADH INTO-PLANE FUELING OPERATIONAL. Expansion plans to additional airports. International safety and environmental standards."
   },
   {
     title: "Aircraft Management (PASA)",
@@ -62,7 +62,7 @@ const visionContributions = [
 const stats = [
   { value: "5", label: "MAJOR AIRPORTS", sublabel: "Swissport Ops" },
   { value: "200M+", label: "MEALS ANNUALLY", sublabel: "Gate Gourmet Global" },
-  { value: "KKIA", label: "FUELING OPS", sublabel: "UFC/PETRONAS" },
+  { value: "KKIA", label: "FUELING OPS", sublabel: "UFC Operations" },
   { value: "10+", label: "YEARS", sublabel: "PASA Aviation" }
 ];
 
@@ -155,7 +155,7 @@ export default function Aviation() {
                 <span className="text-foreground font-semibold">We are the partner of choice for international aviation leaders entering Saudi Arabia.</span>
               </p>
               <p className="text-muted-foreground mb-4">
-                Swissport, Gate Gourmet, and PETRONAS selected Asyad not for financial investment alone, but for our ability to:
+                Swissport and Gate Gourmet selected Asyad not for financial investment alone, but for our ability to:
               </p>
               <div className="grid md:grid-cols-2 gap-3">
                 {["Navigate Saudi regulatory frameworks (GACA, customs, aviation security)", "Recruit and train local workforces (Saudization compliance)", "Operate with governance standards global brands require", "Execute complex infrastructure projects on tight timelines"].map((item, i) => (
@@ -337,7 +337,7 @@ export default function Aviation() {
               <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
                 <div>
                   <h3 className="font-display text-2xl font-bold mb-2">United Fuel Company</h3>
-                  <p className="text-amber-100">Strategic Partnership with PETRONAS Aviation | Established: 2013 | Operations: King Khalid International Airport (Riyadh)</p>
+                  <p className="text-amber-100">Aviation Fueling Services | Established: 2013 | Operations: King Khalid International Airport (Riyadh)</p>
                 </div>
                 <Fuel className="w-16 h-16 text-amber-200" />
               </div>
@@ -359,7 +359,7 @@ export default function Aviation() {
               <div className="bg-primary/5 rounded-xl p-6">
                 <h4 className="font-display text-lg font-bold text-foreground mb-4 flex items-center gap-2">
                   <Shield className="w-5 h-5 text-accent" />
-                  PETRONAS Technical Partnership Ensures
+                  UFC Technical Standards Ensure
                 </h4>
                 <div className="grid md:grid-cols-2 gap-3">
                   {["International safety protocols (IATA, IOSA standards)", "Environmental compliance (spill prevention, emissions control)", "Quality assurance (fuel testing, contamination prevention)", "Equipment maintenance and inspection", "Operational efficiency and turnaround time", "Employee training and certification"].map((item, i) => (
@@ -537,7 +537,7 @@ export default function Aviation() {
               This is what quiet institutional confidence looks like
             </h2>
             <p className="text-lg text-muted-foreground mb-4">
-              From the moment an aircraft lands (ground handling by Swissport) to passenger experience (lounges) to in-flight service (catering by Gate Gourmet) to refueling (UFC/PETRONAS) to private aircraft management (PASA), we cover the full value chain.
+              From the moment an aircraft lands (ground handling by Swissport) to passenger experience (lounges) to in-flight service (catering by Gate Gourmet) to refueling (UFC) to private aircraft management (PASA), we cover the full value chain.
             </p>
             <p className="text-xl text-foreground font-semibold">
               Global partners. Proven operations. Sustained execution.

@@ -7,7 +7,7 @@ const differentiators = [
     icon: Handshake,
     title: "Blue-Chip Partnerships",
     description:
-      "Shell, Swissport, Gate Gourmet, PETRONAS chose Asyad as their Saudi gateway.",
+      "Shell, Swissport, Gate Gourmet chose Asyad as their Saudi gateway.",
   },
   {
     icon: Award,

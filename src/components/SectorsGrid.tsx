@@ -30,7 +30,7 @@ const sectors = [
   {
     icon: Zap,
     title: "Energy & Technology",
-    metrics: ["500 Shell Stations Planned", "20+ Years Technology Services", "PETRONAS Partnership"],
+    metrics: ["500 Shell Stations Planned", "20+ Years Technology Services", "4 Kingdom Branches"],
     subsidiaries: ["Wafi Energy (Shell Licensee)", "SNC (Systems Integration)", "Hakeem Care (Health Tech)", "ATTS (Power & Water)"],
     color: "from-amber-600 to-amber-800",
     image: "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800&q=80",
