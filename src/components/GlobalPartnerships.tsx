@@ -119,7 +119,7 @@ export function GlobalPartnerships() {
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="bg-gradient-to-br from-primary to-primary/90 rounded-3xl p-8 md:p-12"
+          className="bg-black rounded-3xl p-8 md:p-12"
         >
           <div className="max-w-3xl mx-auto text-center">
             <h3 className="font-display text-2xl md:text-3xl font-bold text-primary-foreground mb-8">

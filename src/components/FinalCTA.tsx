@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 
 export function FinalCTA() {
   return (
-    <section className="section-padding bg-gradient-navy">
+    <section className="section-padding bg-black">
       <div className="container-elegant">
         <div className="max-w-4xl mx-auto text-center">
           <motion.h2
