@@ -27,15 +27,8 @@ const metrics = [
   { value: "50", label: "Years", sublabel: "Operating" },
   { value: "6", label: "Sectors", sublabel: "Strategic Business" },
   { value: "SAR 2B+", label: "PPP", sublabel: "Projects Delivered" },
-  { value: "3,500+", label: "Staff", sublabel: "ACGC Alone" },
+  { value: "3,500+", label: "Staff", sublabel: "ASGC Alone" },
   { value: "10%+", label: "IRR", sublabel: "Hurdle Rate" },
-  { value: "952", label: "Units", sublabel: "Sarah Village" },
-  { value: "785", label: "Rooms", sublabel: "M Hotel Makkah" },
-  { value: "500", label: "Shell", sublabel: "Stations Planned" },
-  { value: "5", label: "Airports", sublabel: "Swissport Operations" },
-  { value: "35+", label: "Doctors", sublabel: "Healthcare Centers" },
-  { value: "24", label: "Daily", sublabel: "Surgeries MRC Cure" },
-  { value: "200M+", label: "Meals", sublabel: "Gate Gourmet Annually" },
 ];
 
 export function WhoWeAre() {
