@@ -454,11 +454,11 @@ export default function GlobalPartners() {
               viewport={{ once: true }}
               className="bg-card rounded-2xl shadow-card overflow-hidden mb-8"
             >
-              <div className="bg-black p-8 flex items-center gap-6">
+              <div className="bg-accent p-8 flex items-center gap-6">
                 <img src={shellLogo} alt="Shell" className="h-16 w-auto" />
-                <div className="text-white">
+                <div className="text-black">
                   <h3 className="font-display text-2xl font-bold">Shell Brands International AG</h3>
-                  <p className="text-white/80">Global Energy Leader</p>
+                  <p className="text-black/80">Global Energy Leader</p>
                 </div>
               </div>
               
@@ -536,11 +536,11 @@ export default function GlobalPartners() {
               viewport={{ once: true }}
               className="bg-card rounded-2xl shadow-card overflow-hidden mb-8"
             >
-              <div className="bg-black p-8 flex items-center gap-6">
-                <img src={swissportLogo} alt="Swissport" className="h-12 w-auto brightness-0 invert" />
-                <div className="text-white">
+              <div className="bg-accent p-8 flex items-center gap-6">
+                <img src={swissportLogo} alt="Swissport" className="h-12 w-auto" />
+                <div className="text-black">
                   <h3 className="font-display text-2xl font-bold">Swissport International AG</h3>
-                  <p className="text-white/80">Global Leader in Aviation Ground Services</p>
+                  <p className="text-black/80">Global Leader in Aviation Ground Services</p>
                 </div>
               </div>
               
@@ -618,11 +618,11 @@ export default function GlobalPartners() {
               viewport={{ once: true }}
               className="bg-card rounded-2xl shadow-card overflow-hidden mb-8"
             >
-              <div className="bg-black p-8 flex items-center gap-6">
-                <img src={gateGourmetLogo} alt="Gate Gourmet" className="h-12 w-auto brightness-0 invert" />
-                <div className="text-white">
+              <div className="bg-accent p-8 flex items-center gap-6">
+                <img src={gateGourmetLogo} alt="Gate Gourmet" className="h-12 w-auto" />
+                <div className="text-black">
                   <h3 className="font-display text-2xl font-bold">Gate Gourmet (gategroup)</h3>
-                  <p className="text-white/80">Global Leader in In-Flight Catering</p>
+                  <p className="text-black/80">Global Leader in In-Flight Catering</p>
                 </div>
               </div>
               
@@ -700,11 +700,11 @@ export default function GlobalPartners() {
               viewport={{ once: true }}
               className="bg-card rounded-2xl shadow-card overflow-hidden mb-8"
             >
-              <div className="bg-black p-8 flex items-center gap-6">
-                <img src={petronasLogo} alt="PETRONAS" className="h-12 w-auto brightness-0 invert" />
-                <div className="text-white">
+              <div className="bg-accent p-8 flex items-center gap-6">
+                <img src={petronasLogo} alt="PETRONAS" className="h-12 w-auto" />
+                <div className="text-black">
                   <h3 className="font-display text-2xl font-bold">PETRONAS (Petroliam Nasional Berhad)</h3>
-                  <p className="text-white/80">Global Energy Leader</p>
+                  <p className="text-black/80">Global Energy Leader</p>
                 </div>
               </div>
               
@@ -781,11 +781,11 @@ export default function GlobalPartners() {
               viewport={{ once: true }}
               className="bg-card rounded-2xl shadow-card overflow-hidden mb-8"
             >
-              <div className="bg-black p-8 flex items-center gap-6">
-                <img src={aramcoLogo} alt="Aramco" className="h-12 w-auto brightness-0 invert" />
-                <div className="text-white">
+              <div className="bg-accent p-8 flex items-center gap-6">
+                <img src={aramcoLogo} alt="Aramco" className="h-12 w-auto" />
+                <div className="text-black">
                   <h3 className="font-display text-2xl font-bold">Wisayah Investment Company</h3>
-                  <p className="text-white/80">Aramco's Investment Arm</p>
+                  <p className="text-black/80">Aramco's Investment Arm</p>
                 </div>
               </div>
               
@@ -868,13 +868,13 @@ export default function GlobalPartners() {
               viewport={{ once: true }}
               className="bg-card rounded-2xl shadow-card overflow-hidden mb-8"
             >
-              <div className="bg-black p-8 flex items-center gap-6">
+              <div className="bg-accent p-8 flex items-center gap-6">
                 <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center">
                   <Building2 className="w-8 h-8 text-black" />
                 </div>
-                <div className="text-white">
+                <div className="text-black">
                   <h3 className="font-display text-2xl font-bold">Pontegadea Inversiones (Ortega Family)</h3>
-                  <p className="text-white/80">World-Class Entrepreneurial Capital</p>
+                  <p className="text-black/80">World-Class Entrepreneurial Capital</p>
                 </div>
               </div>
               
@@ -950,15 +950,15 @@ export default function GlobalPartners() {
               viewport={{ once: true }}
               className="bg-card rounded-2xl shadow-card overflow-hidden mb-8"
             >
-              <div className="bg-black p-8">
-                <div className="flex flex-wrap items-center gap-8 text-white">
+              <div className="bg-accent p-8">
+                <div className="flex flex-wrap items-center gap-8 text-black">
                   <div className="flex items-center gap-4">
                     <div className="w-14 h-14 bg-white rounded-full flex items-center justify-center">
                       <Plane className="w-7 h-7 text-black" />
                     </div>
                     <div>
                       <h3 className="font-display text-xl font-bold">Munich Airport</h3>
-                      <p className="text-white/80 text-sm">Germany's Second-Busiest Airport</p>
+                      <p className="text-black/80 text-sm">Germany's Second-Busiest Airport</p>
                     </div>
                   </div>
                   <div className="flex items-center gap-4">
@@ -967,7 +967,7 @@ export default function GlobalPartners() {
                     </div>
                     <div>
                       <h3 className="font-display text-xl font-bold">DAA International</h3>
-                      <p className="text-white/80 text-sm">15 Countries Operations</p>
+                      <p className="text-black/80 text-sm">15 Countries Operations</p>
                     </div>
                   </div>
                 </div>
