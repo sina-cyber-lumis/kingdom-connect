@@ -150,7 +150,7 @@ export default function PPP() {
       </section>
 
       {/* Overview Section */}
-      <section className="section-padding bg-background">
+      <section className="py-12 lg:py-16 bg-background">
         <div className="container-elegant">
           <div className="max-w-4xl mx-auto">
             <motion.h2
@@ -177,7 +177,7 @@ export default function PPP() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.2 }}
-              className="bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-900 rounded-2xl p-8 mb-8"
+              className="bg-accent/10 border border-accent/20 rounded-2xl p-8 mb-8"
             >
               <h3 className="font-display text-xl font-bold text-foreground mb-4">Our Competitive Advantage</h3>
               <p className="text-muted-foreground mb-4">
@@ -188,7 +188,7 @@ export default function PPP() {
                 <div className="grid md:grid-cols-2 gap-3">
                   {["Lender due diligence approval", "Government regulatory sign-off", "Shareholder capital commitment", "Commercial viability validation", "Bankability and execution credibility"].map((item, i) => (
                     <div key={i} className="flex items-center gap-2 text-muted-foreground">
-                      <CheckCircle className="w-4 h-4 text-emerald-600" />
+                      <CheckCircle className="w-4 h-4 text-accent" />
                       {item}
                     </div>
                   ))}
@@ -212,7 +212,7 @@ export default function PPP() {
       </section>
 
       {/* Strategic Approach */}
-      <section className="section-padding bg-secondary/30">
+      <section className="py-12 lg:py-16 bg-secondary/30">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -236,8 +236,8 @@ export default function PPP() {
                 transition={{ delay: index * 0.1 }}
                 className="bg-card rounded-2xl p-8 shadow-card"
               >
-                <div className="w-14 h-14 bg-emerald-100 dark:bg-emerald-900/30 rounded-xl flex items-center justify-center mb-6">
-                  <cap.icon className="w-7 h-7 text-emerald-600" />
+                <div className="w-14 h-14 bg-accent/10 rounded-xl flex items-center justify-center mb-6">
+                  <cap.icon className="w-7 h-7 text-accent" />
                 </div>
                 <h3 className="font-display text-lg font-bold text-foreground mb-3">{cap.title}</h3>
                 <p className="text-muted-foreground">{cap.description}</p>
@@ -248,7 +248,7 @@ export default function PPP() {
       </section>
 
       {/* Track Record */}
-      <section className="section-padding bg-background">
+      <section className="py-12 lg:py-16 bg-background">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -270,12 +270,12 @@ export default function PPP() {
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
-                className="bg-card rounded-2xl p-6 md:p-8 shadow-card border-l-4 border-emerald-600"
+                className="bg-card rounded-2xl p-6 md:p-8 shadow-card border-l-4 border-accent"
               >
                 <div className="flex flex-col md:flex-row md:items-center gap-4 md:gap-8">
                   <div className="flex items-center gap-4">
                     <div className="text-center min-w-[80px]">
-                      <div className="font-display text-2xl font-bold text-emerald-600">{project.year}</div>
+                      <div className="font-display text-2xl font-bold text-accent">{project.year}</div>
                       <div className="text-xs text-muted-foreground uppercase">{project.value}</div>
                     </div>
                     <div className={`px-3 py-1 rounded-full text-xs font-medium ${
@@ -304,7 +304,7 @@ export default function PPP() {
       </section>
 
       {/* Future Pipeline */}
-      <section className="section-padding bg-secondary/30">
+      <section className="py-12 lg:py-16 bg-secondary/30">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -368,7 +368,7 @@ export default function PPP() {
       </section>
 
       {/* PPP Capabilities */}
-      <section className="section-padding bg-background">
+      <section className="py-12 lg:py-16 bg-background">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -397,7 +397,7 @@ export default function PPP() {
                       <span className="font-display font-bold text-accent">{item.year}</span>
                       <span className="text-foreground">{item.project}</span>
                     </div>
-                    <span className="text-sm font-medium text-emerald-600">{item.status}</span>
+                    <span className="text-sm font-medium text-accent">{item.status}</span>
                   </div>
                 ))}
               </div>
@@ -428,7 +428,7 @@ export default function PPP() {
       </section>
 
       {/* Vision 2030 Alignment */}
-      <section className="section-padding bg-secondary/30">
+      <section className="py-12 lg:py-16 bg-secondary/30">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -449,12 +449,12 @@ export default function PPP() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="bg-emerald-600 text-white rounded-2xl p-8 mb-8"
+            className="bg-accent text-black rounded-2xl p-8 mb-8"
           >
             <p className="text-center text-2xl font-display font-bold">
               SAR 2.75B+ IN EXECUTED PPP PROJECTS (2012-PRESENT)
             </p>
-            <p className="text-center text-emerald-100 mt-2">
+            <p className="text-center text-black/80 mt-2">
               Demonstrating private sector's capacity to finance and deliver infrastructure without full public sector capital deployment
             </p>
           </motion.div>
@@ -479,7 +479,7 @@ export default function PPP() {
       </section>
 
       {/* Closing Statement */}
-      <section className="section-padding bg-background">
+      <section className="py-12 lg:py-16 bg-background">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -501,7 +501,7 @@ export default function PPP() {
       </section>
 
       {/* CTA Section */}
-      <section className="section-padding bg-black text-primary-foreground">
+      <section className="py-12 lg:py-16 bg-black text-primary-foreground">
         <div className="container-elegant text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
