@@ -355,9 +355,9 @@ export default function PPP() {
                 <h4 className="font-semibold text-foreground mb-2">Vision International Investment</h4>
                 <p className="text-sm text-muted-foreground">PPP structuring, financial engineering</p>
               </div>
-              <div className="p-4 bg-secondary/50 rounded-xl">
-                <h4 className="font-semibold text-foreground mb-2">DAA International</h4>
-                <p className="text-sm text-muted-foreground">Airport operations, commercial management</p>
+              <div className="p-4 bg-black rounded-xl">
+                <h4 className="font-semibold text-white mb-2">DAA International</h4>
+                <p className="text-sm text-white/80">Airport operations, commercial management</p>
               </div>
             </div>
             <p className="text-sm text-muted-foreground mt-4 text-center">
