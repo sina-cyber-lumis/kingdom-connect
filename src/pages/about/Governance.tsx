@@ -339,7 +339,7 @@ export default function Governance() {
         </section>
 
         {/* Why Partners Choose Asyad */}
-        <section className="section-padding bg-primary">
+        <section className="section-padding bg-black">
           <div className="container-elegant">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -401,7 +401,7 @@ export default function Governance() {
 
 
         {/* Closing Statement */}
-        <section className="section-padding bg-gradient-navy">
+        <section className="section-padding bg-black">
           <div className="container-elegant">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
