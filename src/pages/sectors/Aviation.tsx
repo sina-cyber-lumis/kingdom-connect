@@ -117,19 +117,6 @@ export default function Aviation() {
             Ground handling. In-flight catering. Fueling. Aircraft management. Comprehensive aviation support services across five major airports.
           </motion.p>
           
-          {/* Proof Anchors */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.3 }}
-            className="flex flex-wrap justify-center gap-4 md:gap-8 text-sm"
-          >
-            {["51% SWISSPORT JV", "5 MAJOR AIRPORTS", "200M+ MEALS/YEAR", "PETRONAS PARTNER"].map((item) => (
-              <span key={item} className="px-4 py-2 bg-primary-foreground/10 rounded-full backdrop-blur-sm">
-                {item}
-              </span>
-            ))}
-          </motion.div>
         </div>
       </section>
 

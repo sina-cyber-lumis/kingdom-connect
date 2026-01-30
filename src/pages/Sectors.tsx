@@ -424,7 +424,7 @@ export default function Sectors() {
               Portfolio Synergies
             </h2>
             <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-              Our six sectors are not operating in isolation. Strategic integration creates value across the platform.
+              Our six sectors are not operating in isolation. Asyad's integrated platform enables portfolio companies to leverage shared capabilities, infrastructure, and expertise across sectors. Construction capacity built in one sector supports project execution in another. Technology platforms developed for healthcare serve multiple business units. Facility management expertise transfers across real estate and infrastructure assets. This deliberate integration reduces costs, accelerates project delivery, and creates competitive advantages that standalone entities cannot replicate.
             </p>
           </motion.div>
 
