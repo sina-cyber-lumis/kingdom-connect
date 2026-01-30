@@ -133,7 +133,7 @@ export default function Infrastructure() {
       </section>
 
       {/* Overview Section */}
-      <section className="section-padding bg-background">
+      <section className="py-12 lg:py-16 bg-background">
         <div className="container-elegant">
           <div className="max-w-4xl mx-auto">
             <motion.h2
@@ -196,7 +196,7 @@ export default function Infrastructure() {
       </section>
 
       {/* Portfolio Companies */}
-      <section className="section-padding bg-secondary/30">
+      <section className="py-12 lg:py-16 bg-secondary/30">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -217,11 +217,11 @@ export default function Infrastructure() {
             viewport={{ once: true }}
             className="bg-card rounded-2xl shadow-card overflow-hidden mb-12"
           >
-            <div className="bg-gradient-to-r from-blue-600 to-blue-800 p-8 text-white">
+            <div className="bg-accent p-8 text-black">
               <h3 className="font-display text-2xl md:text-3xl font-bold mb-2">
                 Arabian Castles for General Contracting (ACGC)
               </h3>
-              <p className="text-blue-100">
+              <p className="text-black/80">
                 Premier construction, operations, and maintenance contractor in Saudi Arabia with over 40 years of experience. Headquartered in Al Khobar with operational offices in Riyadh, Jeddah, and Dhahran.
               </p>
             </div>
@@ -292,11 +292,11 @@ export default function Infrastructure() {
             viewport={{ once: true }}
             className="bg-card rounded-2xl shadow-card overflow-hidden"
           >
-            <div className="bg-gradient-to-r from-emerald-600 to-emerald-800 p-8 text-white">
+            <div className="bg-accent p-8 text-black">
               <h3 className="font-display text-2xl md:text-3xl font-bold mb-2">
                 Four Corners International (FCI)
               </h3>
-              <p className="text-emerald-100">
+              <p className="text-black/80">
                 Turnkey structural, architectural, and electro-mechanical construction contractor operating since 1987.
               </p>
             </div>
@@ -354,7 +354,7 @@ export default function Infrastructure() {
       </section>
 
       {/* Operational Excellence */}
-      <section className="section-padding bg-background">
+      <section className="py-12 lg:py-16 bg-background">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -423,7 +423,7 @@ export default function Infrastructure() {
       </section>
 
       {/* Vision 2030 Alignment */}
-      <section className="section-padding bg-secondary/30">
+      <section className="py-12 lg:py-16 bg-secondary/30">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -483,7 +483,7 @@ export default function Infrastructure() {
       </section>
 
       {/* Capabilities Summary */}
-      <section className="section-padding bg-background">
+      <section className="py-12 lg:py-16 bg-background">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -526,7 +526,7 @@ export default function Infrastructure() {
       </section>
 
       {/* CTA Section */}
-      <section className="section-padding bg-black text-primary-foreground">
+      <section className="py-12 lg:py-16 bg-black text-primary-foreground">
         <div className="container-elegant text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
