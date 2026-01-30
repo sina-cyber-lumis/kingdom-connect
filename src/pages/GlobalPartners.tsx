@@ -454,7 +454,7 @@ export default function GlobalPartners() {
               viewport={{ once: true }}
               className="bg-card rounded-2xl shadow-card overflow-hidden mb-8"
             >
-              <div className="bg-gradient-to-r from-yellow-500 to-red-600 p-8 flex items-center gap-6">
+              <div className="bg-black p-8 flex items-center gap-6">
                 <img src={shellLogo} alt="Shell" className="h-16 w-auto" />
                 <div className="text-white">
                   <h3 className="font-display text-2xl font-bold">Shell Brands International AG</h3>
@@ -536,7 +536,7 @@ export default function GlobalPartners() {
               viewport={{ once: true }}
               className="bg-card rounded-2xl shadow-card overflow-hidden mb-8"
             >
-              <div className="bg-gradient-to-r from-red-600 to-red-800 p-8 flex items-center gap-6">
+              <div className="bg-black p-8 flex items-center gap-6">
                 <img src={swissportLogo} alt="Swissport" className="h-12 w-auto brightness-0 invert" />
                 <div className="text-white">
                   <h3 className="font-display text-2xl font-bold">Swissport International AG</h3>
@@ -618,7 +618,7 @@ export default function GlobalPartners() {
               viewport={{ once: true }}
               className="bg-card rounded-2xl shadow-card overflow-hidden mb-8"
             >
-              <div className="bg-gradient-to-r from-blue-700 to-blue-900 p-8 flex items-center gap-6">
+              <div className="bg-black p-8 flex items-center gap-6">
                 <img src={gateGourmetLogo} alt="Gate Gourmet" className="h-12 w-auto brightness-0 invert" />
                 <div className="text-white">
                   <h3 className="font-display text-2xl font-bold">Gate Gourmet (gategroup)</h3>
@@ -700,8 +700,8 @@ export default function GlobalPartners() {
               viewport={{ once: true }}
               className="bg-card rounded-2xl shadow-card overflow-hidden mb-8"
             >
-              <div className="bg-gradient-to-r from-teal-600 to-teal-800 p-8 flex items-center gap-6">
-                <img src={petronasLogo} alt="PETRONAS" className="h-12 w-auto" />
+              <div className="bg-black p-8 flex items-center gap-6">
+                <img src={petronasLogo} alt="PETRONAS" className="h-12 w-auto brightness-0 invert" />
                 <div className="text-white">
                   <h3 className="font-display text-2xl font-bold">PETRONAS (Petroliam Nasional Berhad)</h3>
                   <p className="text-white/80">Global Energy Leader</p>
@@ -781,8 +781,8 @@ export default function GlobalPartners() {
               viewport={{ once: true }}
               className="bg-card rounded-2xl shadow-card overflow-hidden mb-8"
             >
-              <div className="bg-gradient-to-r from-green-700 to-green-900 p-8 flex items-center gap-6">
-                <img src={aramcoLogo} alt="Aramco" className="h-12 w-auto" />
+              <div className="bg-black p-8 flex items-center gap-6">
+                <img src={aramcoLogo} alt="Aramco" className="h-12 w-auto brightness-0 invert" />
                 <div className="text-white">
                   <h3 className="font-display text-2xl font-bold">Wisayah Investment Company</h3>
                   <p className="text-white/80">Aramco's Investment Arm</p>
@@ -835,7 +835,7 @@ export default function GlobalPartners() {
                   ))}
                 </div>
 
-                <div className="mt-8 p-6 bg-green-50 dark:bg-green-950/30 rounded-xl border border-green-200 dark:border-green-800">
+                <div className="mt-8 p-6 bg-secondary rounded-xl border border-accent/20">
                   <p className="text-foreground font-semibold text-center">
                     The Ultimate Validation: Aramco does not need to work with us. They choose to. Across multiple projects. Over 12+ years. This is the strongest endorsement of operational discipline and governance standards a Saudi private sector firm can receive.
                   </p>
@@ -868,9 +868,9 @@ export default function GlobalPartners() {
               viewport={{ once: true }}
               className="bg-card rounded-2xl shadow-card overflow-hidden mb-8"
             >
-              <div className="bg-gradient-to-r from-slate-700 to-slate-900 p-8 flex items-center gap-6">
+              <div className="bg-black p-8 flex items-center gap-6">
                 <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center">
-                  <Building2 className="w-8 h-8 text-slate-700" />
+                  <Building2 className="w-8 h-8 text-black" />
                 </div>
                 <div className="text-white">
                   <h3 className="font-display text-2xl font-bold">Pontegadea Inversiones (Ortega Family)</h3>
@@ -950,11 +950,11 @@ export default function GlobalPartners() {
               viewport={{ once: true }}
               className="bg-card rounded-2xl shadow-card overflow-hidden mb-8"
             >
-              <div className="bg-gradient-to-r from-sky-600 to-sky-800 p-8">
+              <div className="bg-black p-8">
                 <div className="flex flex-wrap items-center gap-8 text-white">
                   <div className="flex items-center gap-4">
                     <div className="w-14 h-14 bg-white rounded-full flex items-center justify-center">
-                      <Plane className="w-7 h-7 text-sky-700" />
+                      <Plane className="w-7 h-7 text-black" />
                     </div>
                     <div>
                       <h3 className="font-display text-xl font-bold">Munich Airport</h3>
@@ -963,7 +963,7 @@ export default function GlobalPartners() {
                   </div>
                   <div className="flex items-center gap-4">
                     <div className="w-14 h-14 bg-white rounded-full flex items-center justify-center">
-                      <Globe className="w-7 h-7 text-sky-700" />
+                      <Globe className="w-7 h-7 text-black" />
                     </div>
                     <div>
                       <h3 className="font-display text-xl font-bold">DAA International</h3>
