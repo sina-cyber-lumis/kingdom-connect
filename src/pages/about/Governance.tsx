@@ -348,7 +348,7 @@ export default function Governance() {
               </h2>
             </motion.div>
 
-            <div className="grid md:grid-cols-2 gap-6">
+            <div className="grid md:grid-cols-3 gap-6">
               {partnerProof.map((item, index) => (
                 <motion.div
                   key={item.partner}
