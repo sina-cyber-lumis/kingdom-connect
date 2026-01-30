@@ -133,13 +133,6 @@ const partnerProof = [
   }
 ];
 
-const financialCloseTrack = [
-  { year: "2012", value: "SAR 2.75B", project: "Aramco Residential Compounds", status: "Achieved" },
-  { year: "2021", value: "SAR 2B+", project: "East-West Pipeline Project", status: "Achieved" },
-  { year: "2023", value: "SAR 2B+", project: "Haradh & Wudayhi Compounds", status: "Achieved" },
-  { year: "2023", value: "TBD", project: "Abu Ali Residential Project", status: "In Progress" },
-  { year: "2017", value: "USD 800M", project: "Taif Airport Development", status: "Achieved (On Hold)" }
-];
 
 export default function Governance() {
   return (
@@ -406,64 +399,6 @@ export default function Governance() {
           </div>
         </section>
 
-        {/* Financial Close Track Record */}
-        <section className="section-padding">
-          <div className="container-elegant">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              className="text-center mb-12"
-            >
-              <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mb-4">
-                Financial Close Track Record
-              </h2>
-              <p className="text-muted-foreground max-w-2xl mx-auto">
-                Few private sector firms in Saudi Arabia can demonstrate this track record across multiple SAR 2B+ projects.
-              </p>
-            </motion.div>
-
-            <div className="overflow-x-auto">
-              <table className="w-full">
-                <thead>
-                  <tr className="border-b border-border">
-                    <th className="text-left py-4 px-4 font-display font-bold text-foreground">Year</th>
-                    <th className="text-left py-4 px-4 font-display font-bold text-foreground">Value</th>
-                    <th className="text-left py-4 px-4 font-display font-bold text-foreground">Project</th>
-                    <th className="text-left py-4 px-4 font-display font-bold text-foreground">Status</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {financialCloseTrack.map((row, index) => (
-                    <motion.tr
-                      key={index}
-                      initial={{ opacity: 0, x: -20 }}
-                      whileInView={{ opacity: 1, x: 0 }}
-                      viewport={{ once: true }}
-                      transition={{ delay: index * 0.1 }}
-                      className="border-b border-border"
-                    >
-                      <td className="py-4 px-4 font-bold text-accent">{row.year}</td>
-                      <td className="py-4 px-4 font-display font-bold text-foreground">{row.value}</td>
-                      <td className="py-4 px-4 text-muted-foreground">{row.project}</td>
-                      <td className="py-4 px-4">
-                        <span className={`inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-medium ${
-                          row.status === "Achieved" 
-                            ? "bg-green-100 text-green-700" 
-                            : row.status === "In Progress"
-                            ? "bg-blue-100 text-blue-700"
-                            : "bg-amber-100 text-amber-700"
-                        }`}>
-                          {row.status}
-                        </span>
-                      </td>
-                    </motion.tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </section>
 
         {/* Closing Statement */}
         <section className="section-padding bg-gradient-navy">
