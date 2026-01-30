@@ -172,7 +172,7 @@ export default function Governance() {
         </section>
 
         {/* Opening Statement */}
-        <section className="section-padding bg-secondary">
+        <section className="py-10 lg:py-14 bg-secondary">
           <div className="container-elegant">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -190,7 +190,7 @@ export default function Governance() {
         </section>
 
         {/* Investment Philosophy */}
-        <section className="section-padding">
+        <section className="py-10 lg:py-14">
           <div className="container-elegant">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -230,7 +230,7 @@ export default function Governance() {
         </section>
 
         {/* Due Diligence Process */}
-        <section className="section-padding bg-secondary">
+        <section className="py-10 lg:py-14 bg-secondary">
           <div className="container-elegant">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -283,7 +283,7 @@ export default function Governance() {
         </section>
 
         {/* Operational Model */}
-        <section className="section-padding">
+        <section className="py-10 lg:py-14">
           <div className="container-elegant">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -335,7 +335,7 @@ export default function Governance() {
         </section>
 
         {/* Why Partners Choose Asyad */}
-        <section className="section-padding bg-black">
+        <section className="py-10 lg:py-14 bg-black">
           <div className="container-elegant">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -397,7 +397,7 @@ export default function Governance() {
 
 
         {/* Closing Statement */}
-        <section className="section-padding bg-black">
+        <section className="py-10 lg:py-14 bg-black">
           <div className="container-elegant">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
