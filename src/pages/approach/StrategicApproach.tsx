@@ -248,7 +248,7 @@ export default function StrategicApproach() {
         </section>
 
         {/* CTA Section */}
-        <section className="py-20 bg-primary">
+        <section className="py-20 bg-black">
           <div className="container-elegant">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
