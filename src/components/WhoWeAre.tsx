@@ -108,7 +108,7 @@ export function WhoWeAre() {
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="bg-gradient-navy rounded-3xl p-8 md:p-12"
+          className="bg-black rounded-3xl p-8 md:p-12"
         >
           <h3 className="font-display text-2xl md:text-3xl font-bold text-primary-foreground mb-10 text-center">
             By the Numbers
