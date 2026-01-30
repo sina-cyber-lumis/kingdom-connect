@@ -13,12 +13,11 @@ import shellLogo from "@/assets/partners/shell.png";
 import shellWhiteLogo from "@/assets/partners/shell-white-hero.png";
 import swissportLogo from "@/assets/partners/swissport.png";
 import gateGourmetLogo from "@/assets/partners/gate-gourmet.svg";
-import petronasLogo from "@/assets/partners/petronas.png";
 import aramcoLogo from "@/assets/partners/aramco.png";
 import ortegaLogo from "@/assets/partners/ortega-family.jpg";
 
 const proofAnchors = [
-  { value: "5", label: "FORTUNE 500", sublabel: "Partnerships" },
+  { value: "4", label: "FORTUNE 500", sublabel: "Partnerships" },
   { value: "51%", label: "SWISSPORT JV", sublabel: "Stake" },
   { value: "500", label: "SHELL STATIONS", sublabel: "Planned" },
   { value: "47", label: "YEARS LOCAL", sublabel: "Expertise" }
@@ -28,7 +27,6 @@ const partnerLogos = [
   { name: "Shell", logo: shellWhiteLogo },
   { name: "Swissport", logo: swissportLogo },
   { name: "Gate Gourmet", logo: gateGourmetLogo },
-  { name: "PETRONAS", logo: petronasLogo },
   { name: "Aramco", logo: aramcoLogo }
 ];
 
@@ -149,34 +147,6 @@ const gateGourmetReasons = [
   }
 ];
 
-const petronasReasons = [
-  {
-    icon: Shield,
-    title: "SAFETY & OPERATIONAL STANDARDS",
-    description: "ISO 45001-2018 (health & safety) certification demonstrates commitment to safety culture required for aviation fueling operations. Zero-tolerance for safety incidents."
-  },
-  {
-    icon: Award,
-    title: "REGULATORY RELATIONSHIPS",
-    description: "GACA coordination, airport authority relationships, customs for fuel imports. Asyad's established relationships facilitate smooth operations and regulatory compliance."
-  },
-  {
-    icon: Plane,
-    title: "AVIATION SECTOR CREDIBILITY",
-    description: "PrivatAir operations (2011 founding), GACA concessions (2016-2020), Swissport partnership (2016-present). Proven track record in aviation services."
-  },
-  {
-    icon: Building,
-    title: "INFRASTRUCTURE CAPABILITY",
-    description: "Fuel storage facilities, inventory management systems, into-plane fueling equipment. ACGC infrastructure expertise enables facility development and maintenance."
-  },
-  {
-    icon: TrendingUp,
-    title: "EXPANSION ALIGNMENT",
-    description: "Vision 2030 aviation growth (new airports, expanded capacity). PETRONAS sees long-term partnership potential as Saudi aviation sector expands."
-  }
-];
-
 const wisayahReasons = [
   {
     icon: CheckCircle,
@@ -265,7 +235,6 @@ const partnerPattern = [
   { name: "SHELL", scale: "99+ countries, 44,000+ stations" },
   { name: "SWISSPORT", scale: "300 airports, 44 countries" },
   { name: "GATE GOURMET", scale: "100+ kitchens, 25+ countries" },
-  { name: "PETRONAS", scale: "100+ countries, global energy" },
   { name: "WISAYAH/ARAMCO", scale: "world's largest oil co." },
   { name: "ORTEGA FAMILY", scale: "world's wealthiest" },
   { name: "MUNICH AIRPORT", scale: "Europe's best" },
@@ -281,7 +250,7 @@ const asyadDifference = [
   {
     icon: Handshake,
     title: "GLOBAL PARTNERS, LOCAL EXECUTION",
-    description: "Shell, Swissport, Gate Gourmet, PETRONAS chose Asyad for our ability to navigate Saudi's regulatory environment and operate with international standards."
+    description: "Shell, Swissport, Gate Gourmet chose Asyad for our ability to navigate Saudi's regulatory environment and operate with international standards."
   },
   {
     icon: Award,
@@ -331,7 +300,7 @@ export default function GlobalPartners() {
             transition={{ delay: 0.2 }}
             className="text-xl text-primary-foreground/80 max-w-4xl mx-auto mb-10"
           >
-            Shell. Swissport. Gate Gourmet. PETRONAS. Wisayah. When the world's most recognized brands enter Saudi Arabia, they choose partners who can navigate complexity, operate with discipline, and deliver on commitments. They choose Asyad.
+            Shell. Swissport. Gate Gourmet. Wisayah. When the world's most recognized brands enter Saudi Arabia, they choose partners who can navigate complexity, operate with discipline, and deliver on commitments. They choose Asyad.
           </motion.p>
           
           {/* Partner Logos */}
@@ -422,7 +391,7 @@ export default function GlobalPartners() {
                 What Partnership With Asyad Proves
               </h3>
               <p className="text-muted-foreground">
-                When Shell grants exclusive fuel station rights, when Swissport forms a 51% partnership, when Gate Gourmet selects us for their Saudi entry, when PETRONAS trusts us with aviation fueling—these are votes of confidence in our execution capability, governance standards, and operational discipline.
+                When Shell grants exclusive fuel station rights, when Swissport forms a 51% partnership, when Gate Gourmet selects us for their Saudi entry—these are votes of confidence in our execution capability, governance standards, and operational discipline.
               </p>
               <p className="text-foreground font-medium mt-4">
                 Global leaders do not partner with unreliable operators. They conduct extensive due diligence. They evaluate alternatives. They assess risk. And they choose Asyad.
@@ -678,88 +647,8 @@ export default function GlobalPartners() {
         </div>
       </section>
 
-      {/* Partner 4: PETRONAS */}
-      <section className="section-padding bg-background">
-        <div className="container-elegant">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="text-center mb-12"
-          >
-            <span className="text-accent font-semibold tracking-wider uppercase text-sm">Partner 4</span>
-            <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mt-4">
-              PETRONAS
-            </h2>
-          </motion.div>
 
-          <div className="max-w-5xl mx-auto">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              className="bg-card rounded-2xl shadow-card overflow-hidden mb-8"
-            >
-              <div className="bg-gradient-to-r from-teal-600 to-teal-800 p-8 flex items-center gap-6">
-                <img src={petronasLogo} alt="PETRONAS" className="h-12 w-auto" />
-                <div className="text-white">
-                  <h3 className="font-display text-2xl font-bold">PETRONAS (Petroliam Nasional Berhad)</h3>
-                  <p className="text-white/80">Global Energy Leader</p>
-                </div>
-              </div>
-              
-              <div className="p-8">
-                <div className="grid md:grid-cols-2 gap-8 mb-8">
-                  <div>
-                    <h4 className="font-display text-lg font-bold text-foreground mb-4">Global Scale</h4>
-                    <div className="space-y-2 text-muted-foreground">
-                      <p>• Headquarters: Kuala Lumpur, Malaysia</p>
-                      <p>• Operations: 100+ countries across full oil and gas value chain</p>
-                      <p>• Business Lines: Exploration, production, refining, distribution, petrochemicals, LNG</p>
-                      <p>• Aviation Division: PETRONAS Aviation provides fueling services at airports globally</p>
-                    </div>
-                  </div>
-                  <div>
-                    <h4 className="font-display text-lg font-bold text-foreground mb-4">United Fuel Company Limited (UFC)</h4>
-                    <div className="bg-accent/10 rounded-xl p-4">
-                      <p className="font-semibold text-foreground mb-2">Aviation Fueling Partnership</p>
-                      <p className="text-sm text-muted-foreground mb-2"><strong>Partnership:</strong> PETRONAS Aviation as strategic shareholder and technical partner</p>
-                      <p className="text-sm text-muted-foreground mb-2"><strong>Established:</strong> 2013</p>
-                      <p className="text-sm text-muted-foreground mb-2"><strong>Operations:</strong> Into-plane fueling services at King Khalid International Airport (Riyadh)</p>
-                      <p className="text-sm text-muted-foreground"><strong>Duration:</strong> Partnership sustained 11+ years</p>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="bg-primary/5 rounded-xl p-6 mb-8">
-                  <h4 className="font-display text-lg font-bold text-foreground mb-3">PETRONAS Doesn't Lend Its Name to Unreliable Operators</h4>
-                  <p className="text-muted-foreground">
-                    PETRONAS operates in 100+ countries. They have built their reputation over decades through operational excellence and safety. Their brand equity is valuable. They protect it. When PETRONAS partners with a local operator for aviation fueling, they conduct extensive due diligence.
-                  </p>
-                  <p className="text-foreground font-semibold mt-4">
-                    PETRONAS chose Asyad for UFC. Their technical standards are applied. Their name is associated with operations. This is a vote of confidence in our governance, safety culture, and operational discipline.
-                  </p>
-                </div>
-
-                <h4 className="font-display text-lg font-bold text-foreground mb-6">Why PETRONAS Chose Asyad</h4>
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-                  {petronasReasons.map((reason, index) => (
-                    <div key={index} className="bg-secondary/50 rounded-xl p-5">
-                      <div className="w-10 h-10 bg-accent/10 rounded-lg flex items-center justify-center mb-3">
-                        <reason.icon className="w-5 h-5 text-accent" />
-                      </div>
-                      <h5 className="font-semibold text-foreground mb-2 text-sm">{reason.title}</h5>
-                      <p className="text-xs text-muted-foreground">{reason.description}</p>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </motion.div>
-          </div>
-        </div>
-      </section>
-
-      {/* Partner 5: Wisayah (Aramco) */}
+      {/* Partner 4: Wisayah (Aramco) */}
       <section className="section-padding bg-secondary/30">
         <div className="container-elegant">
           <motion.div
@@ -768,7 +657,7 @@ export default function GlobalPartners() {
             viewport={{ once: true }}
             className="text-center mb-12"
           >
-            <span className="text-accent font-semibold tracking-wider uppercase text-sm">Partner 5</span>
+            <span className="text-accent font-semibold tracking-wider uppercase text-sm">Partner 4</span>
             <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mt-4">
               Wisayah (Aramco Subsidiary)
             </h2>
@@ -846,7 +735,7 @@ export default function GlobalPartners() {
         </div>
       </section>
 
-      {/* Partner 6: Ortega Family */}
+      {/* Partner 5: Ortega Family */}
       <section className="section-padding bg-background">
         <div className="container-elegant">
           <motion.div
@@ -855,7 +744,7 @@ export default function GlobalPartners() {
             viewport={{ once: true }}
             className="text-center mb-12"
           >
-            <span className="text-accent font-semibold tracking-wider uppercase text-sm">Partner 6</span>
+            <span className="text-accent font-semibold tracking-wider uppercase text-sm">Partner 5</span>
             <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mt-4">
               Ortega Family (Inditex Founder)
             </h2>
@@ -928,7 +817,7 @@ export default function GlobalPartners() {
         </div>
       </section>
 
-      {/* Partner 7 & 8: Munich Airport & DAA */}
+      {/* Partner 6 & 7: Munich Airport & DAA */}
       <section className="section-padding bg-secondary/30">
         <div className="container-elegant">
           <motion.div
@@ -1141,7 +1030,7 @@ export default function GlobalPartners() {
                 We don't chase headlines. We don't issue press releases about "strategic partnerships" that exist only on paper. We don't claim capabilities we haven't proven.
               </p>
               <p className="text-lg text-muted-foreground mb-6">
-                We operate. Shell stations will open. Swissport serves flights daily. Gate Gourmet meals are prepared. PETRONAS fuels aircraft. Aramco compounds house employees. Real estate generates yield. Airports will be built.
+                We operate. Shell stations will open. Swissport serves flights daily. Gate Gourmet meals are prepared. Aramco compounds house employees. Real estate generates yield. Airports will be built.
               </p>
               <p className="text-xl font-semibold text-foreground mb-4">
                 Actions over announcements. Delivery over declarations. Track record over talking points.

@@ -94,7 +94,7 @@ const stages = [
       {
         type: "Joint Ventures",
         description: "Partnership with global operators",
-        examples: ["Swissport Saudi Arabia (51% JV)", "Gate Gourmet AlSaudia", "UFC (PETRONAS)"]
+        examples: ["Swissport Saudi Arabia (51% JV)", "Gate Gourmet AlSaudia", "UFC"]
       },
       {
         type: "Exclusive Licensing",

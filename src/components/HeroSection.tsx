@@ -2,18 +2,16 @@ import { motion } from "framer-motion";
 import { ArrowRight, Building2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/hero-riyadh.jpg";
-import shellLogoColor from "@/assets/partners/shell-new.png";
 import shellLogoWhite from "@/assets/partners/shell-white.png";
 import swissportLogo from "@/assets/partners/swissport.png";
 import gateGourmetLogo from "@/assets/partners/gate-gourmet.svg";
-import petronasLogo from "@/assets/partners/petronas.png";
 import aramcoLogo from "@/assets/partners/aramco.png";
 
 const proofAnchors = [
   { value: "47", label: "Years", sublabel: "Of Operations Since 1975" },
   { value: "6", label: "Sectors", sublabel: "Infrastructure to Healthcare" },
   { value: "SAR 2.75B+", label: "Delivered", sublabel: "In PPP Projects" },
-  { value: "5", label: "Global", sublabel: "Fortune 500 Partners" },
+  { value: "4", label: "Global", sublabel: "Fortune 500 Partners" },
 ];
 
 
@@ -122,7 +120,6 @@ export function HeroSection() {
             <img src={shellLogoWhite} alt="Shell" className="h-10 md:h-12 w-auto opacity-70" />
             <img src={swissportLogo} alt="Swissport" className="h-8 md:h-10 w-auto grayscale invert brightness-0 invert opacity-60" />
             <img src={gateGourmetLogo} alt="Gate Gourmet" className="h-6 md:h-8 w-auto grayscale invert brightness-0 invert opacity-60" />
-            <img src={petronasLogo} alt="PETRONAS" className="h-10 md:h-12 w-auto grayscale invert brightness-0 invert opacity-60" />
             <img src={aramcoLogo} alt="Aramco" className="h-8 md:h-10 w-auto grayscale invert brightness-0 invert opacity-60" />
           </div>
         </motion.div>

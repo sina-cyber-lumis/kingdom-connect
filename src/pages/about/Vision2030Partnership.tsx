@@ -59,17 +59,17 @@ const sectors = [
     title: "Aviation Support Services",
     icon: Plane,
     pillar: "Tourism & Hajj/Umrah Capacity Expansion",
-    description: "Through partnerships with Swissport, Gate Gourmet, PETRONAS Aviation, and PrivatAir.",
+    description: "Through partnerships with Swissport, Gate Gourmet, and PrivatAir.",
     contributions: [
       "Ground Handling & Ramp Services at 5 major Saudi airports (Swissport)",
       "In-Flight Catering - Jeddah facility operational for Hajj/Umrah (Gate Gourmet)",
-      "Into-plane Fueling at KKIA with PETRONAS standards (UFC)",
+      "Into-plane Fueling at KKIA (UFC)",
       "Business Aviation Fleet Management (PASA)"
     ],
     stats: [
       { value: "5", label: "MAJOR AIRPORTS", sublabel: "Swissport Ops" },
       { value: "200M+", label: "MEALS ANNUALLY", sublabel: "Gate Gourmet" },
-      { value: "KKIA", label: "FUELING OPS", sublabel: "UFC/PETRONAS" },
+      { value: "KKIA", label: "FUELING OPS", sublabel: "UFC" },
       { value: "3.5 YEARS", label: "GACA CONCESSION", sublabel: "Experience" }
     ],
     initiatives: [

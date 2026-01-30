@@ -44,7 +44,7 @@ const strategicRationale = [
   {
     icon: Handshake,
     title: "PARTNERSHIP POTENTIAL",
-    description: "Opportunities to collaborate with global leaders entering Saudi Arabia (Shell, Swissport, PETRONAS)."
+    description: "Opportunities to collaborate with global leaders entering Saudi Arabia (Shell, Swissport, Gate Gourmet)."
   },
   {
     icon: DollarSign,
@@ -86,7 +86,7 @@ const sectors = [
     tagline: "Powering Saudi Arabia's aviation expansion through ground handling, catering, fueling, and aircraft management.",
     href: "/sectors/aviation",
     image: aviationHero,
-    partnerships: ["Swissport Saudi Arabia (51% JV)", "Gate Gourmet AlSaudia", "United Fuel Company (PETRONAS partner)", "PrivatAir Saudi Arabia"],
+    partnerships: ["Swissport Saudi Arabia (51% JV)", "Gate Gourmet AlSaudia", "United Fuel Company", "PrivatAir Saudi Arabia"],
     scale: ["5 major airports (ground handling)", "200M+ meals annually (Gate Gourmet global capacity)", "KKIA Riyadh fueling operations", "10+ years aircraft management"],
     vision2030: "Supporting 30M Hajj/Umrah visitor target, airport capacity expansion, business aviation ecosystem, tourism infrastructure"
   },
@@ -166,7 +166,7 @@ const diversificationBenefits = [
 
 const asyadDifference = [
   { icon: Clock, title: "47 YEARS OF OPERATIONAL DISCIPLINE", description: "We are not financial engineers. We are operators who have built expertise sector by sector over nearly five decades." },
-  { icon: Handshake, title: "GLOBAL PARTNERS, LOCAL EXECUTION", description: "Shell, Swissport, Gate Gourmet, PETRONAS chose Asyad for our ability to navigate Saudi's regulatory environment and operate with international standards." },
+  { icon: Handshake, title: "GLOBAL PARTNERS, LOCAL EXECUTION", description: "Shell, Swissport, Gate Gourmet chose Asyad for our ability to navigate Saudi's regulatory environment and operate with international standards." },
   { icon: BadgeCheck, title: "GOVERNANCE & TRANSPARENCY", description: "ISO certifications, financial close track record, blue-chip partnerships. We operate with the governance discipline global partners and lenders require." },
   { icon: Target, title: "ALIGNED WITH NATIONAL PRIORITIES", description: "Every sector advances Vision 2030 objectives. We positioned our portfolio strategically (2015) before Vision 2030 was officially launched (2016)." },
   { icon: DollarSign, title: "DIVERSIFIED CASH FLOWS", description: "Multiple revenue streams across sectors reduce concentration risk and provide portfolio resilience through economic cycles." },
