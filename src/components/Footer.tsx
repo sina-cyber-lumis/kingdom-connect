@@ -27,7 +27,7 @@ const quickLinks = [
 
 export function Footer() {
   return (
-    <footer className="bg-primary text-primary-foreground">
+    <footer className="bg-accent text-foreground">
       {/* Main Footer */}
       <div className="container-elegant py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
@@ -36,22 +36,22 @@ export function Footer() {
             <img
               src={asyadLogo}
               alt="Asyad Holding Group"
-              className="h-8 mb-6 brightness-0 invert opacity-80"
+              className="h-8 mb-6 brightness-0"
             />
-            <p className="text-primary-foreground/70 text-sm leading-relaxed mb-6">
+            <p className="text-foreground/80 text-sm leading-relaxed mb-6">
               A family owned holding group with 50 years of operational discipline, 
               building Saudi Arabia's future through strategic partnerships.
             </p>
             <div className="flex gap-3">
               <a
                 href="#"
-                className="w-10 h-10 bg-primary-foreground/10 rounded-lg flex items-center justify-center hover:bg-accent transition-colors"
+                className="w-10 h-10 bg-foreground/10 rounded-lg flex items-center justify-center hover:bg-foreground/20 transition-colors"
               >
                 <Linkedin className="w-5 h-5" />
               </a>
               <a
                 href="#"
-                className="w-10 h-10 bg-primary-foreground/10 rounded-lg flex items-center justify-center hover:bg-accent transition-colors"
+                className="w-10 h-10 bg-foreground/10 rounded-lg flex items-center justify-center hover:bg-foreground/20 transition-colors"
               >
                 <Twitter className="w-5 h-5" />
               </a>
@@ -60,13 +60,13 @@ export function Footer() {
 
           {/* Our Sectors */}
           <div>
-            <h4 className="font-display font-semibold text-lg mb-6">Our Sectors</h4>
+            <h4 className="font-display font-semibold text-lg mb-6 text-foreground">Our Sectors</h4>
             <ul className="space-y-3">
               {sectorLinks.map((link) => (
                 <li key={link.name}>
                   <a
                     href={link.href}
-                    className="text-sm text-primary-foreground/70 hover:text-accent transition-colors"
+                    className="text-sm text-foreground/80 hover:text-foreground transition-colors"
                   >
                     {link.name}
                   </a>
@@ -77,13 +77,13 @@ export function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h4 className="font-display font-semibold text-lg mb-6">Quick Links</h4>
+            <h4 className="font-display font-semibold text-lg mb-6 text-foreground">Quick Links</h4>
             <ul className="space-y-3">
               {quickLinks.map((link) => (
                 <li key={link.name}>
                   <a
                     href={link.href}
-                    className="text-sm text-primary-foreground/70 hover:text-accent transition-colors"
+                    className="text-sm text-foreground/80 hover:text-foreground transition-colors"
                   >
                     {link.name}
                   </a>
@@ -94,29 +94,29 @@ export function Footer() {
 
           {/* Contact Us */}
           <div>
-            <h4 className="font-display font-semibold text-lg mb-6">Contact Us</h4>
+            <h4 className="font-display font-semibold text-lg mb-6 text-foreground">Contact Us</h4>
             <div className="space-y-4">
               <div className="flex items-start gap-3">
-                <MapPin className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
-                <p className="text-sm text-primary-foreground/70">
+                <MapPin className="w-5 h-5 text-foreground flex-shrink-0 mt-0.5" />
+                <p className="text-sm text-foreground/80">
                   Asyad Holding Group<br />
                   Riyadh, Saudi Arabia
                 </p>
               </div>
               <div className="flex items-center gap-3">
-                <Phone className="w-5 h-5 text-accent flex-shrink-0" />
+                <Phone className="w-5 h-5 text-foreground flex-shrink-0" />
                 <a
                   href="tel:+966xxxxxxxxx"
-                  className="text-sm text-primary-foreground/70 hover:text-accent transition-colors"
+                  className="text-sm text-foreground/80 hover:text-foreground transition-colors"
                 >
                   +966 XX XXX XXXX
                 </a>
               </div>
               <div className="flex items-center gap-3">
-                <Mail className="w-5 h-5 text-accent flex-shrink-0" />
+                <Mail className="w-5 h-5 text-foreground flex-shrink-0" />
                 <a
                   href="mailto:info@asyadgroup.com"
-                  className="text-sm text-primary-foreground/70 hover:text-accent transition-colors"
+                  className="text-sm text-foreground/80 hover:text-foreground transition-colors"
                 >
                   info@asyadgroup.com
                 </a>
@@ -127,22 +127,22 @@ export function Footer() {
       </div>
 
       {/* Bottom Bar */}
-      <div className="border-t border-primary-foreground/10">
+      <div className="border-t border-foreground/10">
         <div className="container-elegant py-6">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-            <p className="text-sm text-primary-foreground/50">
+            <p className="text-sm text-foreground/60">
               © 2025 Asyad Holding Group. All rights reserved.
             </p>
             <div className="flex gap-6">
               <a
                 href="#"
-                className="text-sm text-primary-foreground/50 hover:text-accent transition-colors"
+                className="text-sm text-foreground/60 hover:text-foreground transition-colors"
               >
                 Privacy Policy
               </a>
               <a
                 href="#"
-                className="text-sm text-primary-foreground/50 hover:text-accent transition-colors"
+                className="text-sm text-foreground/60 hover:text-foreground transition-colors"
               >
                 Terms of Use
               </a>
