@@ -47,7 +47,7 @@ const stages = [
       "Government Procurement (NCP, GACA, ministries)",
       "Strategic Partners (inbound inquiries)",
       "Co-Investment Networks (Wisayah, Ortega family)",
-      "Industry Relationships (47 years of deal flow)"
+      "Industry Relationships (50 years of deal flow)"
     ]
   },
   {

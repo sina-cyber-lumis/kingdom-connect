@@ -21,7 +21,7 @@ const proofAnchors = [
   { value: "5", label: "FORTUNE 500", sublabel: "Partnerships" },
   { value: "51%", label: "SWISSPORT JV", sublabel: "Stake" },
   { value: "500", label: "SHELL STATIONS", sublabel: "Planned" },
-  { value: "47", label: "YEARS LOCAL", sublabel: "Expertise" }
+  { value: "50", label: "YEARS LOCAL", sublabel: "Expertise" }
 ];
 
 const partnerLogos = [
@@ -69,7 +69,7 @@ const shellReasons = [
   {
     icon: MapPin,
     title: "LOCAL MARKET MASTERY",
-    description: "47 years navigating Saudi regulatory environment, government relationships, cultural context. Understanding of regional fuel retail dynamics and consumer preferences."
+    description: "50 years navigating Saudi regulatory environment, government relationships, cultural context. Understanding of regional fuel retail dynamics and consumer preferences."
   },
   {
     icon: Building,
@@ -224,7 +224,7 @@ const ortegaReasons = [
   {
     icon: MapPin,
     title: "SAUDI MARKET ACCESS",
-    description: "47 years Saudi operational history. Regulatory navigation. Local market knowledge. Asyad provides Ortega family with trusted entry point for Saudi real estate opportunities."
+    description: "50 years Saudi operational history. Regulatory navigation. Local market knowledge. Asyad provides Ortega family with trusted entry point for Saudi real estate opportunities."
   },
   {
     icon: Award,
@@ -257,7 +257,7 @@ const consortiumReasons = [
   {
     icon: Clock,
     title: "LONG-TERM OPERATIONAL COMMITMENT",
-    description: "Airport concessions are 20+ year commitments. Munich Airport and DAA need partners who will be around for decades. Asyad's 47-year history and founder-led stability provide confidence."
+    description: "Airport concessions are 20+ year commitments. Munich Airport and DAA need partners who will be around for decades. Asyad's 50-year history and founder-led stability provide confidence."
   }
 ];
 
@@ -275,7 +275,7 @@ const partnerPattern = [
 const asyadDifference = [
   {
     icon: Clock,
-    title: "47 YEARS OF OPERATIONAL DISCIPLINE",
+    title: "50 YEARS OF OPERATIONAL DISCIPLINE",
     description: "We are not financial engineers. We are operators who have built expertise sector by sector over nearly five decades."
   },
   {
@@ -391,7 +391,7 @@ export default function GlobalPartners() {
             </p>
             
             <p className="text-lg text-muted-foreground mb-8">
-              Our 47 years of operational history provide what international partners cannot replicate:
+              Our 50 years of operational history provide what international partners cannot replicate:
             </p>
             
             <div className="grid md:grid-cols-2 gap-4 mb-12">
@@ -1172,7 +1172,7 @@ export default function GlobalPartners() {
               </p>
               <div className="flex flex-wrap justify-center gap-4 mb-12">
                 {[
-                  "47 years Saudi operational history",
+                  "50 years Saudi operational history",
                   "Proven execution across 6 strategic sectors",
                   "Governance meeting international standards",
                   "Track record validated by global partners",

@@ -39,7 +39,7 @@ export function Footer() {
               className="h-8 mb-6 brightness-0 invert opacity-80"
             />
             <p className="text-primary-foreground/70 text-sm leading-relaxed mb-6">
-              A family owned holding group with 47 years of operational discipline, 
+              A family owned holding group with 50 years of operational discipline, 
               building Saudi Arabia's future through strategic partnerships.
             </p>
             <div className="flex gap-3">

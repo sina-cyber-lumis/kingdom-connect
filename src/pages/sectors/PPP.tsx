@@ -494,7 +494,7 @@ export default function PPP() {
               From structuring to financial close to construction to operations, we have the governance, capital, and execution capability required to participate in Saudi Arabia's most strategic infrastructure priorities.
             </p>
             <p className="text-xl text-foreground font-semibold">
-              Less talk. More delivery. This is what 47 years of operational discipline looks like.
+              Less talk. More delivery. This is what 50 years of operational discipline looks like.
             </p>
           </motion.div>
         </div>

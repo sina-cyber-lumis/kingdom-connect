@@ -19,12 +19,12 @@ const differentiators = [
     icon: Globe,
     title: "Saudi Market Mastery",
     description:
-      "47 years navigating regulatory frameworks, cultural context, and government priorities.",
+      "50 years navigating regulatory frameworks, cultural context, and government priorities.",
   },
 ];
 
 const metrics = [
-  { value: "47", label: "Years", sublabel: "Operating" },
+  { value: "50", label: "Years", sublabel: "Operating" },
   { value: "6", label: "Sectors", sublabel: "Strategic Business" },
   { value: "SAR 2B+", label: "PPP", sublabel: "Projects Delivered" },
   { value: "3,500+", label: "Staff", sublabel: "ACGC Alone" },
@@ -59,7 +59,7 @@ export function WhoWeAre() {
             transition={{ delay: 0.1 }}
             className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mt-4 mb-6"
           >
-            47 Years of Operational Discipline
+            50 Years of Operational Discipline
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 20 }}

@@ -480,7 +480,7 @@ export default function Governance() {
               <p className="text-lg text-primary-foreground/80 leading-relaxed mb-8">
                 We identify opportunities with conviction. We partner with the best. We structure for aligned incentives. 
                 We secure financing through credibility. We operate for value creation. We exit when strategic objectives are met. 
-                This approach has sustained us for 47 years and will guide us for the next 47.
+                This approach has sustained us for 50 years and will guide us for the next 50.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button

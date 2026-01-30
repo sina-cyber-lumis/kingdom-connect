@@ -10,7 +10,7 @@ import petronasLogo from "@/assets/partners/petronas.png";
 import aramcoLogo from "@/assets/partners/aramco.png";
 
 const proofAnchors = [
-  { value: "47", label: "Years", sublabel: "Of Operations Since 1975" },
+  { value: "50", label: "Years", sublabel: "Of Operations Since 1975" },
   { value: "6", label: "Sectors", sublabel: "Infrastructure to Healthcare" },
   { value: "SAR 2.75B+", label: "Delivered", sublabel: "In PPP Projects" },
   { value: "5", label: "Global", sublabel: "Fortune 500 Partners" },
@@ -61,7 +61,7 @@ export function HeroSection() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-lg md:text-xl text-primary-foreground/80 max-w-2xl mb-10 leading-relaxed"
           >
-            Asyad Holding Group is a family owned holding group with 47 years of operational discipline, 
+            Asyad Holding Group is a family owned holding group with 50 years of operational discipline, 
             driving infrastructure, aviation, energy, healthcare, real estate, and public-private partnerships 
             across the Kingdom.
           </motion.p>

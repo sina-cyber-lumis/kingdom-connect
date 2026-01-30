@@ -1005,7 +1005,7 @@ export default function RealEstate() {
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-10">
               Whether you're an investor seeking yield-generating assets, a developer exploring joint ventures, 
               or a partner interested in Saudi Arabia's hospitality growth, Asyad brings operational discipline 
-              and 47 years of experience.
+              and 50 years of experience.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button
