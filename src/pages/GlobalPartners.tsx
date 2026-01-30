@@ -1051,7 +1051,7 @@ export default function GlobalPartners() {
       </section>
 
       {/* What These Partnerships Collectively Prove */}
-      <section className="section-padding bg-primary text-primary-foreground">
+      <section className="section-padding bg-black text-primary-foreground">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
