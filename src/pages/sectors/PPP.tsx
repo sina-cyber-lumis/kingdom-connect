@@ -150,7 +150,7 @@ export default function PPP() {
       </section>
 
       {/* Overview Section */}
-      <section className="py-12 lg:py-16 bg-background">
+      <section className="py-8 lg:py-12 bg-background">
         <div className="container-elegant">
           <div className="max-w-4xl mx-auto">
             <motion.h2
@@ -212,7 +212,7 @@ export default function PPP() {
       </section>
 
       {/* Strategic Approach */}
-      <section className="py-12 lg:py-16 bg-secondary/30">
+      <section className="py-8 lg:py-12 bg-secondary/30">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -248,7 +248,7 @@ export default function PPP() {
       </section>
 
       {/* Track Record */}
-      <section className="py-12 lg:py-16 bg-background">
+      <section className="py-8 lg:py-12 bg-background">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -304,7 +304,7 @@ export default function PPP() {
       </section>
 
       {/* Future Pipeline */}
-      <section className="py-12 lg:py-16 bg-secondary/30">
+      <section className="py-8 lg:py-12 bg-secondary/30">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -368,7 +368,7 @@ export default function PPP() {
       </section>
 
       {/* PPP Capabilities */}
-      <section className="py-12 lg:py-16 bg-background">
+      <section className="py-8 lg:py-12 bg-background">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -428,7 +428,7 @@ export default function PPP() {
       </section>
 
       {/* Vision 2030 Alignment */}
-      <section className="py-12 lg:py-16 bg-secondary/30">
+      <section className="py-8 lg:py-12 bg-secondary/30">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -479,7 +479,7 @@ export default function PPP() {
       </section>
 
       {/* Closing Statement */}
-      <section className="py-12 lg:py-16 bg-background">
+      <section className="py-8 lg:py-12 bg-background">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -501,7 +501,7 @@ export default function PPP() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-12 lg:py-16 bg-black text-primary-foreground">
+      <section className="py-8 lg:py-12 bg-black text-primary-foreground">
         <div className="container-elegant text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
