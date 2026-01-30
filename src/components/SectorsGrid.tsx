@@ -10,6 +10,7 @@ const sectors = [
     subsidiaries: ["Arabian Castles (ACGC)", "Four Corners International"],
     color: "from-blue-600 to-blue-800",
     image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80",
+    blackOverlay: true,
   },
   {
     icon: Handshake,
@@ -18,6 +19,7 @@ const sectors = [
     subsidiaries: ["East-West Pipeline Project", "Haradh & Wudayhi Compounds", "Abu Ali Residential"],
     color: "bronze",
     image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80",
+    blackOverlay: true,
   },
   {
     icon: Plane,
@@ -26,6 +28,7 @@ const sectors = [
     subsidiaries: ["Swissport Saudi Arabia", "Gate Gourmet AlSaudia", "United Fuel Company", "PrivatAir Saudi Arabia"],
     color: "from-sky-600 to-sky-800",
     image: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80",
+    blackOverlay: true,
   },
   {
     icon: Zap,
@@ -106,7 +109,7 @@ export function SectorsGrid() {
                   alt={sector.title}
                   className="w-full h-full object-cover"
                 />
-                <div className={`absolute inset-0 ${sector.color === 'bronze' ? 'bg-accent' : `bg-gradient-to-br ${sector.color}`} opacity-80`} />
+                <div className={`absolute inset-0 ${sector.blackOverlay ? 'bg-black/50' : sector.color === 'bronze' ? 'bg-accent opacity-80' : `bg-gradient-to-br ${sector.color} opacity-80`}`} />
                 <div className="absolute inset-0 p-6 flex flex-col justify-between">
                   <div className="flex items-start justify-between">
                     <div className={`w-12 h-12 ${sector.color === 'bronze' ? 'bg-foreground/20' : 'bg-white/20'} rounded-xl flex items-center justify-center backdrop-blur-sm`}>
