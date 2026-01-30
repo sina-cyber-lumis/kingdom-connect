@@ -455,7 +455,7 @@ export default function GlobalPartners() {
               className="bg-card rounded-2xl shadow-card overflow-hidden mb-8"
             >
               <div className="bg-accent p-8 flex items-center gap-6">
-                <img src={shellLogo} alt="Shell" className="h-16 w-auto" />
+                <img src={shellWhiteLogo} alt="Shell" className="h-16 w-auto brightness-0" />
                 <div className="text-black">
                   <h3 className="font-display text-2xl font-bold">Shell Brands International AG</h3>
                   <p className="text-black/80">Global Energy Leader</p>
@@ -619,7 +619,7 @@ export default function GlobalPartners() {
               className="bg-card rounded-2xl shadow-card overflow-hidden mb-8"
             >
               <div className="bg-accent p-8 flex items-center gap-6">
-                <img src={gateGourmetLogo} alt="Gate Gourmet" className="h-12 w-auto" />
+                <img src={gateGourmetLogo} alt="Gate Gourmet" className="h-12 w-auto brightness-0" />
                 <div className="text-black">
                   <h3 className="font-display text-2xl font-bold">Gate Gourmet (gategroup)</h3>
                   <p className="text-black/80">Global Leader in In-Flight Catering</p>
