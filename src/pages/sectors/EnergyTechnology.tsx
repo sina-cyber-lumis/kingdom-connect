@@ -8,7 +8,7 @@ import heroImage from "@/assets/sectors/energy-tech-hero.jpg";
 const proofAnchors = [
   { value: "500", label: "Shell Stations", sublabel: "Planned Nationwide" },
   { value: "20+", label: "Years IT Services", sublabel: "Government & Enterprise" },
-  { value: "KKIA", label: "Aviation Fueling", sublabel: "UFC Operations" },
+  { value: "PETRONAS", label: "Partner", sublabel: "Aviation Fueling" },
   { value: "Health Tech", label: "Platform", sublabel: "Hakeem Care" },
 ];
 
@@ -119,7 +119,7 @@ export default function EnergyTechnology() {
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-5 h-5 text-accent mt-0.5 flex-shrink-0" />
-                    <span><strong>UFC</strong> operates aviation fueling services at KKIA</span>
+                    <span><strong>PETRONAS</strong> partners with us on aviation fueling (UFC)</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-5 h-5 text-accent mt-0.5 flex-shrink-0" />

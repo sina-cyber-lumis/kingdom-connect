@@ -126,6 +126,10 @@ const partnerProof = [
   {
     partner: "Gate Gourmet",
     proof: "Selected Asyad for Jeddah operations. Gate Gourmet serves 200 million meals annually across 100+ kitchens globally. They selected Asyad to establish their Saudi presence."
+  },
+  {
+    partner: "PETRONAS",
+    proof: "Partnered with Asyad in UFC. PETRONAS is a global energy leader operating in 100+ countries. They trusted Asyad to operate aviation fueling infrastructure under their technical standards."
   }
 ];
 

@@ -12,7 +12,7 @@ const visionSectors = [
   {
     title: "Aviation — Tourism & Hajj/Umrah Capacity Expansion",
     content:
-      "Ground handling at 5 major airports (Swissport). In-flight catering facility operational in Jeddah serving peak Hajj/Umrah demand (Gate Gourmet, 200M+ meals annually). Aviation fueling infrastructure at KKIA Riyadh (UFC). Business aviation services supporting private sector mobility. Directly advancing the Kingdom's 30 million annual visitor target.",
+      "Ground handling at 5 major airports (Swissport). In-flight catering facility operational in Jeddah serving peak Hajj/Umrah demand (Gate Gourmet, 200M+ meals annually). Aviation fueling infrastructure at KKIA Riyadh (UFC/PETRONAS). Business aviation services supporting private sector mobility. Directly advancing the Kingdom's 30 million annual visitor target.",
   },
   {
     title: "Energy & Technology — Retail Modernization & Digital Economy",

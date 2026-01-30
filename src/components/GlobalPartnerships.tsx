@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import shellLogo from "@/assets/partners/shell-new.png";
 import swissportLogo from "@/assets/partners/swissport.png";
 import gateGourmetLogo from "@/assets/partners/gate-gourmet.svg";
+import petronasLogo from "@/assets/partners/petronas.png";
 import aramcoLogo from "@/assets/partners/aramco.png";
 import ortegaLogo from "@/assets/partners/ortega-family.jpg";
 
@@ -22,6 +23,11 @@ const partners = [
     name: "Gate Gourmet",
     logo: gateGourmetLogo,
     description: "In-flight catering JV, Jeddah facility operational 2024.",
+  },
+  {
+    name: "PETRONAS",
+    logo: petronasLogo,
+    description: "Technical partner, aviation fueling services at KKIA.",
   },
   {
     name: "Aramco",
