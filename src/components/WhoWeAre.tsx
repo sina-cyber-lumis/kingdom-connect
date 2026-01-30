@@ -33,7 +33,7 @@ const metrics = [
 
 export function WhoWeAre() {
   return (
-    <section id="about" className="section-padding bg-background">
+    <section id="about" className="pt-20 lg:pt-28 pb-10 lg:pb-14 bg-background">
       <div className="container-elegant">
         {/* Section Header */}
         <div className="max-w-3xl mb-16">
