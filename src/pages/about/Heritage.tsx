@@ -106,7 +106,7 @@ export default function Heritage() {
               <p className="text-lg md:text-xl text-primary-foreground/80 max-w-2xl leading-relaxed">
                 Asyad was founded in 1975 by Eng. Osama Alsayed with a single focus: deliver infrastructure 
                 projects that meet the highest standards of quality and reliability. What began as a construction 
-                business in the Kingdom's formative years has evolved into a multi-sector investment platform 
+                business in the Kingdom's formative years has evolved into a family owned holding group 
                 operating across six strategic industries.
               </p>
             </motion.div>

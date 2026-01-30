@@ -34,7 +34,7 @@ import { z } from "zod";
 
 const inquiryTypes = [
   { icon: Handshake, title: "Joint Ventures & Strategic Partnerships", description: "Global corporations seeking Saudi market entry across our six business sectors" },
-  { icon: Users, title: "Co-Investment Opportunities", description: "Institutional investors, family offices, sovereign wealth funds interested in co-investing in Vision 2030-aligned projects" },
+  { icon: Users, title: "Co-Investment Opportunities", description: "Institutional investors, sovereign wealth funds interested in co-investing in Vision 2030-aligned projects" },
   { icon: Landmark, title: "PPP & Infrastructure Projects", description: "Government entities and public authorities exploring public-private partnerships" },
   { icon: Building2, title: "Market Entry Support", description: "International brands requiring local partner for regulatory navigation, operational execution, and market access" },
 ];
