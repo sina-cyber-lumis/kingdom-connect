@@ -55,7 +55,7 @@ const sectors = [
 
 export function SectorsGrid() {
   return (
-    <section id="sectors" className="section-padding bg-secondary/30">
+    <section id="sectors" className="pt-20 lg:pt-28 pb-10 lg:pb-14 bg-secondary/30">
       <div className="container-elegant">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
