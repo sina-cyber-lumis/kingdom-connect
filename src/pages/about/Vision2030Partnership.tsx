@@ -322,7 +322,7 @@ export default function Vision2030Partnership() {
         </section>
 
         {/* Cross-Sector Summary */}
-        <section className="section-padding bg-primary">
+        <section className="section-padding bg-black">
           <div className="container-elegant">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -409,7 +409,7 @@ export default function Vision2030Partnership() {
         </section>
 
         {/* Closing Statement */}
-        <section className="section-padding bg-gradient-navy">
+        <section className="section-padding bg-black">
           <div className="container-elegant">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
