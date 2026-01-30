@@ -235,7 +235,7 @@ export default function Heritage() {
         </section>
 
         {/* CTA Section */}
-        <section className="section-padding bg-gradient-navy">
+        <section className="section-padding bg-black">
           <div className="container-elegant text-center">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
