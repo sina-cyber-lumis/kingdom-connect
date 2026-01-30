@@ -172,7 +172,7 @@ const capabilities = [
   {
     icon: Handshake,
     title: "Attract Global Partners",
-    description: "Financial credibility attracts Shell, Swissport, Gate Gourmet, PETRONAS. They need partners with capital strength."
+    description: "Financial credibility attracts Shell, Swissport, Gate Gourmet. They need partners with capital strength."
   },
   {
     icon: TrendingUp,
