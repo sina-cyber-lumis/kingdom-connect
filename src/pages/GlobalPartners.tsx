@@ -951,7 +951,7 @@ export default function GlobalPartners() {
               className="bg-card rounded-2xl shadow-card overflow-hidden mb-8"
             >
               <div className="bg-accent p-8">
-                <div className="flex flex-wrap items-center gap-8 text-black">
+                <div className="flex flex-wrap justify-center items-center gap-12 text-black">
                   <div className="flex items-center gap-4">
                     <div className="w-14 h-14 bg-white rounded-full flex items-center justify-center">
                       <Plane className="w-7 h-7 text-black" />
