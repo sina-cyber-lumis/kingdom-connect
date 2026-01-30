@@ -41,7 +41,7 @@ export function HeroSection() {
           >
             <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/20 text-accent-light text-sm font-medium mb-6">
               <Building2 className="w-4 h-4" />
-              Multi-Sector Investment Platform
+              Family Owned Holding Group
             </span>
           </motion.div>
 
@@ -61,7 +61,7 @@ export function HeroSection() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-lg md:text-xl text-primary-foreground/80 max-w-2xl mb-10 leading-relaxed"
           >
-            Asyad Holding Group is a multi-sector investment platform with 47 years of operational discipline, 
+            Asyad Holding Group is a family owned holding group with 47 years of operational discipline, 
             driving infrastructure, aviation, energy, healthcare, real estate, and public-private partnerships 
             across the Kingdom.
           </motion.p>

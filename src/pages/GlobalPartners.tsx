@@ -873,7 +873,7 @@ export default function GlobalPartners() {
                   <Building2 className="w-8 h-8 text-slate-700" />
                 </div>
                 <div className="text-white">
-                  <h3 className="font-display text-2xl font-bold">Pontegadea Inversiones (Ortega Family Office)</h3>
+                  <h3 className="font-display text-2xl font-bold">Pontegadea Inversiones (Ortega Family)</h3>
                   <p className="text-white/80">World-Class Entrepreneurial Capital</p>
                 </div>
               </div>

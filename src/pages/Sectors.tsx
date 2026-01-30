@@ -234,7 +234,7 @@ export default function Sectors() {
             transition={{ delay: 0.2 }}
             className="text-xl text-primary-foreground/80 max-w-4xl mx-auto mb-8"
           >
-            For 47 years, Asyad has systematically built a diversified portfolio across infrastructure, public-private partnerships, aviation, energy, technology, real estate, and healthcare. Each sector advances Saudi Arabia's Vision 2030 objectives. Together, they create a resilient, multi-sector investment platform.
+            For 47 years, Asyad has systematically built a diversified portfolio across infrastructure, public-private partnerships, aviation, energy, technology, real estate, and healthcare. Each sector advances Saudi Arabia's Vision 2030 objectives. Together, they create a resilient, family owned holding group.
           </motion.p>
           
           {/* Proof Anchors */}
