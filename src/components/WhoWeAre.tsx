@@ -121,7 +121,7 @@ export function WhoWeAre() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.05 }}
-                className="metric-card bg-primary-foreground/5 rounded-xl hover:bg-primary-foreground/10 transition-colors"
+                className="metric-card bg-primary-foreground/15 rounded-xl hover:bg-primary-foreground/20 transition-colors"
               >
                 <span className="font-display text-2xl md:text-3xl font-bold text-accent-light">
                   {metric.value}
