@@ -37,6 +37,7 @@ const sectors = [
     subsidiaries: ["Wafi Energy (Shell Licensee)", "SNC (Systems Integration)", "Hakeem Care (Health Tech)", "ATTS (Power & Water)"],
     color: "from-amber-600 to-amber-800",
     image: "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800&q=80",
+    blackOverlay: true,
   },
   {
     icon: Home,
@@ -45,6 +46,7 @@ const sectors = [
     subsidiaries: ["M Hotel by Millennium", "Sarah Village Compound", "Bulgari Hotel Paris", "Commercial Developments"],
     color: "from-rose-600 to-rose-800",
     image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80",
+    blackOverlay: true,
   },
   {
     icon: Heart,
@@ -53,6 +55,7 @@ const sectors = [
     subsidiaries: ["European Medical Center", "Al-Manar Medical Center", "MRC Cure", "Deef Pharmaceutical", "Swiss Lab"],
     color: "from-violet-600 to-violet-800",
     image: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&q=80",
+    blackOverlay: true,
   },
 ];
 
@@ -112,12 +115,12 @@ export function SectorsGrid() {
                 <div className={`absolute inset-0 ${sector.blackOverlay ? 'bg-black/50' : sector.color === 'bronze' ? 'bg-accent opacity-80' : `bg-gradient-to-br ${sector.color} opacity-80`}`} />
                 <div className="absolute inset-0 p-6 flex flex-col justify-between">
                   <div className="flex items-start justify-between">
-                    <div className={`w-12 h-12 ${sector.color === 'bronze' ? 'bg-foreground/20' : 'bg-white/20'} rounded-xl flex items-center justify-center backdrop-blur-sm`}>
-                      <sector.icon className={`w-6 h-6 ${sector.color === 'bronze' ? 'text-foreground' : 'text-white'}`} />
+                    <div className="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center backdrop-blur-sm">
+                      <sector.icon className="w-6 h-6 text-white" />
                     </div>
-                    <ArrowRight className={`w-5 h-5 ${sector.color === 'bronze' ? 'text-foreground/60 group-hover:text-foreground' : 'text-white/60 group-hover:text-white'} group-hover:translate-x-1 transition-all`} />
+                    <ArrowRight className="w-5 h-5 text-white/60 group-hover:text-white group-hover:translate-x-1 transition-all" />
                   </div>
-                  <h3 className={`font-display text-xl font-bold ${sector.color === 'bronze' ? 'text-foreground' : 'text-white'}`}>
+                  <h3 className="font-display text-xl font-bold text-white">
                     {sector.title}
                   </h3>
                 </div>
