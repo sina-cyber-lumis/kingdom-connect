@@ -513,11 +513,11 @@ export default function Aviation() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
-                className="bg-sky-600 text-white rounded-2xl p-6 text-center"
+                className="bg-accent rounded-2xl p-6 text-center"
               >
-                <div className="font-display text-2xl md:text-3xl font-bold">{stat.value}</div>
-                <div className="text-xs uppercase tracking-wider mt-1 text-sky-100">{stat.label}</div>
-                <div className="text-xs text-sky-200">{stat.sublabel}</div>
+                <div className="font-display text-2xl md:text-3xl font-bold text-foreground">{stat.value}</div>
+                <div className="text-xs uppercase tracking-wider mt-1 text-foreground">{stat.label}</div>
+                <div className="text-xs text-foreground/80">{stat.sublabel}</div>
               </motion.div>
             ))}
           </div>
