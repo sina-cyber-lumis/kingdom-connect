@@ -121,7 +121,7 @@ export default function Aviation() {
       </section>
 
       {/* Overview Section */}
-      <section className="section-padding bg-background">
+      <section className="py-12 lg:py-16 bg-background">
         <div className="container-elegant">
           <div className="max-w-4xl mx-auto">
             <motion.h2
@@ -171,7 +171,7 @@ export default function Aviation() {
       </section>
 
       {/* Swissport Section */}
-      <section className="section-padding bg-secondary/30">
+      <section className="py-12 lg:py-16 bg-secondary/30">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -236,7 +236,7 @@ export default function Aviation() {
       </section>
 
       {/* Gate Gourmet Section */}
-      <section className="section-padding bg-background">
+      <section className="py-12 lg:py-16 bg-background">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -313,7 +313,7 @@ export default function Aviation() {
       </section>
 
       {/* UFC Section */}
-      <section className="section-padding bg-secondary/30">
+      <section className="py-12 lg:py-16 bg-secondary/30">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -376,7 +376,7 @@ export default function Aviation() {
       </section>
 
       {/* PASA Section */}
-      <section className="section-padding bg-background">
+      <section className="py-12 lg:py-16 bg-background">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -428,7 +428,7 @@ export default function Aviation() {
       </section>
 
       {/* Integrated Platform */}
-      <section className="section-padding bg-secondary/30">
+      <section className="py-12 lg:py-16 bg-secondary/30">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -472,7 +472,7 @@ export default function Aviation() {
       </section>
 
       {/* Vision 2030 Alignment */}
-      <section className="section-padding bg-background">
+      <section className="py-12 lg:py-16 bg-background">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -525,7 +525,7 @@ export default function Aviation() {
       </section>
 
       {/* Closing Statement */}
-      <section className="section-padding bg-secondary/30">
+      <section className="py-12 lg:py-16 bg-secondary/30">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -547,7 +547,7 @@ export default function Aviation() {
       </section>
 
       {/* CTA Section */}
-      <section className="section-padding bg-black text-primary-foreground">
+      <section className="py-12 lg:py-16 bg-black text-primary-foreground">
         <div className="container-elegant text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
