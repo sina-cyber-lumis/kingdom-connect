@@ -186,8 +186,8 @@ export default function InvestmentMethodology() {
       <Header />
       <main>
         {/* Hero Section */}
-        <section className="relative min-h-[60vh] flex items-center overflow-hidden bg-primary">
-          <div className="absolute inset-0 bg-gradient-to-br from-primary via-primary to-primary-dark" />
+        <section className="relative min-h-[60vh] flex items-center overflow-hidden bg-black">
+          <div className="absolute inset-0 bg-black" />
           <div className="absolute inset-0 opacity-10">
             <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_50%,rgba(212,175,55,0.3),transparent_50%)]" />
           </div>
