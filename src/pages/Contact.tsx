@@ -134,8 +134,8 @@ export default function Contact() {
       <Header />
       <main>
         {/* Hero Section */}
-        <section className="relative min-h-[50vh] flex items-center overflow-hidden bg-primary">
-          <div className="absolute inset-0 bg-gradient-to-br from-primary via-primary to-primary-dark" />
+        <section className="relative min-h-[50vh] flex items-center overflow-hidden bg-black">
+          <div className="absolute inset-0 bg-black" />
           <div className="absolute inset-0 opacity-10">
             <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_50%,rgba(212,175,55,0.3),transparent_50%)]" />
           </div>
@@ -533,7 +533,7 @@ export default function Contact() {
         </section>
 
         {/* What to Expect */}
-        <section className="py-20 bg-primary">
+        <section className="py-20 bg-black">
           <div className="container-elegant">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
