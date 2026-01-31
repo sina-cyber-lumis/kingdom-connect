@@ -191,12 +191,12 @@ export default function Aviation() {
             viewport={{ once: true }}
             className="bg-card rounded-2xl shadow-card overflow-hidden"
           >
-            <div className="bg-gradient-to-r from-red-600 to-red-800 p-8 text-white">
+            <div className="bg-accent p-8">
               <div className="flex flex-col md:flex-row md:items-center gap-6">
-                <img src={swissportLogo} alt="Swissport" className="h-16 object-contain bg-white rounded-lg p-2" />
+                <img src={swissportLogo} alt="Swissport" className="h-16 object-contain rounded-lg p-2 brightness-0" />
                 <div>
-                  <p className="text-red-100 mb-1">Joint Venture: 51% Swissport International AG / 49% Asyad Holding Group</p>
-                  <p className="text-red-100">Founded: 2016 | Operational Footprint: 5 major Saudi airports</p>
+                  <p className="text-foreground mb-1">Joint Venture: 51% Swissport International AG / 49% Asyad Holding Group</p>
+                  <p className="text-foreground">Founded: 2016 | Operational Footprint: 5 major Saudi airports</p>
                 </div>
               </div>
             </div>
@@ -256,13 +256,13 @@ export default function Aviation() {
             viewport={{ once: true }}
             className="bg-card rounded-2xl shadow-card overflow-hidden"
           >
-            <div className="bg-gradient-to-r from-green-600 to-green-800 p-8 text-white">
+            <div className="bg-accent p-8">
               <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
                 <div>
-                  <h3 className="font-display text-2xl font-bold mb-2">Gate Gourmet Al Saudia</h3>
-                  <p className="text-green-100">Supported by Gate Gourmet Group (Switzerland) | Established: Late 2023 | Operations Launch: 2024</p>
+                  <h3 className="font-display text-2xl font-bold text-foreground mb-2">Gate Gourmet Al Saudia</h3>
+                  <p className="text-foreground">Supported by Gate Gourmet Group (Switzerland) | Established: Late 2023 | Operations Launch: 2024</p>
                 </div>
-                <Utensils className="w-16 h-16 text-green-200" />
+                <Utensils className="w-16 h-16 text-foreground" />
               </div>
             </div>
             
@@ -333,13 +333,13 @@ export default function Aviation() {
             viewport={{ once: true }}
             className="bg-card rounded-2xl shadow-card overflow-hidden"
           >
-            <div className="bg-gradient-to-r from-amber-600 to-amber-800 p-8 text-white">
+            <div className="bg-accent p-8">
               <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
                 <div>
-                  <h3 className="font-display text-2xl font-bold mb-2">United Fuel Company</h3>
-                  <p className="text-amber-100">Aviation Fueling Services | Established: 2013 | Operations: King Khalid International Airport (Riyadh)</p>
+                  <h3 className="font-display text-2xl font-bold text-foreground mb-2">United Fuel Company</h3>
+                  <p className="text-foreground">Aviation Fueling Services | Established: 2013 | Operations: King Khalid International Airport (Riyadh)</p>
                 </div>
-                <Fuel className="w-16 h-16 text-amber-200" />
+                <Fuel className="w-16 h-16 text-foreground" />
               </div>
             </div>
             
@@ -396,13 +396,13 @@ export default function Aviation() {
             viewport={{ once: true }}
             className="bg-card rounded-2xl shadow-card overflow-hidden"
           >
-            <div className="bg-gradient-to-r from-violet-600 to-violet-800 p-8 text-white">
+            <div className="bg-accent p-8">
               <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
                 <div>
-                  <h3 className="font-display text-2xl font-bold mb-2">PrivatAir Saudi Arabia</h3>
-                  <p className="text-violet-100">Established: 2011 | Full-scale business aviation company | Third-party aircraft management and ancillary services</p>
+                  <h3 className="font-display text-2xl font-bold text-foreground mb-2">PrivatAir Saudi Arabia</h3>
+                  <p className="text-foreground">Established: 2011 | Full-scale business aviation company | Third-party aircraft management and ancillary services</p>
                 </div>
-                <Settings className="w-16 h-16 text-violet-200" />
+                <Settings className="w-16 h-16 text-foreground" />
               </div>
             </div>
             
