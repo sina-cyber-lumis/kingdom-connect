@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ArrowRight, Zap, Fuel, Server, Shield, Network, Phone, Heart, Home, Calendar, Video, Activity, MapPin, Wrench, Settings, Cpu, Building, Coffee, ShoppingCart, CheckCircle2, TrendingUp } from "lucide-react";
+import { ArrowRight, Zap, Fuel, Shield, Building, Settings, Wrench, MapPin, ShoppingCart, Coffee, TrendingUp, CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -7,9 +7,47 @@ import heroImage from "@/assets/sectors/energy-tech-hero.jpg";
 
 const proofAnchors = [
   { value: "500", label: "Shell Stations", sublabel: "Planned Nationwide" },
-  { value: "20+", label: "Years IT Services", sublabel: "Government & Enterprise" },
-  { value: "4", label: "Branches", sublabel: "ATTS Kingdom-wide" },
-  { value: "Health Tech", label: "Platform", sublabel: "Hakeem Care" },
+  { value: "Shell", label: "Exclusive Licensee", sublabel: "Wafi Energy" },
+  { value: "Power", label: "& Water Services", sublabel: "ATTS Operations" },
+  { value: "4", label: "ATTS Branches", sublabel: "Kingdom-wide" },
+];
+
+const shellStandards = [
+  { label: "Fuel Quality", desc: "Rigorous testing and quality control" },
+  { label: "Safety Protocols", desc: "Fire safety, spill prevention, emergency response. Mandatory training for all staff and contractors. Incident reporting and learning systems. Audits and inspections to ensure compliance. Emergency response plans for potential crises." },
+  { label: "Environmental Compliance", desc: "Emissions control, waste management, sustainability" },
+  { label: "Customer Service", desc: "Training programs, service excellence metrics" },
+  { label: "Brand Standards", desc: "Ensured through Retail on Brand tool covering MVI, Mobility Fuels, Global Mobility Standard Uniform, Shell SELECT Gen 5 Store & Shell Café, Brand Partner Alliances" },
+];
+
+const attsPowerServices = [
+  "Inspection and overhaul of power plants",
+  "Sale of OEM (Original Equipment Manufacturer) spare parts",
+  "Generation issue solutions and troubleshooting",
+  "Major and minor overhauls",
+  "Life assessments and equipment evaluation",
+  "Repair and refurbishment services"
+];
+
+const attsDieselServices = [
+  "Diesel engine repair and maintenance",
+  "Emergency response and troubleshooting",
+  "Preventive maintenance programs",
+  "Performance optimization"
+];
+
+const attsSpecialtyServices = [
+  "Specialty chemicals for power generation",
+  "Fuel additives and treatment solutions",
+  "Water treatment for power and utility applications"
+];
+
+const attsClients = [
+  "Industrial facilities",
+  "Residential developments",
+  "Vision 2030 mega-projects (NEOM, Red Sea Project, Qiddiya)",
+  "Government infrastructure",
+  "Private sector operations"
 ];
 
 export default function EnergyTechnology() {
@@ -22,7 +60,7 @@ export default function EnergyTechnology() {
         <div className="absolute inset-0">
           <img
             src={heroImage}
-            alt="Energy & Technology Infrastructure"
+            alt="Energy Infrastructure"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-primary/95 via-primary/80 to-primary/60" />
@@ -38,7 +76,7 @@ export default function EnergyTechnology() {
             >
               <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/20 text-accent-light text-sm font-medium mb-6">
                 <Zap className="w-4 h-4" />
-                Energy & Technology
+                Energy
               </span>
             </motion.div>
 
@@ -48,8 +86,8 @@ export default function EnergyTechnology() {
               transition={{ duration: 0.6, delay: 0.1 }}
               className="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-primary-foreground leading-tight mb-6"
             >
-              Powering Saudi Arabia.{" "}
-              <span className="text-accent-light">Digitizing the Future.</span>
+              Modernizing Saudi Arabia's{" "}
+              <span className="text-accent-light">Energy Retail Infrastructure</span>
             </motion.h1>
 
             <motion.p
@@ -58,8 +96,8 @@ export default function EnergyTechnology() {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="text-lg md:text-xl text-primary-foreground/80 max-w-2xl mb-10 leading-relaxed"
             >
-              Shell exclusive fuel retail licensee. Systems integration. Health tech innovation. 
-              Power and water infrastructure.
+              500 Shell-branded fuel stations planned. Power and water infrastructure services. 
+              Advancing the Kingdom's energy sector transformation.
             </motion.p>
           </div>
 
@@ -87,66 +125,79 @@ export default function EnergyTechnology() {
         </div>
       </section>
 
-      {/* Overview Section */}
-      <section className="py-20 bg-background">
+      {/* Overview & Strategic Positioning */}
+      <section className="py-12 lg:py-16 bg-background">
         <div className="container-elegant">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="max-w-4xl"
-          >
-            <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mb-8">
+          <div className="max-w-4xl mx-auto">
+            <motion.h2
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              className="font-display text-3xl md:text-4xl font-bold text-foreground mb-8"
+            >
               Overview & Strategic Positioning
-            </h2>
-            <div className="prose prose-lg max-w-none text-muted-foreground space-y-6">
-              <p>
-                Asyad's Energy & Technology sector spans fuel retail modernization, power and water 
-                infrastructure services, systems integration, cybersecurity, and healthcare digitization. 
-                This portfolio reflects Vision 2030's dual focus: transforming traditional energy sectors 
-                while accelerating digital economy development.
+            </motion.h2>
+            
+            <motion.p
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.1 }}
+              className="text-lg text-muted-foreground mb-8"
+            >
+              Asyad's Energy sector spans fuel retail modernization, and power & water infrastructure services. 
+              This portfolio reflects Vision 2030's dual focus: transforming traditional energy sectors while 
+              accelerating the economy's development.
+            </motion.p>
+
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.2 }}
+              className="bg-accent/10 border border-accent/20 rounded-2xl p-8 mb-8"
+            >
+              <h3 className="font-display text-xl font-bold text-foreground mb-4">Our Competitive Advantage</h3>
+              <p className="text-foreground font-semibold mb-3">
+                We bring global brands and best practices to Saudi Arabia's energy markets.
               </p>
-              <div className="bg-primary/5 border-l-4 border-accent p-6 rounded-r-lg">
-                <h3 className="font-display text-xl font-bold text-foreground mb-4">Our Competitive Advantage</h3>
-                <p className="mb-4">
-                  We bring global brands and best practices to Saudi Arabia's energy and technology markets.
-                </p>
-                <ul className="space-y-2">
-                  <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-5 h-5 text-accent mt-0.5 flex-shrink-0" />
-                    <span><strong>Shell</strong> chose Asyad as its exclusive fuel station licensee (500 stations planned)</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-5 h-5 text-accent mt-0.5 flex-shrink-0" />
-                    <span><strong>SNC</strong> has served government and enterprise clients for 20+ years</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-5 h-5 text-accent mt-0.5 flex-shrink-0" />
-                    <span><strong>Hakeem Care</strong> is digitizing healthcare access across the Kingdom</span>
-                  </li>
-                </ul>
+              <div className="flex items-start gap-2 mb-4">
+                <CheckCircle2 className="w-5 h-5 text-accent mt-0.5 shrink-0" />
+                <span className="text-muted-foreground">
+                  <strong className="text-foreground">Shell</strong> chose Asyad as its exclusive fuel station licensee (500 stations planned)
+                </span>
               </div>
-              <p>
-                <strong>Why this matters:</strong> International energy and technology leaders cannot replicate 
-                Asyad's combination of 50 years of Saudi market knowledge, regulatory navigation capability 
-                (Ministry of Energy, CITC, MOH), workforce recruitment and Saudization compliance, and 
-                operational discipline meeting global brand standards.
+              <p className="text-muted-foreground mb-3">
+                <strong className="text-foreground">Why this matters:</strong> International energy leaders cannot replicate Asyad's combination of:
               </p>
-            </div>
-          </motion.div>
+              <div className="grid md:grid-cols-2 gap-3">
+                {[
+                  "47 years of Saudi market knowledge",
+                  "Regulatory navigation capability (Ministry of Energy, CITC, MOH)",
+                  "Workforce recruitment and Saudization compliance",
+                  "Operational discipline meeting global brand standards"
+                ].map((item, i) => (
+                  <div key={i} className="flex items-start gap-2 text-muted-foreground">
+                    <CheckCircle2 className="w-4 h-4 text-accent mt-0.5 shrink-0" />
+                    <span>{item}</span>
+                  </div>
+                ))}
+              </div>
+            </motion.div>
+          </div>
         </div>
       </section>
 
-      {/* Energy Division */}
-      <section className="py-20 bg-muted/30">
+      {/* ═══════════════════════════════════════════════════════ */}
+      {/* WAFI ENERGY / SHELL */}
+      {/* ═══════════════════════════════════════════════════════ */}
+      <section className="py-12 lg:py-16 bg-secondary/30">
         <div className="container-elegant">
           <motion.div
-            initial={{ opacity: 0, y: 30 }}
+            initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="mb-16"
+            className="mb-12"
           >
             <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-sm font-medium mb-4">
               <Fuel className="w-4 h-4" />
@@ -157,33 +208,41 @@ export default function EnergyTechnology() {
             </h2>
           </motion.div>
 
-          {/* Shell Partnership */}
+          {/* Partnership Overview */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="bg-white rounded-2xl p-8 shadow-elegant mb-12"
+            className="bg-card rounded-2xl shadow-card overflow-hidden mb-12"
           >
-            <h3 className="font-display text-2xl font-bold text-foreground mb-6">Partnership Overview</h3>
-            <div className="grid md:grid-cols-2 gap-8">
-              <div>
-                <h4 className="font-semibold text-foreground mb-4">Exclusive Licensing Agreement</h4>
-                <ul className="space-y-3 text-muted-foreground">
-                  <li><strong>Licensor:</strong> Shell Brands International AG</li>
-                  <li><strong>Licensee:</strong> Wafi Energy Company LLC (Asyad subsidiary)</li>
-                  <li><strong>Scope:</strong> Exclusive rights to represent Shell brand for fuel stations across Saudi Arabia</li>
-                  <li><strong>Target:</strong> 500 Shell-branded fuel stations</li>
-                </ul>
-              </div>
-              <div>
-                <h4 className="font-semibold text-foreground mb-4">About Shell</h4>
-                <ul className="space-y-3 text-muted-foreground">
-                  <li><strong>Footprint:</strong> 44,000+ service stations globally across 99+ countries</li>
-                  <li><strong>Scale:</strong> One of the world's largest energy companies</li>
-                  <li><strong>Diversification:</strong> Prominent player in LNG, renewable energy (wind, solar, hydrogen)</li>
-                  <li><strong>Brand Equity:</strong> Recognized globally for quality, innovation, operational excellence</li>
-                </ul>
+            <div className="bg-accent p-8">
+              <h3 className="font-display text-2xl font-bold text-foreground mb-2">Partnership Overview</h3>
+              <p className="text-foreground">Exclusive Licensing Agreement with Shell Brands International AG</p>
+            </div>
+            <div className="p-8">
+              <div className="grid md:grid-cols-2 gap-8">
+                <div>
+                  <h4 className="font-semibold text-foreground mb-4">Exclusive Licensing Agreement</h4>
+                  <ul className="space-y-3 text-muted-foreground">
+                    <li><strong className="text-foreground">Licensor:</strong> Shell Brands International AG</li>
+                    <li><strong className="text-foreground">Licensee:</strong> Wafi Energy Company LLC (Asyad subsidiary)</li>
+                    <li><strong className="text-foreground">Scope:</strong> Exclusive rights to represent Shell brand for fuel stations across Saudi Arabia</li>
+                    <li><strong className="text-foreground">Target:</strong> 500 Shell-branded fuel stations</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 className="font-semibold text-foreground mb-4">About Shell</h4>
+                  <p className="text-muted-foreground mb-3">Global Energy Leader:</p>
+                  <ul className="space-y-3 text-muted-foreground">
+                    <li><strong className="text-foreground">Footprint:</strong> 44,000+ service stations globally across 99+ countries. 40,000+ Shell branded locations worldwide, 88,000 public charge points for EVs in 80+ markets</li>
+                    <li><strong className="text-foreground">Scale:</strong> One of the world's largest energy companies</li>
+                    <li><strong className="text-foreground">Diversification:</strong> Prominent player in LNG, renewable energy (wind, solar, hydrogen)</li>
+                    <li><strong className="text-foreground">Brand Equity:</strong> Recognized globally for quality, innovation, operational excellence</li>
+                  </ul>
+                  <p className="text-muted-foreground mt-3">
+                    <strong className="text-foreground">Why Shell chose Asyad:</strong> Local market mastery, retail infrastructure development capability, workforce recruitment, long-term commitment to building network
+                  </p>
+                </div>
               </div>
             </div>
           </motion.div>
@@ -193,487 +252,368 @@ export default function EnergyTechnology() {
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
             className="mb-12"
           >
             <h3 className="font-display text-2xl font-bold text-foreground mb-8">Wafi Strategic Goals</h3>
             <div className="grid md:grid-cols-3 gap-8">
-              <div className="bg-white rounded-xl p-6 shadow-elegant">
+              {/* 1. Network Expansion */}
+              <div className="bg-card rounded-xl p-6 shadow-card">
                 <div className="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center mb-4">
                   <MapPin className="w-6 h-6 text-accent" />
                 </div>
-                <h4 className="font-display text-xl font-bold text-foreground mb-4">Network Expansion</h4>
+                <h4 className="font-display text-xl font-bold text-foreground mb-4">1. Network Expansion</h4>
                 <p className="text-muted-foreground mb-4">
                   Establish network of ~500 Shell-branded fuel stations throughout Saudi Arabia
                 </p>
+                <p className="text-sm text-accent font-semibold uppercase tracking-wider mb-3">Phased Rollout:</p>
                 <ul className="space-y-2 text-sm text-muted-foreground">
-                  <li><strong>Phase 1:</strong> Major urban centers (Riyadh, Jeddah, Dammam)</li>
-                  <li><strong>Phase 2:</strong> Secondary cities and provincial capitals</li>
-                  <li><strong>Phase 3:</strong> Highway corridors and intercity routes</li>
-                  <li><strong>Phase 4:</strong> Rural and emerging areas</li>
+                  <li><strong className="text-foreground">Phase 1:</strong> Major urban centers (Riyadh, Jeddah, Dammam, Makkah, Medina)</li>
+                  <li><strong className="text-foreground">Phase 2:</strong> Secondary cities and provincial capitals</li>
+                  <li><strong className="text-foreground">Phase 3:</strong> Highway corridors and intercity routes</li>
+                  <li><strong className="text-foreground">Phase 4:</strong> Rural and emerging areas</li>
                 </ul>
+                <p className="text-xs text-muted-foreground mt-3">Timeline: Multi-year phased deployment aligned with site acquisition and construction capacity</p>
               </div>
 
-              <div className="bg-white rounded-xl p-6 shadow-elegant">
+              {/* 2. Customer-Centric Services */}
+              <div className="bg-card rounded-xl p-6 shadow-card">
                 <div className="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center mb-4">
                   <ShoppingCart className="w-6 h-6 text-accent" />
                 </div>
-                <h4 className="font-display text-xl font-bold text-foreground mb-4">Customer-Centric Services</h4>
+                <h4 className="font-display text-xl font-bold text-foreground mb-4">2. Customer-Centric Services</h4>
                 <p className="text-muted-foreground mb-4">
-                  Position Shell gas stations as the preferred destination for motorists
+                  Position Shell gas stations as the preferred destination for motorists and passengers
                 </p>
-                <div className="space-y-3 text-sm">
-                  <div className="flex items-center gap-2 text-muted-foreground">
-                    <Fuel className="w-4 h-4 text-accent" />
-                    <span>Premium fuel grades & alternatives</span>
+                <div className="space-y-4">
+                  <div className="bg-secondary/50 rounded-lg p-4">
+                    <div className="flex items-center gap-2 mb-2">
+                      <Fuel className="w-4 h-4 text-accent" />
+                      <span className="font-semibold text-foreground text-sm">Fuel Retail</span>
+                    </div>
+                    <ul className="text-xs text-muted-foreground space-y-1">
+                      <li>» Premium fuel grades</li>
+                      <li>» Diesel and alternative fuels</li>
+                      <li>» Loyalty programs</li>
+                    </ul>
                   </div>
-                  <div className="flex items-center gap-2 text-muted-foreground">
-                    <ShoppingCart className="w-4 h-4 text-accent" />
-                    <span>Convenience retail & provisions</span>
+                  <div className="bg-secondary/50 rounded-lg p-4">
+                    <div className="flex items-center gap-2 mb-2">
+                      <ShoppingCart className="w-4 h-4 text-accent" />
+                      <span className="font-semibold text-foreground text-sm">Convenience Retail</span>
+                    </div>
+                    <ul className="text-xs text-muted-foreground space-y-1">
+                      <li>» Convenience store</li>
+                      <li>» Snacks and provisions</li>
+                      <li>» Automotive products</li>
+                      <li>» Payment solutions</li>
+                    </ul>
                   </div>
-                  <div className="flex items-center gap-2 text-muted-foreground">
-                    <Coffee className="w-4 h-4 text-accent" />
-                    <span>Food & beverage services</span>
+                  <div className="bg-secondary/50 rounded-lg p-4">
+                    <div className="flex items-center gap-2 mb-2">
+                      <Coffee className="w-4 h-4 text-accent" />
+                      <span className="font-semibold text-foreground text-sm">Food & Beverage</span>
+                    </div>
+                    <ul className="text-xs text-muted-foreground space-y-1">
+                      <li>» Coffee and beverages</li>
+                      <li>» Quick-service food</li>
+                      <li>» Dining areas</li>
+                    </ul>
                   </div>
                 </div>
+                <p className="text-xs text-muted-foreground mt-3">Focus: Simplicity, value, and convenience to meet evolving consumer needs</p>
               </div>
 
-              <div className="bg-white rounded-xl p-6 shadow-elegant">
+              {/* 3. Market Leadership */}
+              <div className="bg-card rounded-xl p-6 shadow-card">
                 <div className="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center mb-4">
                   <TrendingUp className="w-6 h-6 text-accent" />
                 </div>
-                <h4 className="font-display text-xl font-bold text-foreground mb-4">Market Leadership</h4>
+                <h4 className="font-display text-xl font-bold text-foreground mb-4">3. Market Leadership & Expertise</h4>
                 <p className="text-muted-foreground mb-4">
                   Become the leading brand in Saudi Arabia's retail fuel sector
                 </p>
-                <ul className="space-y-2 text-sm text-muted-foreground">
-                  <li>• Digital payment systems & mobile app</li>
-                  <li>• Shell global operational standards</li>
-                  <li>• Leveraging global brand equity</li>
-                  <li>• Reliable partnerships & consistency</li>
+                <p className="text-sm text-accent font-semibold uppercase tracking-wider mb-3">Differentiation:</p>
+                <ul className="space-y-3 text-sm text-muted-foreground">
+                  <li>
+                    <strong className="text-foreground">Technological Innovation:</strong> Digital payment systems, mobile app integration, loyalty programs
+                  </li>
+                  <li>
+                    <strong className="text-foreground">Operational Excellence:</strong> Shell global standards for fuel quality, safety, customer service
+                  </li>
+                  <li>
+                    <strong className="text-foreground">Brand Recognition:</strong> Leveraging Shell's global brand equity in Saudi market
+                  </li>
+                  <li>
+                    <strong className="text-foreground">Reliable Partnerships:</strong> Trust and consistency with stakeholders and customers
+                  </li>
                 </ul>
               </div>
             </div>
           </motion.div>
 
-          {/* ATTS */}
+          {/* Operational Standards */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="bg-white rounded-2xl p-8 shadow-elegant"
+            className="bg-card rounded-2xl p-8 shadow-card"
           >
-            <h3 className="font-display text-2xl font-bold text-foreground mb-6">
-              Advanced Triad Turbine Services (ATTS)
+            <h3 className="font-display text-xl font-bold text-foreground mb-6">
+              Operational Standards – Shell Global Standards Applied
             </h3>
-            <div className="grid md:grid-cols-2 gap-8 mb-8">
-              <div>
-                <h4 className="font-semibold text-foreground mb-4">Company Profile</h4>
-                <ul className="space-y-2 text-muted-foreground">
-                  <li><strong>Established:</strong> 2005</li>
-                  <li><strong>Specialization:</strong> Integrated Facilities Solutions for power and water treatment sectors</li>
-                  <li><strong>Headquarters:</strong> Saudi Arabia</li>
-                  <li><strong>Operational Footprint:</strong> 4 strategically located branches across the Kingdom</li>
-                </ul>
-              </div>
-              <div>
-                <h4 className="font-semibold text-foreground mb-4">Strategic Positioning</h4>
-                <p className="text-muted-foreground">
-                  ATTS provides services supporting utilities that power and sustain Saudi Arabia's industrial 
-                  facilities, residential developments, Vision 2030 mega-projects (NEOM, Red Sea Project, Qiddiya), 
-                  government infrastructure, and private sector operations.
-                </p>
-              </div>
-            </div>
-            <div className="grid md:grid-cols-3 gap-6">
-              <div className="bg-muted/30 rounded-lg p-6">
-                <div className="flex items-center gap-3 mb-4">
-                  <Building className="w-6 h-6 text-accent" />
-                  <h5 className="font-semibold text-foreground">Power Plant Services</h5>
+            <div className="space-y-4">
+              {shellStandards.map((item, i) => (
+                <div key={i} className="flex items-start gap-3">
+                  <CheckCircle2 className="w-5 h-5 text-accent mt-0.5 shrink-0" />
+                  <div>
+                    <span className="text-foreground font-semibold">{item.label}:</span>{" "}
+                    <span className="text-muted-foreground">{item.desc}</span>
+                  </div>
                 </div>
-                <ul className="space-y-2 text-sm text-muted-foreground">
-                  <li>• Inspection and overhaul</li>
-                  <li>• OEM spare parts sales</li>
-                  <li>• Generation troubleshooting</li>
-                  <li>• Life assessments</li>
-                </ul>
-              </div>
-              <div className="bg-muted/30 rounded-lg p-6">
-                <div className="flex items-center gap-3 mb-4">
-                  <Settings className="w-6 h-6 text-accent" />
-                  <h5 className="font-semibold text-foreground">Diesel Engine Services</h5>
-                </div>
-                <ul className="space-y-2 text-sm text-muted-foreground">
-                  <li>• Repair and maintenance</li>
-                  <li>• Emergency response</li>
-                  <li>• Preventive maintenance</li>
-                  <li>• Performance optimization</li>
-                </ul>
-              </div>
-              <div className="bg-muted/30 rounded-lg p-6">
-                <div className="flex items-center gap-3 mb-4">
-                  <Wrench className="w-6 h-6 text-accent" />
-                  <h5 className="font-semibold text-foreground">Specialty Services</h5>
-                </div>
-                <ul className="space-y-2 text-sm text-muted-foreground">
-                  <li>• Specialty chemicals</li>
-                  <li>• Fuel additives</li>
-                  <li>• Water treatment</li>
-                  <li>• Utility applications</li>
-                </ul>
-              </div>
+              ))}
             </div>
           </motion.div>
         </div>
       </section>
 
-      {/* Technology Division */}
-      <section className="py-20 bg-background">
+      {/* ═══════════════════════════════════════════════════════ */}
+      {/* ATTS */}
+      {/* ═══════════════════════════════════════════════════════ */}
+      <section className="py-12 lg:py-16 bg-background">
         <div className="container-elegant">
           <motion.div
-            initial={{ opacity: 0, y: 30 }}
+            initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="mb-16"
+            className="text-center mb-12"
           >
-            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-sm font-medium mb-4">
-              <Cpu className="w-4 h-4" />
-              Technology Division
-            </span>
-            <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground">
-              Systems Networks Company (SNC)
+            <span className="text-accent font-semibold tracking-wider uppercase text-sm">Power & Water Infrastructure</span>
+            <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mt-4">
+              Advanced Triad Turbine Services (ATTS)
             </h2>
           </motion.div>
 
-          {/* SNC Profile */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="bg-white rounded-2xl p-8 shadow-elegant mb-12"
+            className="bg-card rounded-2xl shadow-card overflow-hidden"
           >
-            <div className="grid md:grid-cols-2 gap-8 mb-8">
-              <div>
-                <h3 className="font-display text-xl font-bold text-foreground mb-4">Company Profile</h3>
-                <ul className="space-y-2 text-muted-foreground">
-                  <li><strong>Established:</strong> 2000</li>
-                  <li><strong>Specialization:</strong> Product-independent systems integrator</li>
-                  <li><strong>Client Base:</strong> Government, defense, healthcare, enterprise sectors</li>
-                  <li><strong>Track Record:</strong> 20+ years continuous operations</li>
-                </ul>
-              </div>
-              <div>
-                <h3 className="font-display text-xl font-bold text-foreground mb-4">Competitive Advantage</h3>
-                <p className="text-muted-foreground mb-4">
-                  <strong>Product-Independent Approach:</strong> SNC is not locked into specific vendors—we 
-                  select best-of-breed solutions for each client requirement with no vendor bias or lock-in.
-                </p>
-                <p className="text-muted-foreground">
-                  20+ years serving Saudi government ministries and defense entities demonstrates security 
-                  clearances, regulatory compliance expertise, and long-term relationship management.
-                </p>
-              </div>
-            </div>
-
-            <h4 className="font-display text-xl font-bold text-foreground mb-6">Core Business Areas</h4>
-            <div className="grid md:grid-cols-3 gap-6 mb-8">
-              <div className="bg-muted/30 rounded-lg p-6">
-                <div className="flex items-center gap-3 mb-4">
-                  <Network className="w-6 h-6 text-accent" />
-                  <h5 className="font-semibold text-foreground">Networking Solutions</h5>
-                </div>
-                <ul className="space-y-2 text-sm text-muted-foreground">
-                  <li>• Network design and architecture</li>
-                  <li>• LAN/WAN deployment</li>
-                  <li>• Wireless solutions</li>
-                  <li>• SD-WAN and cloud connectivity</li>
-                </ul>
-              </div>
-              <div className="bg-muted/30 rounded-lg p-6">
-                <div className="flex items-center gap-3 mb-4">
-                  <Server className="w-6 h-6 text-accent" />
-                  <h5 className="font-semibold text-foreground">Systems & Data Centers</h5>
-                </div>
-                <ul className="space-y-2 text-sm text-muted-foreground">
-                  <li>• Data center design and deployment</li>
-                  <li>• Server infrastructure</li>
-                  <li>• Virtualization</li>
-                  <li>• Disaster recovery</li>
-                </ul>
-              </div>
-              <div className="bg-muted/30 rounded-lg p-6">
-                <div className="flex items-center gap-3 mb-4">
-                  <Shield className="w-6 h-6 text-accent" />
-                  <h5 className="font-semibold text-foreground">Cybersecurity</h5>
-                </div>
-                <ul className="space-y-2 text-sm text-muted-foreground">
-                  <li>• Security assessment</li>
-                  <li>• Threat detection</li>
-                  <li>• Security operations center (SOC)</li>
-                  <li>• Incident response</li>
-                </ul>
-              </div>
-            </div>
-
-            <div className="grid md:grid-cols-2 gap-6">
-              <div className="bg-muted/30 rounded-lg p-6">
-                <div className="flex items-center gap-3 mb-4">
-                  <Phone className="w-6 h-6 text-accent" />
-                  <h5 className="font-semibold text-foreground">IP Communications</h5>
-                </div>
-                <ul className="space-y-2 text-sm text-muted-foreground">
-                  <li>• Voice over IP (VoIP) systems</li>
-                  <li>• Unified communications</li>
-                  <li>• Video conferencing</li>
-                  <li>• Contact center solutions</li>
-                </ul>
-              </div>
-              <div className="bg-muted/30 rounded-lg p-6">
-                <div className="flex items-center gap-3 mb-4">
-                  <Heart className="w-6 h-6 text-accent" />
-                  <h5 className="font-semibold text-foreground">Healthcare IT Solutions</h5>
-                </div>
-                <ul className="space-y-2 text-sm text-muted-foreground">
-                  <li>• Disease registry systems</li>
-                  <li>• HIS device integration</li>
-                  <li>• Digital pathology platforms</li>
-                  <li>• Telemedicine infrastructure</li>
-                </ul>
-              </div>
-            </div>
-          </motion.div>
-
-          {/* Hakeem Care */}
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-          >
-            <div className="mb-8">
-              <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-sm font-medium mb-4">
-                <Heart className="w-4 h-4" />
-                Health Tech Platform
-              </span>
-              <h3 className="font-display text-2xl md:text-3xl font-bold text-foreground">
-                Hakeem Care
-              </h3>
-            </div>
-
-            <div className="bg-gradient-to-br from-primary/5 to-accent/5 rounded-2xl p-8 border border-accent/10 mb-8">
-              <div className="grid md:grid-cols-2 gap-8 mb-8">
+            <div className="bg-accent p-8">
+              <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
                 <div>
-                  <h4 className="font-semibold text-foreground mb-4">Company Profile</h4>
-                  <ul className="space-y-2 text-muted-foreground">
-                    <li><strong>Founded:</strong> Home-grown Saudi tech startup</li>
-                    <li><strong>Mission:</strong> Catalyze the evolution of healthcare sector in Saudi Arabia through technology</li>
-                    <li><strong>Platform:</strong> Seamless digital application merging healthcare services with innovative technology</li>
-                  </ul>
+                  <h3 className="font-display text-2xl font-bold text-foreground mb-2">ATTS</h3>
+                  <p className="text-foreground mb-1">Established: 2005 | Integrated Facilities Solutions for power and water treatment sectors</p>
+                  <p className="text-foreground">Headquarters: Saudi Arabia | Operational Footprint: 4 strategically located branches</p>
                 </div>
-                <div>
-                  <h4 className="font-semibold text-foreground mb-4">Technology Platform</h4>
-                  <ul className="space-y-2 text-muted-foreground">
-                    <li>• Mobile app (iOS and Android)</li>
-                    <li>• Web portal for desktop access</li>
-                    <li>• Secure patient data storage</li>
-                    <li>• Integration with MOH systems</li>
-                    <li>• Arabic and English language support</li>
-                  </ul>
-                </div>
-              </div>
-
-              <h4 className="font-display text-xl font-bold text-foreground mb-6">Core Capabilities</h4>
-              <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-                <div className="bg-white rounded-lg p-6">
-                  <div className="w-10 h-10 bg-accent/10 rounded-lg flex items-center justify-center mb-4">
-                    <Video className="w-5 h-5 text-accent" />
-                  </div>
-                  <h5 className="font-semibold text-foreground mb-2">Telemedicine</h5>
-                  <ul className="space-y-1 text-sm text-muted-foreground">
-                    <li>• Video consultations</li>
-                    <li>• E-prescriptions</li>
-                    <li>• Medical records</li>
-                    <li>• Follow-up scheduling</li>
-                  </ul>
-                </div>
-                <div className="bg-white rounded-lg p-6">
-                  <div className="w-10 h-10 bg-accent/10 rounded-lg flex items-center justify-center mb-4">
-                    <Activity className="w-5 h-5 text-accent" />
-                  </div>
-                  <h5 className="font-semibold text-foreground mb-2">Chronic Care</h5>
-                  <ul className="space-y-1 text-sm text-muted-foreground">
-                    <li>• Remote monitoring</li>
-                    <li>• Vital signs tracking</li>
-                    <li>• Medication reminders</li>
-                    <li>• Health coaching</li>
-                  </ul>
-                </div>
-                <div className="bg-white rounded-lg p-6">
-                  <div className="w-10 h-10 bg-accent/10 rounded-lg flex items-center justify-center mb-4">
-                    <Home className="w-5 h-5 text-accent" />
-                  </div>
-                  <h5 className="font-semibold text-foreground mb-2">Home Healthcare</h5>
-                  <ul className="space-y-1 text-sm text-muted-foreground">
-                    <li>• Nurse home visits</li>
-                    <li>• Physiotherapy</li>
-                    <li>• Post-operative care</li>
-                    <li>• Lab sample collection</li>
-                  </ul>
-                </div>
-                <div className="bg-white rounded-lg p-6">
-                  <div className="w-10 h-10 bg-accent/10 rounded-lg flex items-center justify-center mb-4">
-                    <Calendar className="w-5 h-5 text-accent" />
-                  </div>
-                  <h5 className="font-semibold text-foreground mb-2">Appointment Booking</h5>
-                  <ul className="space-y-1 text-sm text-muted-foreground">
-                    <li>• EMC, Al-Manar, MRC Cure</li>
-                    <li>• Real-time availability</li>
-                    <li>• Shared medical records</li>
-                    <li>• Coordinated care</li>
-                  </ul>
-                </div>
+                <Building className="w-16 h-16 text-foreground" />
               </div>
             </div>
 
-            {/* Patient Journey */}
-            <div className="bg-white rounded-2xl p-8 shadow-elegant">
-              <h4 className="font-display text-xl font-bold text-foreground mb-6">
-                Asyad Healthcare Ecosystem Integration
-              </h4>
-              <div className="grid grid-cols-2 md:grid-cols-5 gap-4">
-                {[
-                  { step: "1", title: "Telemedicine", subtitle: "Hakeem Care", desc: "Virtual doctor visit" },
-                  { step: "2", title: "Diagnostic", subtitle: "Swiss Lab", desc: "Sample collection" },
-                  { step: "3", title: "Specialized", subtitle: "EMC / Al-Manar", desc: "In-person care" },
-                  { step: "4", title: "Pharmaceutical", subtitle: "Deef Pharma", desc: "Prescription fulfillment" },
-                  { step: "5", title: "Follow-Up", subtitle: "Hakeem Care", desc: "Remote monitoring" },
-                ].map((item, index) => (
-                  <div key={index} className="text-center">
-                    <div className="w-10 h-10 bg-accent text-white rounded-full flex items-center justify-center mx-auto mb-3 font-bold">
-                      {item.step}
-                    </div>
-                    <h5 className="font-semibold text-foreground text-sm">{item.title}</h5>
-                    <p className="text-xs text-accent font-medium">{item.subtitle}</p>
-                    <p className="text-xs text-muted-foreground mt-1">{item.desc}</p>
+            <div className="p-8">
+              {/* Core Services */}
+              <h3 className="font-display text-xl font-bold text-foreground mb-6">Core Services</h3>
+              <div className="grid md:grid-cols-3 gap-6 mb-8">
+                <div className="bg-secondary/50 rounded-xl p-6">
+                  <div className="flex items-center gap-3 mb-4">
+                    <Building className="w-6 h-6 text-accent" />
+                    <h5 className="font-semibold text-foreground">Power Plant Operations & Maintenance</h5>
                   </div>
-                ))}
+                  <ul className="space-y-2 text-sm text-muted-foreground">
+                    {attsPowerServices.map((item, i) => (
+                      <li key={i} className="flex items-start gap-2">
+                        <div className="w-1.5 h-1.5 rounded-full bg-accent mt-1.5 shrink-0" />
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                <div className="bg-secondary/50 rounded-xl p-6">
+                  <div className="flex items-center gap-3 mb-4">
+                    <Settings className="w-6 h-6 text-accent" />
+                    <h5 className="font-semibold text-foreground">Diesel Engine Services</h5>
+                  </div>
+                  <ul className="space-y-2 text-sm text-muted-foreground">
+                    {attsDieselServices.map((item, i) => (
+                      <li key={i} className="flex items-start gap-2">
+                        <div className="w-1.5 h-1.5 rounded-full bg-accent mt-1.5 shrink-0" />
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                <div className="bg-secondary/50 rounded-xl p-6">
+                  <div className="flex items-center gap-3 mb-4">
+                    <Wrench className="w-6 h-6 text-accent" />
+                    <h5 className="font-semibold text-foreground">Specialty Services</h5>
+                  </div>
+                  <ul className="space-y-2 text-sm text-muted-foreground">
+                    {attsSpecialtyServices.map((item, i) => (
+                      <li key={i} className="flex items-start gap-2">
+                        <div className="w-1.5 h-1.5 rounded-full bg-accent mt-1.5 shrink-0" />
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+
+              {/* Strategic Positioning */}
+              <div className="grid md:grid-cols-2 gap-6">
+                <div className="bg-primary/5 rounded-xl p-6">
+                  <h4 className="font-display text-lg font-bold text-foreground mb-4">Supporting Critical Utilities</h4>
+                  <p className="text-muted-foreground mb-3">ATTS provides services supporting utilities that power and sustain Saudi Arabia's:</p>
+                  <ul className="space-y-2">
+                    {attsClients.map((item, i) => (
+                      <li key={i} className="text-sm text-muted-foreground flex items-start gap-2">
+                        <CheckCircle2 className="w-4 h-4 text-accent mt-0.5 shrink-0" />
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                <div className="bg-primary/5 rounded-xl p-6">
+                  <h4 className="font-display text-lg font-bold text-foreground mb-4">Operational Footprint</h4>
+                  <p className="text-muted-foreground mb-3">4 strategically located branches ensure:</p>
+                  <ul className="space-y-2">
+                    {[
+                      "Localized expertise and rapid response",
+                      "Regional coverage across the Kingdom",
+                      "24/7 emergency service capability",
+                      "Client proximity and relationship management"
+                    ].map((item, i) => (
+                      <li key={i} className="text-sm text-muted-foreground flex items-start gap-2">
+                        <CheckCircle2 className="w-4 h-4 text-accent mt-0.5 shrink-0" />
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               </div>
             </div>
           </motion.div>
         </div>
       </section>
 
-      {/* Vision 2030 Alignment */}
-      <section className="py-20 bg-primary text-primary-foreground">
+      {/* ═══════════════════════════════════════════════════════ */}
+      {/* VISION 2030 ALIGNMENT */}
+      {/* ═══════════════════════════════════════════════════════ */}
+      <section className="py-12 lg:py-16 bg-secondary/30">
         <div className="container-elegant">
           <motion.div
-            initial={{ opacity: 0, y: 30 }}
+            initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="text-center mb-16"
+            className="text-center mb-12"
           >
-            <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">
+            <span className="text-accent font-semibold tracking-wider uppercase text-sm">National Contribution</span>
+            <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mt-4">
               Vision 2030 Alignment
             </h2>
-            <p className="text-primary-foreground/80 max-w-2xl mx-auto">
-              Pillar: Energy Sector Transformation | Digital Economy | Quality of Life
+            <p className="text-lg text-muted-foreground mt-4">
+              Pillar: Energy Sector Transformation | Quality of Life
             </p>
           </motion.div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
-            {[
-              {
-                title: "500 Shell Stations Planned",
-                description: "Elevating customer experience, operational standards, convenience retail sector growth. Private sector participation in fuel retail.",
-                category: "Energy"
-              },
-              {
-                title: "ATTS Power & Water Services",
-                description: "Supporting utilities for Vision 2030 mega-projects. Infrastructure reliability enabling industrial and residential growth.",
-                category: "Energy"
-              },
-              {
-                title: "SNC Cybersecurity & IT",
-                description: "Protecting government, defense, and enterprise systems. Digital economy development and national security infrastructure.",
-                category: "Technology"
-              },
-              {
-                title: "Healthcare IT Platforms",
-                description: "HIS integration, telemedicine, digital pathology enabling MOH digitization priorities.",
-                category: "Technology"
-              },
-              {
-                title: "Hakeem Care Platform",
-                description: "Remote monitoring and chronic care support reducing burden on physical facilities. Digital economy growth.",
-                category: "Health Tech"
-              },
-            ].map((item, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="bg-primary-foreground/10 rounded-xl p-6 border border-primary-foreground/20"
-              >
-                <span className="text-xs font-medium text-accent-light uppercase tracking-wider">
-                  {item.category}
-                </span>
-                <h3 className="font-display text-lg font-bold mt-2 mb-3">{item.title}</h3>
-                <p className="text-sm text-primary-foreground/70">{item.description}</p>
-              </motion.div>
-            ))}
+          <div className="grid md:grid-cols-2 gap-6 mb-12">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              className="bg-card rounded-2xl p-6 shadow-card border-l-4 border-accent"
+            >
+              <h3 className="font-display text-lg font-bold text-foreground mb-3">500 Shell-Branded Stations Planned Nationwide</h3>
+              <p className="text-muted-foreground">
+                Elevating customer experience, operational standards, convenience retail sector growth. 
+                Private sector participation in fuel retail. Employment and Saudization across station network.
+              </p>
+            </motion.div>
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.1 }}
+              className="bg-card rounded-2xl p-6 shadow-card border-l-4 border-accent"
+            >
+              <h3 className="font-display text-lg font-bold text-foreground mb-3">ATTS Power & Water Services (4 Branches)</h3>
+              <p className="text-muted-foreground">
+                Supporting utilities for Vision 2030 mega-projects. Infrastructure reliability enabling 
+                industrial and residential growth.
+              </p>
+            </motion.div>
           </div>
 
-          {/* Metrics */}
+          {/* Measurable Impact */}
           <motion.div
-            initial={{ opacity: 0, y: 30 }}
+            initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="grid grid-cols-2 md:grid-cols-4 gap-6"
+            className="mb-12"
           >
-            {[
-              { value: "500", label: "Shell Stations", sublabel: "Planned" },
-              { value: "4", label: "ATTS Branches", sublabel: "Power & Water" },
-              { value: "20+", label: "Years", sublabel: "SNC IT Services" },
-              { value: "Operational", label: "Telemedicine", sublabel: "Hakeem Care" },
-            ].map((metric, index) => (
-              <div key={index} className="text-center p-6 bg-primary-foreground/5 rounded-lg">
-                <div className="font-display text-3xl font-bold text-accent-light">{metric.value}</div>
-                <div className="text-sm font-semibold uppercase tracking-wider mt-1">{metric.label}</div>
-                <div className="text-xs text-primary-foreground/60 mt-1">{metric.sublabel}</div>
-              </div>
-            ))}
+            <h3 className="font-display text-xl font-bold text-foreground text-center mb-8">Measurable Impact</h3>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+              {[
+                { value: "500", label: "Shell Stations", sublabel: "Planned" },
+                { value: "4", label: "ATTS Branches", sublabel: "Power & Water" },
+              ].map((stat, i) => (
+                <motion.div
+                  key={i}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: i * 0.1 }}
+                  className="bg-accent rounded-2xl p-6 text-center"
+                >
+                  <div className="font-display text-2xl md:text-3xl font-bold text-foreground">{stat.value}</div>
+                  <div className="text-xs uppercase tracking-wider mt-1 text-foreground">{stat.label}</div>
+                  <div className="text-xs text-foreground/80">{stat.sublabel}</div>
+                </motion.div>
+              ))}
+            </div>
           </motion.div>
+
+          {/* Strategic Initiatives */}
+          <div className="space-y-3">
+            <h3 className="font-display text-xl font-bold text-foreground mb-4">Strategic Initiatives Supported</h3>
+            <div className="flex items-start gap-3">
+              <CheckCircle2 className="w-5 h-5 text-accent mt-0.5 shrink-0" />
+              <div>
+                <span className="text-foreground font-semibold">National Transformation Program:</span>{" "}
+                <span className="text-muted-foreground">Energy retail modernization and upgraded customer experience</span>
+              </div>
+            </div>
+            <div className="flex items-start gap-3">
+              <CheckCircle2 className="w-5 h-5 text-accent mt-0.5 shrink-0" />
+              <div>
+                <span className="text-foreground font-semibold">Infrastructure Reliability:</span>{" "}
+                <span className="text-muted-foreground">Power and water services supporting Vision 2030 mega-projects</span>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
-      {/* Closing Statement */}
-      <section className="py-20 bg-background">
+      {/* ═══════════════════════════════════════════════════════ */}
+      {/* CLOSING STATEMENT */}
+      {/* ═══════════════════════════════════════════════════════ */}
+      <section className="py-12 lg:py-16 bg-background">
         <div className="container-elegant">
           <motion.div
-            initial={{ opacity: 0, y: 30 }}
+            initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
             className="max-w-4xl mx-auto text-center"
           >
             <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mb-6">
               Closing Statement
             </h2>
-            <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
-              Asyad's Energy & Technology portfolio bridges Saudi Arabia's traditional strengths 
-              (energy infrastructure) with its future ambitions (digital economy, health tech innovation).
+            <p className="text-lg text-muted-foreground mb-4 leading-relaxed">
+              Asyad's Energy portfolio bridges Saudi Arabia's traditional strengths (energy infrastructure) 
+              with its future ambitions.
             </p>
-            <p className="text-lg text-muted-foreground mb-12 leading-relaxed">
-              Whether deploying Shell's global brand across 500 fuel stations, protecting critical IT 
-              infrastructure through SNC, or expanding healthcare access via Hakeem Care, Asyad is 
-              operationally engaged in Vision 2030's most transformative sectors.
+            <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
+              Whether deploying Shell's global brand across 500 fuel stations, Asyad is operationally engaged 
+              in Vision 2030's most transformative sectors.
             </p>
             <p className="text-xl font-semibold text-foreground italic">
               We don't just talk about transformation. We build it.
@@ -683,34 +623,25 @@ export default function EnergyTechnology() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-muted/30">
-        <div className="container-elegant">
+      <section className="py-12 lg:py-16 bg-black text-primary-foreground">
+        <div className="container-elegant text-center">
           <motion.div
-            initial={{ opacity: 0, y: 30 }}
+            initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="text-center"
           >
-            <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mb-6">
-              Ready to Explore Energy & Technology Opportunities?
+            <h2 className="font-display text-3xl md:text-4xl font-bold mb-8">
+              Ready to Explore Energy Opportunities?
             </h2>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-10">
-              Whether you're looking to partner in fuel retail, IT infrastructure, or health tech innovation, 
-              Asyad brings decades of operational discipline and global partnerships.
-            </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button
-                size="lg"
-                className="bg-accent hover:bg-accent-dark text-black font-semibold px-8 py-6 text-lg shadow-gold"
-              >
-                Discuss Energy & Technology Opportunities
+              <Button size="lg" className="bg-accent text-foreground hover:bg-accent/90 font-semibold">
+                Discuss Energy Opportunities
                 <ArrowRight className="ml-2 w-5 h-5" />
               </Button>
               <Button
                 size="lg"
                 variant="outline"
-                className="border-foreground text-black hover:bg-foreground hover:text-white px-8 py-6 text-lg font-semibold"
+                className="border-primary-foreground/30 bg-primary-foreground text-foreground hover:bg-primary-foreground/90 font-semibold"
               >
                 Download Sector Overview
               </Button>
