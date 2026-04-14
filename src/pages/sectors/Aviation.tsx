@@ -1,26 +1,15 @@
 import { motion } from "framer-motion";
-import { Plane, Utensils, Fuel, Settings, CheckCircle, ArrowRight, Users, Globe, Shield, Building } from "lucide-react";
+import { Plane, Utensils, Fuel, Settings, CheckCircle, ArrowRight, Users, Globe, Shield, Building, Wrench, FileText, Calculator, Handshake, Sofa } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import heroImage from "@/assets/sectors/aviation-hero.jpg";
 import swissportLogo from "@/assets/partners/swissport.png";
 
-const partners = [
-  {
-    name: "Swissport Saudi Arabia (SSA)",
-    logo: swissportLogo,
-    structure: "51% Swissport International AG / 49% Asyad Holding Group",
-    founded: "2016",
-    footprint: "5 major Saudi airports",
-    color: "from-red-600 to-red-800",
-    services: [
-      { title: "Passenger Handling", items: ["Check-in services", "Boarding & arrival", "Passenger assistance", "Special needs support", "VIP services"] },
-      { title: "Ramp Services", items: ["Aircraft marshalling", "Baggage handling", "Aircraft pushback", "Ground support equipment", "Refueling coordination"] },
-      { title: "Air Cargo Handling", items: ["Cargo warehouse management", "Import/export processing", "E-commerce logistics", "Customs coordination"] }
-    ],
-    highlights: ["44 countries across six continents", "300 airports worldwide", "Sustained partnership since 2016"]
-  }
+const swissportServices = [
+  { title: "Passenger Handling", items: ["Check-in services", "Boarding & arrival", "Passenger assistance", "Special needs support", "VIP services"] },
+  { title: "Ramp Services", items: ["Aircraft marshalling", "Baggage handling", "Aircraft pushback", "Ground support equipment", "Refueling coordination"] },
+  { title: "Air Cargo Handling", items: ["Cargo warehouse management", "Import/export processing", "E-commerce logistics", "Customs coordination"] }
 ];
 
 const gateGourmetServices = [
@@ -28,42 +17,44 @@ const gateGourmetServices = [
   { title: "Special Meal Programs", items: ["Religious meal requirements (halal, kosher)", "Dietary restrictions (vegetarian, allergies)", "Premium and luxury dining"] }
 ];
 
-const ufcCapabilities = [
-  { icon: Fuel, title: "Aircraft Refueling", description: "Jet A-1 fuel supply to commercial and private aircraft, into-plane fueling operations, 24/7 service availability" },
-  { icon: Building, title: "Infrastructure Management", description: "Fuel storage facilities at airport locations, quality control and fuel testing, inventory management and logistics" }
+const ufcFuelingServices = [
+  "Jet A-1 fuel supply to commercial and private aircraft",
+  "Into-plane fueling operations",
+  "24/7 service availability",
+  "Prompt and secure fueling operations",
+  "Optimized aircraft turnaround times",
+  "Real-time inventory management"
+];
+
+const ufcStorageServices = [
+  "Fuel storage facilities at airport locations",
+  "Quality control and fuel testing",
+  "Inventory management and logistics",
+  "Regulatory compliance (GACA, Saudi Standards)",
+  "Secure storage and handling protocols",
+  "Environmental and safety protocols"
+];
+
+const ufcStandards = [
+  "International safety protocols (IATA, IOSA standards)",
+  "Environmental compliance (spill prevention, emissions control)",
+  "Quality assurance (fuel testing, contamination prevention)",
+  "Equipment maintenance and inspection programs",
+  "Operational efficiency and turnaround time optimization",
+  "Employee training and certification",
+  "Zero-tolerance safety culture"
 ];
 
 const pasaServices = [
-  { title: "Turn-Key Airplane Operation Management", items: ["Crew recruitment, training, and management", "Scheduling and dispatch coordination", "Regulatory compliance and licensing", "Insurance and risk management"] },
-  { title: "Maintenance & Engineering", items: ["Scheduled maintenance coordination", "Airworthiness compliance", "Technical support and troubleshooting", "MRO management"] },
-  { title: "Flight Planning & Dispatch", items: ["Route optimization", "Permit acquisition and clearances", "Fuel planning and cost optimization", "Weather monitoring"] },
-  { title: "Advisory & Transactions", items: ["Aircraft purchase consulting", "Sales and brokerage", "VIP cabin outfitting", "Import/export coordination"] }
+  { icon: Plane, title: "Turn-Key Airplane Operation Management", items: ["Crew recruitment, training, and management", "Scheduling and dispatch coordination", "Regulatory compliance and licensing", "Insurance and risk management", "Performance monitoring and reporting"] },
+  { icon: Wrench, title: "Maintenance & Engineering Services", items: ["Scheduled maintenance coordination", "Airworthiness compliance", "Technical support and troubleshooting", "Vendor and MRO management"] },
+  { icon: FileText, title: "Flight Planning & Dispatch", items: ["Flight planning and route optimization", "Permit acquisition and overflight clearances", "Fuel planning and cost optimization", "Weather monitoring and flight safety coordination"] },
+  { icon: Calculator, title: "Financial Reporting & Administration", items: ["Operating cost tracking and budgeting", "Expense management and invoice processing", "Financial reporting to aircraft owners", "Tax and regulatory compliance"] }
 ];
 
-const visionContributions = [
-  {
-    title: "Ground Handling & Ramp Services (Swissport)",
-    content: "5 MAJOR AIRPORTS SERVED. Supporting increased flight volumes and passenger throughput. Air cargo handling enabling logistics and e-commerce growth."
-  },
-  {
-    title: "In-Flight Catering (Gate Gourmet)",
-    content: "JEDDAH FACILITY OPERATIONAL (2024). Peak Hajj/Umrah catering capacity supporting 30M visitor target. 200M+ meals annually (global capacity)."
-  },
-  {
-    title: "Fueling Services (UFC)",
-    content: "KKIA RIYADH INTO-PLANE FUELING OPERATIONAL. Expansion plans to additional airports. International safety and environmental standards."
-  },
-  {
-    title: "Aircraft Management (PASA)",
-    content: "BUSINESS AVIATION SERVICES SUPPORTING PRIVATE SECTOR MOBILITY. VIP transport solutions. 10+ years operational track record."
-  }
-];
-
-const stats = [
-  { value: "5", label: "MAJOR AIRPORTS", sublabel: "Swissport Ops" },
-  { value: "200M+", label: "MEALS ANNUALLY", sublabel: "Gate Gourmet Global" },
-  { value: "KKIA", label: "FUELING OPS", sublabel: "UFC Operations" },
-  { value: "10+", label: "YEARS", sublabel: "PASA Aviation" }
+const pasaAdvisory = [
+  { icon: Handshake, title: "Aircraft Transactions", items: ["Aircraft purchase consulting and due diligence", "Aircraft sales and brokerage", "Import/export coordination and customs clearance", "Registration and airworthiness certification"] },
+  { icon: Sofa, title: "VIP Cabin Outfitting", items: ["VIP cabin design and program management", "Interior refurbishment and upgrades", "Certification and regulatory compliance", "Vendor coordination and quality control"] }
 ];
 
 const valueChain = [
@@ -72,7 +63,28 @@ const valueChain = [
   { step: "Passenger Lounge", service: "(Swissport)" },
   { step: "In-Flight Catering", service: "(Gate Gourmet)" },
   { step: "Refueling", service: "(UFC)" },
+  { step: "Private Aviation", service: "(PASA)" },
   { step: "Aircraft Departs", service: "" }
+];
+
+const stats = [
+  { value: "51%", label: "SWISSPORT JV", sublabel: "Joint Venture" },
+  { value: "5", label: "MAJOR AIRPORTS", sublabel: "Operational Footprint" },
+  { value: "200M+", label: "MEALS/YEAR", sublabel: "Gate Gourmet Global" },
+];
+
+const marketExpansion = [
+  "King Salman International Airport – KSIA",
+  "Red Sea Airport",
+  "NEOM Bay Airport",
+  "Expanded capacity at Jeddah, Riyadh, Dammam",
+  "Regional airport upgrades (Abha, Taif, Qassim, Hail)"
+];
+
+const gateGourmetExpansion = [
+  { location: "Riyadh (King Khalid International Airport)", date: "Expected Q3 2026" },
+  { location: "Medina (Prince Mohammad Bin Abdulaziz International Airport)", date: "Expected Q4 2026" },
+  { location: "Dammam (King Fahad International Airport)", date: "Expected Q1 2027" }
 ];
 
 export default function Aviation() {
@@ -97,7 +109,7 @@ export default function Aviation() {
             animate={{ opacity: 1, y: 0 }}
             className="text-accent font-semibold tracking-wider uppercase text-sm mb-4"
           >
-            Aviation Support Services
+            ASYAD AVIATION – Sector Investments Portfolio
           </motion.p>
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
@@ -112,15 +124,37 @@ export default function Aviation() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 }}
-            className="text-xl text-primary-foreground/80 max-w-3xl mx-auto mb-8"
+            className="text-xl text-primary-foreground/80 max-w-3xl mx-auto mb-4"
           >
-            Ground handling. In-flight catering. Fueling. Aircraft management. Comprehensive aviation support services across five major airports.
+            Ground Handling Services · In-Flight Catering · Jet Fueling · Aircraft Management
           </motion.p>
-          
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.25 }}
+            className="text-lg text-primary-foreground/70 max-w-2xl mx-auto mb-10"
+          >
+            One stop shop – Comprehensive aviation logistic services across KSA.
+          </motion.p>
+
+          {/* Proof Anchors */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.3 }}
+            className="flex flex-wrap justify-center gap-6 md:gap-10"
+          >
+            {stats.map((stat, index) => (
+              <div key={index} className="text-center">
+                <div className="font-display text-2xl md:text-3xl font-bold text-accent-light">{stat.value}</div>
+                <div className="text-xs uppercase tracking-wider text-primary-foreground/80">{stat.label}</div>
+              </div>
+            ))}
+          </motion.div>
         </div>
       </section>
 
-      {/* Overview Section */}
+      {/* Overview & Strategic Positioning */}
       <section className="py-12 lg:py-16 bg-background">
         <div className="container-elegant">
           <div className="max-w-4xl mx-auto">
@@ -140,44 +174,82 @@ export default function Aviation() {
               transition={{ delay: 0.1 }}
               className="text-lg text-muted-foreground mb-8"
             >
-              Asyad is strategically positioned to lead in the aviation support services sector, providing comprehensive solutions across airport management, fueling, ground handling, catering, and aircraft management. With Vision 2030's ambitious targets—30 million Hajj/Umrah visitors annually and business aviation ecosystem expansion—Asyad's aviation portfolio is aligned with the Kingdom's fastest-growing sector.
+              Asyad is strategically positioned through a diversified aviation investment portfolio, providing comprehensive solutions across airport management, jet fueling, ground handling services, in-flight catering, and aircraft management. With Vision 2030's ambitious target of 280 million passengers annually — Asyad's aviation portfolio is aligned with the Kingdom's fastest-growing sector.
             </motion.p>
 
+            {/* Competitive Advantage */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.2 }}
-              className="bg-sky-50 dark:bg-sky-950/30 border border-sky-200 dark:border-sky-900 rounded-2xl p-8 mb-8"
+              className="bg-accent/10 border border-accent/20 rounded-2xl p-8 mb-8"
             >
               <h3 className="font-display text-xl font-bold text-foreground mb-4">Our Competitive Advantage</h3>
-              <p className="text-muted-foreground mb-4">
-                <span className="text-foreground font-semibold">We are the partner of choice for international aviation leaders entering Saudi Arabia.</span>
+              <p className="text-foreground font-semibold mb-3">
+                We are the partner of choice for international aviation leaders entering Saudi Arabia.
               </p>
-              <p className="text-muted-foreground mb-4">
-                Swissport and Gate Gourmet selected Asyad not for financial investment alone, but for our ability to:
+              <p className="text-muted-foreground">
+                Asyad's more than 50-year track record with governance and operational discipline make us the ideal partner.
               </p>
-              <div className="grid md:grid-cols-2 gap-3">
-                {["Navigate Saudi regulatory frameworks (GACA, customs, aviation security)", "Recruit and train local workforces (Saudization compliance)", "Operate with governance standards global brands require", "Execute complex infrastructure projects on tight timelines"].map((item, i) => (
-                  <div key={i} className="flex items-start gap-2 text-muted-foreground">
-                    <CheckCircle className="w-5 h-5 text-sky-600 shrink-0 mt-0.5" />
-                    <span>{item}</span>
-                  </div>
-                ))}
+            </motion.div>
+
+            {/* Market Context */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.3 }}
+              className="bg-secondary/50 rounded-2xl p-8"
+            >
+              <h3 className="font-display text-xl font-bold text-foreground mb-6">Market Context</h3>
+              <p className="text-muted-foreground mb-6">Saudi Arabia's aviation sector is undergoing rapid expansion:</p>
+              
+              <div className="grid md:grid-cols-3 gap-6">
+                <div>
+                  <h4 className="font-semibold text-foreground mb-3">Passengers Growth</h4>
+                  <p className="text-sm text-muted-foreground">Target: <span className="text-foreground font-semibold">280 Million</span> passengers annually by 2030</p>
+                </div>
+                <div>
+                  <h4 className="font-semibold text-foreground mb-3">Airport Expansion</h4>
+                  <ul className="space-y-1.5">
+                    {marketExpansion.map((item, i) => (
+                      <li key={i} className="text-sm text-muted-foreground flex items-start gap-2">
+                        <div className="w-1.5 h-1.5 rounded-full bg-accent mt-1.5 shrink-0" />
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                <div>
+                  <h4 className="font-semibold text-foreground mb-3">Business Aviation</h4>
+                  <ul className="space-y-1.5">
+                    <li className="text-sm text-muted-foreground flex items-start gap-2">
+                      <div className="w-1.5 h-1.5 rounded-full bg-accent mt-1.5 shrink-0" />
+                      Increased private sector mobility
+                    </li>
+                    <li className="text-sm text-muted-foreground flex items-start gap-2">
+                      <div className="w-1.5 h-1.5 rounded-full bg-accent mt-1.5 shrink-0" />
+                      VIP transport supporting government and corporate travel
+                    </li>
+                  </ul>
+                </div>
               </div>
             </motion.div>
           </div>
         </div>
       </section>
 
-      {/* Swissport Section */}
+      {/* ═══════════════════════════════════════════════════════ */}
+      {/* SWISSPORT SAUDI ARABIA (SSA) */}
+      {/* ═══════════════════════════════════════════════════════ */}
       <section className="py-12 lg:py-16 bg-secondary/30">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-16"
+            className="text-center mb-12"
           >
             <span className="text-accent font-semibold tracking-wider uppercase text-sm">Ground Handling Partner</span>
             <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mt-4">
@@ -191,26 +263,51 @@ export default function Aviation() {
             viewport={{ once: true }}
             className="bg-card rounded-2xl shadow-card overflow-hidden"
           >
+            {/* Header */}
             <div className="bg-accent p-8">
               <div className="flex flex-col md:flex-row md:items-center gap-6">
                 <img src={swissportLogo} alt="Swissport" className="h-16 object-contain rounded-lg p-2 brightness-0" />
                 <div>
-                  <p className="text-foreground mb-1">Joint Venture: 51% Swissport International AG / 49% Asyad Holding Group</p>
-                  <p className="text-foreground">Founded: 2016 | Operational Footprint: 5 major Saudi airports</p>
+                  <p className="text-foreground font-semibold mb-1">Partnership Structure: Joint Venture</p>
+                  <p className="text-foreground mb-1">Founded: 2016</p>
+                  <p className="text-foreground">Operational Footprint: 4 Major International Airports (JED – KAIA, RUH – KKIA, DMM – KFIA, MED – PMIA) + 13 Regional Saudi airports</p>
                 </div>
               </div>
             </div>
             
             <div className="p-8">
-              <h3 className="font-display text-xl font-bold text-foreground mb-6">Ground Handling & Ramp Services</h3>
+              {/* About Swissport International */}
+              <div className="bg-primary/5 rounded-xl p-6 mb-8">
+                <h4 className="font-display text-lg font-bold text-foreground mb-4">About Swissport International AG</h4>
+                <p className="text-muted-foreground mb-3">Global Leader in Aviation Ground Services:</p>
+                <div className="grid md:grid-cols-4 gap-4">
+                  {[
+                    { label: "Founded", value: "1996" },
+                    { label: "Operations", value: "44 countries across six continents" },
+                    { label: "Footprint", value: "300 airports worldwide" },
+                    { label: "Services", value: "Ground handling, cargo handling, lounge hospitality" }
+                  ].map((item, i) => (
+                    <div key={i} className="flex items-start gap-2 text-muted-foreground">
+                      <Globe className="w-5 h-5 text-accent shrink-0 mt-0.5" />
+                      <div>
+                        <span className="text-foreground font-semibold">{item.label}:</span> {item.value}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Ground Handling & Ramp Services */}
+              <h3 className="font-display text-xl font-bold text-foreground mb-6">Swissport Saudi Arabia Capabilities</h3>
+              <p className="text-accent font-semibold tracking-wider uppercase text-sm mb-4">Ground Handling & Ramp Services</p>
               <div className="grid md:grid-cols-3 gap-6 mb-8">
-                {partners[0].services.map((service, index) => (
+                {swissportServices.map((service, index) => (
                   <div key={index} className="bg-secondary/50 rounded-xl p-6">
                     <h4 className="font-semibold text-foreground mb-4">{service.title}</h4>
                     <ul className="space-y-2">
                       {service.items.map((item, i) => (
                         <li key={i} className="text-sm text-muted-foreground flex items-center gap-2">
-                          <div className="w-1.5 h-1.5 rounded-full bg-red-600" />
+                          <div className="w-1.5 h-1.5 rounded-full bg-accent" />
                           {item}
                         </li>
                       ))}
@@ -219,13 +316,29 @@ export default function Aviation() {
                 ))}
               </div>
 
+              {/* Lounge Hospitality */}
+              <div className="bg-secondary/50 rounded-xl p-6 mb-8">
+                <h4 className="font-semibold text-foreground mb-4">Lounge Hospitality</h4>
+                <p className="text-muted-foreground mb-3">Premium lounge services for:</p>
+                <ul className="space-y-2">
+                  {["First class and business class passengers", "Hajj and Umrah pilgrims (peak season capacity)", "Saudi-based airline partner programs", "Global contract exposure", "VIP services"].map((item, i) => (
+                    <li key={i} className="text-sm text-muted-foreground flex items-center gap-2">
+                      <div className="w-1.5 h-1.5 rounded-full bg-accent" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              {/* Operational Standards */}
               <div className="bg-primary/5 rounded-xl p-6">
-                <h4 className="font-display text-lg font-bold text-foreground mb-4">About Swissport International AG</h4>
-                <div className="grid md:grid-cols-3 gap-4">
-                  {partners[0].highlights.map((highlight, i) => (
+                <h4 className="font-display text-lg font-bold text-foreground mb-4">Operational Standards</h4>
+                <p className="text-muted-foreground mb-3">SSA operates under Swissport's global service standards:</p>
+                <div className="grid md:grid-cols-2 gap-3">
+                  {["Safety management systems", "Quality assurance protocols", "Customer service excellence programs", "Operational efficiency metrics", "Environmental compliance (fuel, waste, emissions)"].map((item, i) => (
                     <div key={i} className="flex items-center gap-2 text-muted-foreground">
-                      <Globe className="w-5 h-5 text-accent" />
-                      {highlight}
+                      <CheckCircle className="w-4 h-4 text-accent shrink-0" />
+                      {item}
                     </div>
                   ))}
                 </div>
@@ -235,18 +348,20 @@ export default function Aviation() {
         </div>
       </section>
 
-      {/* Gate Gourmet Section */}
+      {/* ═══════════════════════════════════════════════════════ */}
+      {/* GATE GOURMET – Saudi Arabia */}
+      {/* ═══════════════════════════════════════════════════════ */}
       <section className="py-12 lg:py-16 bg-background">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-16"
+            className="text-center mb-12"
           >
             <span className="text-accent font-semibold tracking-wider uppercase text-sm">In-Flight Catering Partner</span>
             <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mt-4">
-              Gate Gourmet Al Saudia (GGS)
+              Gate Gourmet – Saudi Arabia
             </h2>
           </motion.div>
 
@@ -259,22 +374,62 @@ export default function Aviation() {
             <div className="bg-accent p-8">
               <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
                 <div>
-                  <h3 className="font-display text-2xl font-bold text-foreground mb-2">Gate Gourmet Al Saudia</h3>
-                  <p className="text-foreground">Supported by Gate Gourmet Group (Switzerland) | Established: Late 2023 | Operations Launch: 2024</p>
+                  <h3 className="font-display text-2xl font-bold text-foreground mb-2">Gate Gourmet – Saudi Arabia</h3>
+                  <p className="text-foreground mb-1">Joint Venture: Supported by Gate Gourmet Group (Switzerland) through regional affiliate Gate Gourmet Middle East</p>
+                  <p className="text-foreground">Established: Late 2023 | Operations Launch: 2024</p>
                 </div>
                 <Utensils className="w-16 h-16 text-foreground" />
               </div>
             </div>
             
             <div className="p-8">
-              <div className="bg-green-50 dark:bg-green-950/30 rounded-xl p-6 mb-8">
-                <h4 className="font-display text-lg font-bold text-foreground mb-3">GGS Jeddah Facility</h4>
-                <p className="text-muted-foreground">
-                  <span className="text-foreground font-semibold">State-of-the-art catering facility</span> near King Abdulaziz International Airport. Launched 2024 on schedule. Designed to serve peak Hajj/Umrah demand periods (millions of meals during pilgrimage seasons).
-                </p>
+              {/* About Gate Gourmet */}
+              <div className="bg-primary/5 rounded-xl p-6 mb-8">
+                <h4 className="font-display text-lg font-bold text-foreground mb-4">About Gate Gourmet Group</h4>
+                <p className="text-muted-foreground mb-3">Global Leader in In-Flight Catering:</p>
+                <div className="grid md:grid-cols-4 gap-4">
+                  {[
+                    { label: "Founded", value: "1992 (as part of Swissair)" },
+                    { label: "Scale", value: "200 million meals annually" },
+                    { label: "Footprint", value: "100+ flight kitchens across 25+ countries" },
+                    { label: "Airlines Served", value: "~270 airlines worldwide" }
+                  ].map((item, i) => (
+                    <div key={i} className="flex items-start gap-2 text-muted-foreground">
+                      <Globe className="w-5 h-5 text-accent shrink-0 mt-0.5" />
+                      <div>
+                        <span className="text-foreground font-semibold">{item.label}:</span> {item.value}
+                      </div>
+                    </div>
+                  ))}
+                </div>
               </div>
 
-              <h3 className="font-display text-xl font-bold text-foreground mb-6">Airline Catering Services</h3>
+              {/* Jeddah Facility */}
+              <div className="bg-accent/10 border border-accent/20 rounded-xl p-6 mb-8">
+                <h4 className="font-display text-lg font-bold text-foreground mb-3">Jeddah Facility – State-of-the-Art Catering Facility</h4>
+                <p className="text-muted-foreground mb-3">
+                  <span className="text-foreground font-semibold">Location:</span> Jeddah, Saudi Arabia (proximity to King Abdulaziz International Airport)
+                </p>
+                <p className="text-muted-foreground mb-3">
+                  <span className="text-foreground font-semibold">Launch:</span> 2024
+                </p>
+                <p className="text-muted-foreground mb-4">
+                  <span className="text-foreground font-semibold">Capacity:</span> State-of-the-art design built to international standards to serve customers across all 4 KSA international airports in Jeddah, Riyadh, Dammam, and Medina.
+                </p>
+                <p className="text-muted-foreground mb-2 font-semibold text-foreground">Operational Model:</p>
+                <p className="text-muted-foreground mb-3">Every Gate Gourmet facility follows a standardized culinary model:</p>
+                <div className="grid md:grid-cols-2 gap-2">
+                  {["High-quality ingredient sourcing", "Flavorful, meticulously crafted meals", "Customization to airline specifications", "International food safety standards (HACCP, ISO 22000)", "Cultural sensitivity (halal certification, regional preferences)"].map((item, i) => (
+                    <div key={i} className="flex items-center gap-2 text-muted-foreground">
+                      <CheckCircle className="w-4 h-4 text-accent shrink-0" />
+                      {item}
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Services */}
+              <h3 className="font-display text-xl font-bold text-foreground mb-6">Services Provided – Airline Catering</h3>
               <div className="grid md:grid-cols-2 gap-6 mb-8">
                 {gateGourmetServices.map((service, index) => (
                   <div key={index} className="bg-secondary/50 rounded-xl p-6">
@@ -282,7 +437,7 @@ export default function Aviation() {
                     <ul className="space-y-2">
                       {service.items.map((item, i) => (
                         <li key={i} className="text-sm text-muted-foreground flex items-center gap-2">
-                          <div className="w-1.5 h-1.5 rounded-full bg-green-600" />
+                          <div className="w-1.5 h-1.5 rounded-full bg-accent" />
                           {item}
                         </li>
                       ))}
@@ -291,18 +446,36 @@ export default function Aviation() {
                 ))}
               </div>
 
-              <div className="flex items-center gap-4 p-4 bg-accent/10 rounded-xl">
-                <div className="text-center">
+              {/* Expansion Plans */}
+              <div className="bg-accent/10 border border-accent/20 rounded-xl p-6 mb-8">
+                <h4 className="font-display text-lg font-bold text-foreground mb-4">Expansion Plans</h4>
+                <p className="text-muted-foreground mb-4">Future Footprint: Plans to expand operations to additional Saudi airports as aviation infrastructure develops:</p>
+                <div className="space-y-3">
+                  {gateGourmetExpansion.map((item, i) => (
+                    <div key={i} className="flex items-start gap-3 text-muted-foreground">
+                      <ArrowRight className="w-4 h-4 text-accent shrink-0 mt-1" />
+                      <div>
+                        <span className="text-foreground font-semibold">{item.location}</span>
+                        <span className="text-muted-foreground"> — {item.date}</span>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Stats */}
+              <div className="flex flex-wrap items-center gap-4 p-4 bg-accent/10 rounded-xl">
+                <div className="text-center flex-1">
                   <div className="font-display text-3xl font-bold text-accent">200M+</div>
                   <div className="text-xs text-muted-foreground">meals annually (global)</div>
                 </div>
                 <div className="h-12 w-px bg-border" />
-                <div className="text-center">
+                <div className="text-center flex-1">
                   <div className="font-display text-3xl font-bold text-accent">100+</div>
                   <div className="text-xs text-muted-foreground">flight kitchens worldwide</div>
                 </div>
                 <div className="h-12 w-px bg-border" />
-                <div className="text-center">
+                <div className="text-center flex-1">
                   <div className="font-display text-3xl font-bold text-accent">270</div>
                   <div className="text-xs text-muted-foreground">airlines served</div>
                 </div>
@@ -312,18 +485,20 @@ export default function Aviation() {
         </div>
       </section>
 
-      {/* UFC Section */}
+      {/* ═══════════════════════════════════════════════════════ */}
+      {/* UNITED FUEL COMPANY (UFC) & PETROSTAR */}
+      {/* ═══════════════════════════════════════════════════════ */}
       <section className="py-12 lg:py-16 bg-secondary/30">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-16"
+            className="text-center mb-12"
           >
-            <span className="text-accent font-semibold tracking-wider uppercase text-sm">Fueling Partner</span>
+            <span className="text-accent font-semibold tracking-wider uppercase text-sm">Fueling Services</span>
             <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mt-4">
-              United Fuel Company Limited (UFC)
+              United Fuel Company Limited (UFC) & Petrostar
             </h2>
           </motion.div>
 
@@ -337,37 +512,100 @@ export default function Aviation() {
               <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
                 <div>
                   <h3 className="font-display text-2xl font-bold text-foreground mb-2">United Fuel Company</h3>
-                  <p className="text-foreground">Aviation Fueling Services | Established: 2013 | Operations: King Khalid International Airport (Riyadh)</p>
+                  <p className="text-foreground mb-1">Established: 2013 | Specialization: Into-plane fueling services and fuel storage solutions</p>
+                  <p className="text-foreground">Current Operations: King Khalid International Airport (Riyadh) + King Abdulaziz International Airport (Jeddah)</p>
                 </div>
                 <Fuel className="w-16 h-16 text-foreground" />
               </div>
             </div>
             
             <div className="p-8">
-              <div className="grid md:grid-cols-2 gap-6 mb-8">
-                {ufcCapabilities.map((cap, index) => (
-                  <div key={index} className="bg-secondary/50 rounded-xl p-6">
-                    <div className="w-12 h-12 bg-amber-100 dark:bg-amber-900/30 rounded-xl flex items-center justify-center mb-4">
-                      <cap.icon className="w-6 h-6 text-amber-600" />
-                    </div>
-                    <h4 className="font-semibold text-foreground mb-2">{cap.title}</h4>
-                    <p className="text-sm text-muted-foreground">{cap.description}</p>
-                  </div>
-                ))}
+              {/* About UFC */}
+              <div className="bg-primary/5 rounded-xl p-6 mb-8">
+                <h4 className="font-display text-lg font-bold text-foreground mb-3">About UFC</h4>
+                <p className="text-muted-foreground mb-3">
+                  Established in 2013, United Fuel Company (UFC) specializes in providing into-plane fueling services and fuel storage solutions for the aviation industry, operating with a commitment to international standards and operational excellence.
+                </p>
+                <p className="text-muted-foreground">
+                  This venture focuses on prompt and secure fueling operations, contributing to optimized aircraft turnaround times and operational efficiency. With a focus on safety, reliability, and efficiency, UFC strives to become the trusted partner for aviation fueling services in the Kingdom.
+                </p>
               </div>
 
-              <div className="bg-primary/5 rounded-xl p-6">
+              {/* Capabilities */}
+              <h3 className="font-display text-xl font-bold text-foreground mb-6">UFC Capabilities</h3>
+              <div className="grid md:grid-cols-2 gap-6 mb-8">
+                <div className="bg-secondary/50 rounded-xl p-6">
+                  <div className="w-12 h-12 bg-accent/20 rounded-xl flex items-center justify-center mb-4">
+                    <Fuel className="w-6 h-6 text-accent" />
+                  </div>
+                  <h4 className="font-semibold text-foreground mb-4">Into-Plane Fueling Services</h4>
+                  <ul className="space-y-2">
+                    {ufcFuelingServices.map((item, i) => (
+                      <li key={i} className="text-sm text-muted-foreground flex items-center gap-2">
+                        <div className="w-1.5 h-1.5 rounded-full bg-accent" />
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                <div className="bg-secondary/50 rounded-xl p-6">
+                  <div className="w-12 h-12 bg-accent/20 rounded-xl flex items-center justify-center mb-4">
+                    <Building className="w-6 h-6 text-accent" />
+                  </div>
+                  <h4 className="font-semibold text-foreground mb-4">Fuel Storage Solutions</h4>
+                  <ul className="space-y-2">
+                    {ufcStorageServices.map((item, i) => (
+                      <li key={i} className="text-sm text-muted-foreground flex items-center gap-2">
+                        <div className="w-1.5 h-1.5 rounded-full bg-accent" />
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+
+              {/* Operational Standards */}
+              <div className="bg-primary/5 rounded-xl p-6 mb-8">
                 <h4 className="font-display text-lg font-bold text-foreground mb-4 flex items-center gap-2">
                   <Shield className="w-5 h-5 text-accent" />
-                  UFC Technical Standards Ensure
+                  International Safety & Quality Standards
                 </h4>
                 <div className="grid md:grid-cols-2 gap-3">
-                  {["International safety protocols (IATA, IOSA standards)", "Environmental compliance (spill prevention, emissions control)", "Quality assurance (fuel testing, contamination prevention)", "Equipment maintenance and inspection", "Operational efficiency and turnaround time", "Employee training and certification"].map((item, i) => (
+                  {ufcStandards.map((item, i) => (
                     <div key={i} className="flex items-center gap-2 text-muted-foreground">
-                      <CheckCircle className="w-4 h-4 text-amber-600" />
+                      <CheckCircle className="w-4 h-4 text-accent shrink-0" />
                       {item}
                     </div>
                   ))}
+                </div>
+              </div>
+
+              {/* Core Focus & Vision */}
+              <div className="grid md:grid-cols-2 gap-6">
+                <div className="bg-accent/10 border border-accent/20 rounded-xl p-6">
+                  <h4 className="font-display text-lg font-bold text-foreground mb-4">Core Focus Areas</h4>
+                  <div className="space-y-3">
+                    <div>
+                      <span className="text-foreground font-semibold">Safety:</span>
+                      <span className="text-muted-foreground"> Rigorous safety protocols and incident prevention</span>
+                    </div>
+                    <div>
+                      <span className="text-foreground font-semibold">Reliability:</span>
+                      <span className="text-muted-foreground"> Consistent service delivery and operational uptime</span>
+                    </div>
+                    <div>
+                      <span className="text-foreground font-semibold">Efficiency:</span>
+                      <span className="text-muted-foreground"> Streamlined processes supporting airline schedules and turnaround optimization</span>
+                    </div>
+                  </div>
+                </div>
+                <div className="bg-accent/10 border border-accent/20 rounded-xl p-6">
+                  <h4 className="font-display text-lg font-bold text-foreground mb-4">Strategic Vision</h4>
+                  <p className="text-muted-foreground mb-4">
+                    To become the trusted partner for aviation fueling services in the Kingdom, supporting and advancing Saudi Arabia's aviation sector and contributing to the nation's vision for a thriving and globally connected aviation industry.
+                  </p>
+                  <p className="text-foreground font-semibold">Current Operations:</p>
+                  <p className="text-muted-foreground">KKIA Riyadh · KAIA Jeddah</p>
                 </div>
               </div>
             </div>
@@ -375,14 +613,92 @@ export default function Aviation() {
         </div>
       </section>
 
-      {/* PASA Section */}
+      {/* ═══════════════════════════════════════════════════════ */}
+      {/* PRIVATPORT (PP) */}
+      {/* ═══════════════════════════════════════════════════════ */}
       <section className="py-12 lg:py-16 bg-background">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-16"
+            className="text-center mb-12"
+          >
+            <span className="text-accent font-semibold tracking-wider uppercase text-sm">Executive Aviation</span>
+            <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mt-4">
+              PrivatPort – PP
+            </h2>
+            <p className="text-lg text-accent mt-2 font-medium">Proudly Part of Swissport</p>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="bg-card rounded-2xl shadow-card overflow-hidden"
+          >
+            <div className="bg-accent p-8">
+              <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                <div>
+                  <h3 className="font-display text-2xl font-bold text-foreground mb-2">PrivatPort</h3>
+                  <p className="text-foreground">Executive Aviation Services | Part of Swissport Group | 65+ Locations Worldwide</p>
+                </div>
+                <Plane className="w-16 h-16 text-foreground" />
+              </div>
+            </div>
+
+            <div className="p-8">
+              <div className="bg-primary/5 rounded-xl p-6 mb-8">
+                <p className="text-muted-foreground mb-4">
+                  With over 25 years of heritage in premium ground handling through Swissport's executive aviation network, PrivatPort builds on a legacy of trusted excellence — reimagined for a new era of private travel.
+                </p>
+                <p className="text-muted-foreground mb-4">
+                  Today, PrivatPort stands as a new, independent brand within the Swissport Group. With a renewed vision and a relentless commitment to elevating customer service in private aviation. From Swiss roots, we bring world-class hospitality, precision, and discretion to every arrival and departure — firmly believing that exceptional journeys start on the ground.
+                </p>
+                <p className="text-muted-foreground">
+                  PrivatPort operates a growing network of FBOs and more than 65 locations around the world and is expanding into fueling services.
+                </p>
+              </div>
+
+              <h3 className="font-display text-xl font-bold text-foreground mb-6">Our USP</h3>
+              <div className="grid md:grid-cols-3 gap-6">
+                <div className="bg-secondary/50 rounded-xl p-6">
+                  <div className="font-display text-3xl font-bold text-accent mb-2">1</div>
+                  <h4 className="font-semibold text-foreground mb-3">Global Reach</h4>
+                  <p className="text-sm text-muted-foreground">
+                    PrivatPort is a subsidiary of Swissport Group International, providing Executive Aviation services at more than 70 locations on 4 continents.
+                  </p>
+                </div>
+                <div className="bg-secondary/50 rounded-xl p-6">
+                  <div className="font-display text-3xl font-bold text-accent mb-2">2</div>
+                  <h4 className="font-semibold text-foreground mb-3">Unmatched Capabilities</h4>
+                  <p className="text-sm text-muted-foreground">
+                    Being an independent entity within the Swissport group allows PrivatPort to offer tailored solutions while benefiting from access to Swissport's vast experience and GSE fleet.
+                  </p>
+                </div>
+                <div className="bg-secondary/50 rounded-xl p-6">
+                  <div className="font-display text-3xl font-bold text-accent mb-2">3</div>
+                  <h4 className="font-semibold text-foreground mb-3">One Stop Shop</h4>
+                  <p className="text-sm text-muted-foreground">
+                    This combination makes Swissport the only Executive Aviation provider in the world capable of handling any given aircraft in operation, providing a one stop shop for Executive Aviation customers, airports, and operators.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </motion.div>
+        </div>
+      </section>
+
+      {/* ═══════════════════════════════════════════════════════ */}
+      {/* PRIVATAIR SAUDI ARABIA (PASA) */}
+      {/* ═══════════════════════════════════════════════════════ */}
+      <section className="py-12 lg:py-16 bg-secondary/30">
+        <div className="container-elegant">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="text-center mb-12"
           >
             <span className="text-accent font-semibold tracking-wider uppercase text-sm">Aircraft Management</span>
             <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mt-4">
@@ -400,21 +716,27 @@ export default function Aviation() {
               <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
                 <div>
                   <h3 className="font-display text-2xl font-bold text-foreground mb-2">PrivatAir Saudi Arabia</h3>
-                  <p className="text-foreground">Established: 2011 | Full-scale business aviation company | Third-party aircraft management and ancillary services</p>
+                  <p className="text-foreground mb-1">Established: 2011 | Full-scale business aviation company</p>
+                  <p className="text-foreground">Focus: Third-party aircraft management and ancillary services</p>
                 </div>
                 <Settings className="w-16 h-16 text-foreground" />
               </div>
             </div>
             
             <div className="p-8">
-              <div className="grid md:grid-cols-2 gap-6">
+              {/* Core Services */}
+              <h3 className="font-display text-xl font-bold text-foreground mb-6">Core Services – Aircraft Management</h3>
+              <div className="grid md:grid-cols-2 gap-6 mb-8">
                 {pasaServices.map((service, index) => (
                   <div key={index} className="bg-secondary/50 rounded-xl p-6">
+                    <div className="w-10 h-10 bg-accent/20 rounded-lg flex items-center justify-center mb-3">
+                      <service.icon className="w-5 h-5 text-accent" />
+                    </div>
                     <h4 className="font-semibold text-foreground mb-4">{service.title}</h4>
                     <ul className="space-y-2">
                       {service.items.map((item, i) => (
                         <li key={i} className="text-sm text-muted-foreground flex items-center gap-2">
-                          <div className="w-1.5 h-1.5 rounded-full bg-violet-600" />
+                          <div className="w-1.5 h-1.5 rounded-full bg-accent" />
                           {item}
                         </li>
                       ))}
@@ -422,26 +744,68 @@ export default function Aviation() {
                   </div>
                 ))}
               </div>
+
+              {/* Advisory & Transactions */}
+              <h3 className="font-display text-xl font-bold text-foreground mb-6">Advisory & Transactions</h3>
+              <div className="grid md:grid-cols-2 gap-6 mb-8">
+                {pasaAdvisory.map((service, index) => (
+                  <div key={index} className="bg-secondary/50 rounded-xl p-6">
+                    <div className="w-10 h-10 bg-accent/20 rounded-lg flex items-center justify-center mb-3">
+                      <service.icon className="w-5 h-5 text-accent" />
+                    </div>
+                    <h4 className="font-semibold text-foreground mb-4">{service.title}</h4>
+                    <ul className="space-y-2">
+                      {service.items.map((item, i) => (
+                        <li key={i} className="text-sm text-muted-foreground flex items-center gap-2">
+                          <div className="w-1.5 h-1.5 rounded-full bg-accent" />
+                          {item}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+
+              {/* Market Positioning */}
+              <div className="bg-primary/5 rounded-xl p-6">
+                <h4 className="font-display text-lg font-bold text-foreground mb-4">Market Positioning – Business Aviation Sector</h4>
+                <div className="grid md:grid-cols-3 gap-4">
+                  {[
+                    { label: "Corporate Mobility", desc: "Supporting private sector executives" },
+                    { label: "VIP Transport", desc: "Government and royal family travel" },
+                    { label: "Charter Services", desc: "On-demand flights & private aircraft ownership support" }
+                  ].map((item, i) => (
+                    <div key={i} className="flex items-start gap-2 text-muted-foreground">
+                      <CheckCircle className="w-5 h-5 text-accent shrink-0 mt-0.5" />
+                      <div>
+                        <span className="text-foreground font-semibold">{item.label}:</span> {item.desc}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
             </div>
           </motion.div>
         </div>
       </section>
 
-      {/* Integrated Platform */}
-      <section className="py-12 lg:py-16 bg-secondary/30">
+      {/* ═══════════════════════════════════════════════════════ */}
+      {/* INTEGRATED PLATFORM / VALUE CHAIN */}
+      {/* ═══════════════════════════════════════════════════════ */}
+      <section className="py-12 lg:py-16 bg-background">
         <div className="container-elegant">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-16"
+            className="text-center mb-12"
           >
             <span className="text-accent font-semibold tracking-wider uppercase text-sm">Full Value Chain</span>
             <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mt-4">
               Integrated Aviation Platform
             </h2>
             <p className="text-lg text-muted-foreground mt-4 max-w-2xl mx-auto">
-              From Arrival to Departure: Full Aviation Value Chain
+              Above & Under the Wing — Full Aviation Value Chain
             </p>
           </motion.div>
 
@@ -471,60 +835,9 @@ export default function Aviation() {
         </div>
       </section>
 
-      {/* Vision 2030 Alignment */}
-      <section className="py-12 lg:py-16 bg-background">
-        <div className="container-elegant">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="text-center mb-16"
-          >
-            <span className="text-accent font-semibold tracking-wider uppercase text-sm">National Contribution</span>
-            <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mt-4">
-              Vision 2030 Alignment
-            </h2>
-            <p className="text-lg text-muted-foreground mt-4">
-              Tourism & Hajj/Umrah Capacity Expansion | Economic Diversification
-            </p>
-          </motion.div>
-
-          <div className="grid md:grid-cols-2 gap-6 mb-12">
-            {visionContributions.map((item, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
-                className="bg-card rounded-2xl p-6 shadow-card"
-              >
-                <h3 className="font-display text-lg font-bold text-foreground mb-3">{item.title}</h3>
-                <p className="text-muted-foreground">{item.content}</p>
-              </motion.div>
-            ))}
-          </div>
-
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-            {stats.map((stat, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
-                className="bg-accent rounded-2xl p-6 text-center"
-              >
-                <div className="font-display text-2xl md:text-3xl font-bold text-foreground">{stat.value}</div>
-                <div className="text-xs uppercase tracking-wider mt-1 text-foreground">{stat.label}</div>
-                <div className="text-xs text-foreground/80">{stat.sublabel}</div>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Closing Statement */}
+      {/* ═══════════════════════════════════════════════════════ */}
+      {/* CLOSING STATEMENT */}
+      {/* ═══════════════════════════════════════════════════════ */}
       <section className="py-12 lg:py-16 bg-secondary/30">
         <div className="container-elegant">
           <motion.div
@@ -534,13 +847,16 @@ export default function Aviation() {
             className="max-w-4xl mx-auto text-center"
           >
             <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mb-6">
-              This is what quiet institutional confidence looks like
+              Closing Statement
             </h2>
             <p className="text-lg text-muted-foreground mb-4">
-              From the moment an aircraft lands (ground handling by Swissport) to passenger experience (lounges) to in-flight service (catering by Gate Gourmet) to refueling (UFC) to private aircraft management (PASA), we cover the full value chain.
+              Asyad's aviation portfolio positions us to grow alongside Saudi Arabia's aviation sector expansion.
             </p>
-            <p className="text-xl text-foreground font-semibold">
-              Global partners. Proven operations. Sustained execution.
+            <p className="text-lg text-muted-foreground mb-4">
+              From the moment an aircraft lands (ground handling by Swissport) to passenger experience (lounges) to in-flight service (catering by Gate Gourmet) to refueling (UFC) to private aircraft management (PASA), we cover the full value chain — above & under the wing.
+            </p>
+            <p className="text-lg text-muted-foreground mb-4">
+              As Saudi Arabia pursues its Vision 2030 aviation objectives of 280 million passengers, business aviation ecosystem growth, airport infrastructure expansion — Asyad and our global partners (Swissport, Gate Gourmet) are operationally positioned to scale with it.
             </p>
           </motion.div>
         </div>
@@ -558,14 +874,14 @@ export default function Aviation() {
               Ready to Explore Aviation Opportunities?
             </h2>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">
+              <Button size="lg" className="bg-accent text-foreground hover:bg-accent/90 font-semibold">
                 Discuss Aviation Partnership Opportunities
                 <ArrowRight className="ml-2 w-5 h-5" />
               </Button>
               <Button
                 size="lg"
                 variant="outline"
-                className="border-primary-foreground/30 bg-primary-foreground text-foreground hover:bg-primary-foreground/90"
+                className="border-primary-foreground/30 bg-primary-foreground text-foreground hover:bg-primary-foreground/90 font-semibold"
               >
                 Download Aviation Portfolio Overview
               </Button>
