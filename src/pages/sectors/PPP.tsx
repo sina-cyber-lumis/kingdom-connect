@@ -282,6 +282,14 @@ export default function PPP() {
                 className="bg-card rounded-2xl p-6 md:p-8 shadow-card border-l-4 border-accent"
               >
                 <div className="flex flex-col md:flex-row md:items-center gap-4 md:gap-8">
+                  <div className="md:w-56 flex-shrink-0">
+                    <img
+                      src={project.image}
+                      alt={project.title}
+                      className="w-full h-32 md:h-36 object-cover rounded-xl"
+                      loading="lazy"
+                    />
+                  </div>
                   <div className="flex items-center gap-4">
                     <div className="text-center min-w-[80px]">
                       <div className="font-display text-2xl font-bold text-accent">{project.year}</div>
