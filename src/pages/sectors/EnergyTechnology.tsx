@@ -4,6 +4,9 @@ import { Button } from "@/components/ui/button";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import heroImage from "@/assets/sectors/energy-tech-hero.jpg";
+import shellStationImage from "@/assets/energy/shell-station.jpg";
+import shellCafeImage from "@/assets/energy/shell-cafe.jpg";
+import shellLogoImage from "@/assets/energy/shell-logo-photo.jpg";
 
 const proofAnchors = [
   { value: "500", label: "Shell Stations", sublabel: "Planned Nationwide" },
@@ -59,7 +62,7 @@ export default function EnergyTechnology() {
       <section className="relative min-h-[70vh] flex items-center overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src={heroImage}
+            src={shellStationImage}
             alt="Energy Infrastructure"
             className="w-full h-full object-cover"
           />
@@ -206,6 +209,33 @@ export default function EnergyTechnology() {
             <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground">
               Wafi Energy Company | Shell Licensee
             </h2>
+          </motion.div>
+
+          {/* Image Gallery */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="grid md:grid-cols-3 gap-4 mb-12"
+          >
+            <img
+              src={shellStationImage}
+              alt="Shell-branded fuel station in Saudi Arabia"
+              className="w-full h-56 object-cover rounded-xl shadow-card"
+              loading="lazy"
+            />
+            <img
+              src={shellCafeImage}
+              alt="Shell Café convenience retail at fuel station"
+              className="w-full h-56 object-cover rounded-xl shadow-card"
+              loading="lazy"
+            />
+            <img
+              src={shellLogoImage}
+              alt="Shell brand emblem"
+              className="w-full h-56 object-cover rounded-xl shadow-card"
+              loading="lazy"
+            />
           </motion.div>
 
           {/* Partnership Overview */}
