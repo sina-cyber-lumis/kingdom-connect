@@ -4,6 +4,8 @@ import { Button } from "@/components/ui/button";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import heroImage from "@/assets/sectors/infrastructure-hero.jpg";
+import residentialCompoundImage from "@/assets/infrastructure/executive-residential-compound.jpg";
+import industrialHangarImage from "@/assets/infrastructure/industrial-hangar.jpg";
 
 const capabilities = [
   {
@@ -627,6 +629,12 @@ export default function Infrastructure() {
               transition={{ delay: 0.1 }}
               className="bg-card rounded-2xl p-8 shadow-card"
             >
+              <img
+                src={residentialCompoundImage}
+                alt="Aramco residential compound aerial view"
+                className="w-full h-48 object-cover rounded-xl mb-6"
+                loading="lazy"
+              />
               <div className="w-14 h-14 bg-accent/10 rounded-xl flex items-center justify-center mb-6">
                 <Building className="w-7 h-7 text-accent" />
               </div>
@@ -663,6 +671,12 @@ export default function Infrastructure() {
               transition={{ delay: 0.2 }}
               className="bg-card rounded-2xl p-8 shadow-card"
             >
+              <img
+                src={industrialHangarImage}
+                alt="Industrial hangar facility interior"
+                className="w-full h-48 object-cover rounded-xl mb-6"
+                loading="lazy"
+              />
               <div className="w-14 h-14 bg-accent/10 rounded-xl flex items-center justify-center mb-6">
                 <Wrench className="w-7 h-7 text-accent" />
               </div>
