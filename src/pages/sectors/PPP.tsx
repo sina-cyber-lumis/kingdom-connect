@@ -109,7 +109,7 @@ export default function PPP() {
       <section className="relative min-h-[70vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img 
-            src={heroImage} 
+            src={oxagonImage} 
             alt="Public-Private Partnerships"
             className="w-full h-full object-cover"
           />
