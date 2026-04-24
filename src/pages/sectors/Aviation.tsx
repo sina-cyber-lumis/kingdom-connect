@@ -548,7 +548,12 @@ export default function Aviation() {
                   <p className="text-foreground mb-1">Established: 2013 | Specialization: Into-plane fueling services and fuel storage solutions</p>
                   <p className="text-foreground">Current Operations: King Khalid International Airport (Riyadh) + King Abdulaziz International Airport (Jeddah)</p>
                 </div>
-                <Fuel className="w-16 h-16 text-foreground" />
+                <img
+                  src={ufcFuelTruck}
+                  alt="UFC jet fuel tanker servicing aircraft on tarmac"
+                  loading="lazy"
+                  className="w-full md:w-72 h-40 object-cover rounded-xl shadow-card"
+                />
               </div>
             </div>
             
@@ -568,6 +573,12 @@ export default function Aviation() {
               <h3 className="font-display text-xl font-bold text-foreground mb-6">UFC Capabilities</h3>
               <div className="grid md:grid-cols-2 gap-6 mb-8">
                 <div className="bg-secondary/50 rounded-xl p-6">
+                  <img
+                    src={ufcOperatorRefueling}
+                    alt="UFC operator performing into-plane fueling"
+                    loading="lazy"
+                    className="w-full h-48 object-cover rounded-xl mb-4"
+                  />
                   <div className="w-12 h-12 bg-accent/20 rounded-xl flex items-center justify-center mb-4">
                     <Fuel className="w-6 h-6 text-accent" />
                   </div>
