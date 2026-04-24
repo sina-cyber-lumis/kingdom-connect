@@ -5,6 +5,14 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import heroImage from "@/assets/sectors/aviation-hero.jpg";
 import swissportLogo from "@/assets/partners/swissport.png";
+import swissportOperatorImg from "@/assets/aviation/swissport-operator.jpg";
+import ggFacilityDay from "@/assets/aviation/gategourmet-facility-day.jpg";
+import ggFacilityNight from "@/assets/aviation/gategourmet-facility-night.jpg";
+import ggDish1 from "@/assets/aviation/gategourmet-dish-1.png";
+import ggDish2 from "@/assets/aviation/gategourmet-dish-2.png";
+import ggDish3 from "@/assets/aviation/gategourmet-dish-3.jpeg";
+import ufcFuelTruck from "@/assets/aviation/ufc-fuel-truck.jpg";
+import ufcOperatorRefueling from "@/assets/aviation/ufc-operator-refueling.jpg";
 
 const swissportServices = [
   { title: "Passenger Handling", items: ["Check-in services", "Boarding & arrival", "Passenger assistance", "Special needs support", "VIP services"] },
@@ -267,11 +275,17 @@ export default function Aviation() {
             <div className="bg-accent p-8">
               <div className="flex flex-col md:flex-row md:items-center gap-6">
                 <img src={swissportLogo} alt="Swissport" className="h-16 object-contain rounded-lg p-2 brightness-0" />
-                <div>
+                <div className="flex-1">
                   <p className="text-foreground font-semibold mb-1">Partnership Structure: Joint Venture</p>
                   <p className="text-foreground mb-1">Founded: 2016</p>
                   <p className="text-foreground">Operational Footprint: 4 Major International Airports (JED – KAIA, RUH – KKIA, DMM – KFIA, MED – PMIA) + 13 Regional Saudi airports</p>
                 </div>
+                <img
+                  src={swissportOperatorImg}
+                  alt="Swissport ground services operator in safety gear"
+                  loading="lazy"
+                  className="hidden md:block w-32 h-40 object-cover rounded-xl shadow-card"
+                />
               </div>
             </div>
             
@@ -407,6 +421,20 @@ export default function Aviation() {
               {/* Jeddah Facility */}
               <div className="bg-accent/10 border border-accent/20 rounded-xl p-6 mb-8">
                 <h4 className="font-display text-lg font-bold text-foreground mb-3">Jeddah Facility – State-of-the-Art Catering Facility</h4>
+                <div className="grid md:grid-cols-2 gap-4 mb-6">
+                  <img
+                    src={ggFacilityDay}
+                    alt="Gate Gourmet Jeddah facility exterior with palm trees"
+                    loading="lazy"
+                    className="w-full h-48 object-cover rounded-xl shadow-card"
+                  />
+                  <img
+                    src={ggFacilityNight}
+                    alt="Gate Gourmet Jeddah facility illuminated at night"
+                    loading="lazy"
+                    className="w-full h-48 object-cover rounded-xl shadow-card"
+                  />
+                </div>
                 <p className="text-muted-foreground mb-3">
                   <span className="text-foreground font-semibold">Location:</span> Jeddah, Saudi Arabia (proximity to King Abdulaziz International Airport)
                 </p>
@@ -430,6 +458,11 @@ export default function Aviation() {
 
               {/* Services */}
               <h3 className="font-display text-xl font-bold text-foreground mb-6">Services Provided – Airline Catering</h3>
+              <div className="grid md:grid-cols-3 gap-4 mb-8">
+                <img src={ggDish1} alt="Gate Gourmet signature plated dish" loading="lazy" className="w-full h-44 object-cover rounded-xl shadow-card" />
+                <img src={ggDish2} alt="Gate Gourmet dessert plating with raspberries" loading="lazy" className="w-full h-44 object-cover rounded-xl shadow-card" />
+                <img src={ggDish3} alt="Gate Gourmet chef preparing premium dish" loading="lazy" className="w-full h-44 object-cover rounded-xl shadow-card" />
+              </div>
               <div className="grid md:grid-cols-2 gap-6 mb-8">
                 {gateGourmetServices.map((service, index) => (
                   <div key={index} className="bg-secondary/50 rounded-xl p-6">
@@ -515,7 +548,12 @@ export default function Aviation() {
                   <p className="text-foreground mb-1">Established: 2013 | Specialization: Into-plane fueling services and fuel storage solutions</p>
                   <p className="text-foreground">Current Operations: King Khalid International Airport (Riyadh) + King Abdulaziz International Airport (Jeddah)</p>
                 </div>
-                <Fuel className="w-16 h-16 text-foreground" />
+                <img
+                  src={ufcFuelTruck}
+                  alt="UFC jet fuel tanker servicing aircraft on tarmac"
+                  loading="lazy"
+                  className="w-full md:w-72 h-40 object-cover rounded-xl shadow-card"
+                />
               </div>
             </div>
             
@@ -535,6 +573,12 @@ export default function Aviation() {
               <h3 className="font-display text-xl font-bold text-foreground mb-6">UFC Capabilities</h3>
               <div className="grid md:grid-cols-2 gap-6 mb-8">
                 <div className="bg-secondary/50 rounded-xl p-6">
+                  <img
+                    src={ufcOperatorRefueling}
+                    alt="UFC operator performing into-plane fueling"
+                    loading="lazy"
+                    className="w-full h-48 object-cover rounded-xl mb-4"
+                  />
                   <div className="w-12 h-12 bg-accent/20 rounded-xl flex items-center justify-center mb-4">
                     <Fuel className="w-6 h-6 text-accent" />
                   </div>
