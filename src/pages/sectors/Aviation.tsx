@@ -275,11 +275,17 @@ export default function Aviation() {
             <div className="bg-accent p-8">
               <div className="flex flex-col md:flex-row md:items-center gap-6">
                 <img src={swissportLogo} alt="Swissport" className="h-16 object-contain rounded-lg p-2 brightness-0" />
-                <div>
+                <div className="flex-1">
                   <p className="text-foreground font-semibold mb-1">Partnership Structure: Joint Venture</p>
                   <p className="text-foreground mb-1">Founded: 2016</p>
                   <p className="text-foreground">Operational Footprint: 4 Major International Airports (JED – KAIA, RUH – KKIA, DMM – KFIA, MED – PMIA) + 13 Regional Saudi airports</p>
                 </div>
+                <img
+                  src={swissportOperatorImg}
+                  alt="Swissport ground services operator in safety gear"
+                  loading="lazy"
+                  className="hidden md:block w-32 h-40 object-cover rounded-xl shadow-card"
+                />
               </div>
             </div>
             
