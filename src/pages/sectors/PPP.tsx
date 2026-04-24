@@ -4,6 +4,10 @@ import { Button } from "@/components/ui/button";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import heroImage from "@/assets/sectors/ppp-hero.jpg";
+import oxagonImage from "@/assets/ppp/oxagon.jpg";
+import eastWestImage from "@/assets/ppp/east-west.png";
+import abuAliImage from "@/assets/ppp/abu-ali.png";
+import privateAviationImage from "@/assets/ppp/private-aviation.png";
 
 const projectTimeline = [
   {
@@ -11,35 +15,40 @@ const projectTimeline = [
     value: "SAR 2.75B",
     title: "Aramco Residential Compounds",
     description: "Buy-and-lease-back structure. 15-year tenure. 50% ownership. Later divested Riyadh compound to Kuwait Sovereign Wealth Fund.",
-    status: "completed"
+    status: "completed",
+    image: oxagonImage
   },
   {
     year: "2021",
     value: "SAR 2B+",
     title: "East-West Pipeline Residential",
     description: "6 compounds, 1,700+ units for Saudi Aramco. Construction finished, under operation and maintenance.",
-    status: "operational"
+    status: "operational",
+    image: eastWestImage
   },
   {
     year: "2023",
     value: "SAR 2B+",
     title: "Haradh & Wudayhi Compounds",
     description: "1,330+ units expansion at Haradh. New compound at Wudayhi. Under construction.",
-    status: "construction"
+    status: "construction",
+    image: eastWestImage
   },
   {
     year: "2023",
     value: "TBD",
     title: "Abu Ali Residential Project",
     description: "500 units for Abu Ali Island workers. Under financial close.",
-    status: "financial-close"
+    status: "financial-close",
+    image: abuAliImage
   },
   {
     year: "2017",
     value: "USD 800M",
     title: "Taif Airport Development",
     description: "Financial close achieved. Project on hold pending GACA strategic review.",
-    status: "hold"
+    status: "hold",
+    image: privateAviationImage
   }
 ];
 
