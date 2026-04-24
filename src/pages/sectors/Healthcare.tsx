@@ -33,6 +33,18 @@ import {
   Shield
 } from "lucide-react";
 import healthcareHero from "@/assets/sectors/healthcare-hero.jpg";
+import emcBuilding from "@/assets/healthcare/emc-building.jpg";
+import emcClinical1 from "@/assets/healthcare/emc-clinical-1.jpg";
+import emcClinical2 from "@/assets/healthcare/emc-clinical-2.jpg";
+import emcCare1 from "@/assets/healthcare/emc-care-1.jpg";
+import emcCare2 from "@/assets/healthcare/emc-care-2.jpg";
+import emcCare3 from "@/assets/healthcare/emc-care-3.jpg";
+import deefBlister from "@/assets/healthcare/deef-blister-packing.jpg";
+import deefLeaflet from "@/assets/healthcare/deef-leaflet-folding.jpg";
+import deefLiquid from "@/assets/healthcare/deef-liquid-compounding.jpg";
+import swissLab1 from "@/assets/healthcare/swisslab-1.jpg";
+import swissLab2 from "@/assets/healthcare/swisslab-2.jpg";
+import swissLab3 from "@/assets/healthcare/swisslab-3.jpg";
 
 const Healthcare = () => {
   return (
@@ -43,7 +55,7 @@ const Healthcare = () => {
       <section className="relative min-h-[70vh] flex items-center justify-center overflow-hidden">
         <div 
           className="absolute inset-0 bg-cover bg-center"
-          style={{ backgroundImage: `url(${healthcareHero})` }}
+          style={{ backgroundImage: `url(${emcBuilding})` }}
         >
           <div className="absolute inset-0 bg-gradient-to-r from-primary/95 via-primary/80 to-primary/60" />
         </div>
