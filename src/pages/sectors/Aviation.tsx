@@ -5,6 +5,14 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import heroImage from "@/assets/sectors/aviation-hero.jpg";
 import swissportLogo from "@/assets/partners/swissport.png";
+import swissportOperatorImg from "@/assets/aviation/swissport-operator.jpg";
+import ggFacilityDay from "@/assets/aviation/gategourmet-facility-day.jpg";
+import ggFacilityNight from "@/assets/aviation/gategourmet-facility-night.jpg";
+import ggDish1 from "@/assets/aviation/gategourmet-dish-1.png";
+import ggDish2 from "@/assets/aviation/gategourmet-dish-2.png";
+import ggDish3 from "@/assets/aviation/gategourmet-dish-3.jpeg";
+import ufcFuelTruck from "@/assets/aviation/ufc-fuel-truck.jpg";
+import ufcOperatorRefueling from "@/assets/aviation/ufc-operator-refueling.jpg";
 
 const swissportServices = [
   { title: "Passenger Handling", items: ["Check-in services", "Boarding & arrival", "Passenger assistance", "Special needs support", "VIP services"] },
