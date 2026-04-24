@@ -284,7 +284,7 @@ export default function Aviation() {
                   src={swissportOperatorImg}
                   alt="Swissport ground services operator in safety gear"
                   loading="lazy"
-                  className="hidden md:block w-32 h-40 object-cover rounded-xl shadow-card"
+                  className="hidden md:block w-32 h-40 object-cover object-top rounded-xl shadow-card"
                 />
               </div>
             </div>
