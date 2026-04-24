@@ -503,6 +503,20 @@ const Healthcare = () => {
               </div>
             </div>
           </motion.div>
+
+          {/* EMC Image Gallery */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="mt-10 grid grid-cols-2 md:grid-cols-5 gap-4"
+          >
+            <img src={emcClinical1} alt="EMC clinical care" loading="lazy" className="col-span-2 md:col-span-2 w-full h-56 md:h-72 object-cover rounded-xl shadow-card" />
+            <img src={emcClinical2} alt="EMC medical procedure" loading="lazy" className="col-span-2 md:col-span-3 w-full h-56 md:h-72 object-cover rounded-xl shadow-card" />
+            <img src={emcCare1} alt="EMC patient care" loading="lazy" className="w-full h-40 md:h-56 object-cover rounded-xl shadow-card" />
+            <img src={emcCare2} alt="EMC consultation" loading="lazy" className="w-full h-40 md:h-56 object-cover rounded-xl shadow-card" />
+            <img src={emcCare3} alt="EMC team" loading="lazy" className="col-span-2 md:col-span-3 w-full h-40 md:h-56 object-cover rounded-xl shadow-card" />
+          </motion.div>
         </div>
       </section>
 
@@ -637,6 +651,27 @@ const Healthcare = () => {
                 </div>
               </div>
             </div>
+          </motion.div>
+
+          {/* Deef Pharmaceutical Manufacturing Gallery */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-4"
+          >
+            <figure className="overflow-hidden rounded-xl shadow-card bg-card">
+              <img src={deefLiquid} alt="Liquid compounding at Deef Pharmaceutical" loading="lazy" className="w-full h-56 object-cover" />
+              <figcaption className="px-4 py-3 text-sm font-medium text-foreground">Liquid Compounding</figcaption>
+            </figure>
+            <figure className="overflow-hidden rounded-xl shadow-card bg-card">
+              <img src={deefBlister} alt="Blister packing line at Deef Pharmaceutical" loading="lazy" className="w-full h-56 object-cover" />
+              <figcaption className="px-4 py-3 text-sm font-medium text-foreground">Blister Packing</figcaption>
+            </figure>
+            <figure className="overflow-hidden rounded-xl shadow-card bg-card">
+              <img src={deefLeaflet} alt="Leaflet folding at Deef Pharmaceutical" loading="lazy" className="w-full h-56 object-cover" />
+              <figcaption className="px-4 py-3 text-sm font-medium text-foreground">Leaflet Folding</figcaption>
+            </figure>
           </motion.div>
         </div>
       </section>
@@ -791,6 +826,18 @@ const Healthcare = () => {
                 </div>
               </div>
             </div>
+          </motion.div>
+
+          {/* Swiss Lab Gallery */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-4"
+          >
+            <img src={swissLab1} alt="Swiss Lab diagnostic facility" loading="lazy" className="w-full h-56 object-cover rounded-xl shadow-card" />
+            <img src={swissLab2} alt="Swiss Lab pathology services" loading="lazy" className="w-full h-56 object-cover rounded-xl shadow-card" />
+            <img src={swissLab3} alt="Swiss Lab sample analysis" loading="lazy" className="w-full h-56 object-cover rounded-xl shadow-card" />
           </motion.div>
         </div>
       </section>
