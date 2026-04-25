@@ -42,8 +42,6 @@ import emcCare3 from "@/assets/healthcare/emc-care-3.jpg";
 import deefBlister from "@/assets/healthcare/deef-blister-packing.jpg";
 import deefLeaflet from "@/assets/healthcare/deef-leaflet-folding.jpg";
 import deefLiquid from "@/assets/healthcare/deef-liquid-compounding.jpg";
-import swissLab1 from "@/assets/healthcare/swisslab-1.jpg";
-import swissLab2 from "@/assets/healthcare/swisslab-2.jpg";
 import swissLab3 from "@/assets/healthcare/swisslab-3.jpg";
 // Additional EMC imagery
 import emcExteriorDay from "@/assets/healthcare/emc-exterior-day.jpg";
