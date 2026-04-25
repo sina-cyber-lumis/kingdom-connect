@@ -45,6 +45,31 @@ import deefLiquid from "@/assets/healthcare/deef-liquid-compounding.jpg";
 import swissLab1 from "@/assets/healthcare/swisslab-1.jpg";
 import swissLab2 from "@/assets/healthcare/swisslab-2.jpg";
 import swissLab3 from "@/assets/healthcare/swisslab-3.jpg";
+// Additional EMC imagery
+import emcExteriorDay from "@/assets/healthcare/emc-exterior-day.jpg";
+import emcReceptionMain from "@/assets/healthcare/emc-reception-main.jpg";
+import emcReceptionWide from "@/assets/healthcare/emc-reception-wide.jpg";
+import emcLobby from "@/assets/healthcare/emc-lobby.jpg";
+import emcLobbySecondary from "@/assets/healthcare/emc-lobby-secondary.jpg";
+import emcCorridor from "@/assets/healthcare/emc-corridor.jpg";
+import emcExamRoom from "@/assets/healthcare/emc-exam-room.jpg";
+import emcExamSkylight from "@/assets/healthcare/emc-exam-skylight.jpg";
+import emcMriRoom from "@/assets/healthcare/emc-mri-room.jpg";
+import emcMriCloseup from "@/assets/healthcare/emc-mri-closeup.jpg";
+import emcSurgicalSuite from "@/assets/healthcare/emc-surgical-suite.jpg";
+import emcErBay from "@/assets/healthcare/emc-er-bay.jpg";
+import emcEntEquipment from "@/assets/healthcare/emc-ent-equipment.jpg";
+import emcRehabGym from "@/assets/healthcare/emc-rehab-gym.jpg";
+import emcPhysiotherapy from "@/assets/healthcare/emc-physiotherapy.jpg";
+// Additional Deef imagery
+import deefManufacturingTanks from "@/assets/healthcare/deef-manufacturing-tanks.jpg";
+import deefPackagingLine from "@/assets/healthcare/deef-packaging-line.jpg";
+// Additional Swiss Lab imagery
+import swissLabSampleCollection from "@/assets/healthcare/swisslab-sample-collection.jpg";
+import swissLabPathologySlides from "@/assets/healthcare/swisslab-pathology-slides.jpg";
+import swissLabBiosafetyBench from "@/assets/healthcare/swisslab-biosafety-bench.jpg";
+import swissLabMicroscopy from "@/assets/healthcare/swisslab-microscopy.jpg";
+import swissLabTestTubes from "@/assets/healthcare/swisslab-test-tubes.jpg";
 
 const Healthcare = () => {
   return (
