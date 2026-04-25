@@ -511,11 +511,11 @@ const Healthcare = () => {
             viewport={{ once: true }}
             className="mt-10 grid grid-cols-2 md:grid-cols-5 gap-4"
           >
-            <img src={emcClinical1} alt="EMC clinical care" loading="lazy" className="col-span-2 md:col-span-2 w-full h-56 md:h-72 object-cover rounded-xl shadow-card" />
-            <img src={emcClinical2} alt="EMC medical procedure" loading="lazy" className="col-span-2 md:col-span-3 w-full h-56 md:h-72 object-cover rounded-xl shadow-card" />
-            <img src={emcCare1} alt="EMC patient care" loading="lazy" className="w-full h-40 md:h-56 object-cover rounded-xl shadow-card" />
-            <img src={emcCare2} alt="EMC consultation" loading="lazy" className="w-full h-40 md:h-56 object-cover rounded-xl shadow-card" />
-            <img src={emcCare3} alt="EMC team" loading="lazy" className="col-span-2 md:col-span-3 w-full h-40 md:h-56 object-cover rounded-xl shadow-card" />
+            <img src={emcBuilding} alt="European Medical Center building exterior" loading="lazy" className="col-span-2 md:col-span-2 w-full h-56 md:h-72 object-cover rounded-xl shadow-card" />
+            <img src={swissLab3} alt="EMC reception area" loading="lazy" className="col-span-2 md:col-span-3 w-full h-56 md:h-72 object-cover rounded-xl shadow-card" />
+            <img src={emcClinical2} alt="EMC imaging and radiology room" loading="lazy" className="w-full h-40 md:h-56 object-cover rounded-xl shadow-card" />
+            <img src={swissLab1} alt="EMC X-ray imaging equipment" loading="lazy" className="w-full h-40 md:h-56 object-cover rounded-xl shadow-card" />
+            <img src={emcCare1} alt="EMC clinical microscopy" loading="lazy" className="col-span-2 md:col-span-3 w-full h-40 md:h-56 object-cover rounded-xl shadow-card" />
           </motion.div>
         </div>
       </section>
@@ -833,11 +833,12 @@ const Healthcare = () => {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-4"
+            className="mt-10 grid grid-cols-2 md:grid-cols-4 gap-4"
           >
-            <img src={swissLab1} alt="Swiss Lab diagnostic facility" loading="lazy" className="w-full h-56 object-cover rounded-xl shadow-card" />
-            <img src={swissLab2} alt="Swiss Lab pathology services" loading="lazy" className="w-full h-56 object-cover rounded-xl shadow-card" />
-            <img src={swissLab3} alt="Swiss Lab sample analysis" loading="lazy" className="w-full h-56 object-cover rounded-xl shadow-card" />
+            <img src={emcClinical1} alt="Swiss Lab laboratory workbench with microscope and incubator" loading="lazy" className="w-full h-48 md:h-56 object-cover rounded-xl shadow-card" />
+            <img src={emcCare2} alt="Swiss Lab technician handling diagnostic sample" loading="lazy" className="w-full h-48 md:h-56 object-cover rounded-xl shadow-card" />
+            <img src={emcCare3} alt="Swiss Lab patient sample with barcode tracking" loading="lazy" className="w-full h-48 md:h-56 object-cover rounded-xl shadow-card" />
+            <img src={swissLab2} alt="Swiss Lab radiology suite" loading="lazy" className="w-full h-48 md:h-56 object-cover rounded-xl shadow-card" />
           </motion.div>
         </div>
       </section>
