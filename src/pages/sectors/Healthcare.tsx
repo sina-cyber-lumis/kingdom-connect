@@ -708,20 +708,33 @@ const Healthcare = () => {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-4"
+            className="mt-10"
           >
-            <figure className="overflow-hidden rounded-xl shadow-card bg-card">
-              <img src={deefLiquid} alt="Liquid compounding at Deef Pharmaceutical" loading="lazy" className="w-full h-56 object-cover" />
-              <figcaption className="px-4 py-3 text-sm font-medium text-foreground">Liquid Compounding</figcaption>
-            </figure>
-            <figure className="overflow-hidden rounded-xl shadow-card bg-card">
-              <img src={deefBlister} alt="Blister packing line at Deef Pharmaceutical" loading="lazy" className="w-full h-56 object-cover" />
-              <figcaption className="px-4 py-3 text-sm font-medium text-foreground">Blister Packing</figcaption>
-            </figure>
-            <figure className="overflow-hidden rounded-xl shadow-card bg-card">
-              <img src={deefLeaflet} alt="Leaflet folding at Deef Pharmaceutical" loading="lazy" className="w-full h-56 object-cover" />
-              <figcaption className="px-4 py-3 text-sm font-medium text-foreground">Leaflet Folding</figcaption>
-            </figure>
+            <p className="text-accent font-semibold tracking-wider uppercase text-sm mb-4">Inside the Qassim Manufacturing Facility</p>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+              <figure className="overflow-hidden rounded-xl shadow-card bg-card">
+                <img src={deefManufacturingTanks} alt="Stainless-steel formulation tanks at Deef Pharmaceutical" loading="lazy" className="w-full h-64 object-cover" />
+                <figcaption className="px-4 py-3 text-sm font-medium text-foreground">Formulation & Compounding Hall</figcaption>
+              </figure>
+              <figure className="overflow-hidden rounded-xl shadow-card bg-card">
+                <img src={deefPackagingLine} alt="Aseptic packaging line at Deef Pharmaceutical" loading="lazy" className="w-full h-64 object-cover" />
+                <figcaption className="px-4 py-3 text-sm font-medium text-foreground">Aseptic Filling & Packaging Line</figcaption>
+              </figure>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <figure className="overflow-hidden rounded-xl shadow-card bg-card">
+                <img src={deefLiquid} alt="Liquid compounding at Deef Pharmaceutical" loading="lazy" className="w-full h-56 object-cover" />
+                <figcaption className="px-4 py-3 text-sm font-medium text-foreground">Liquid Compounding</figcaption>
+              </figure>
+              <figure className="overflow-hidden rounded-xl shadow-card bg-card">
+                <img src={deefBlister} alt="Blister packing line at Deef Pharmaceutical" loading="lazy" className="w-full h-56 object-cover" />
+                <figcaption className="px-4 py-3 text-sm font-medium text-foreground">Blister Packing</figcaption>
+              </figure>
+              <figure className="overflow-hidden rounded-xl shadow-card bg-card">
+                <img src={deefLeaflet} alt="Leaflet folding at Deef Pharmaceutical" loading="lazy" className="w-full h-56 object-cover" />
+                <figcaption className="px-4 py-3 text-sm font-medium text-foreground">Leaflet Folding</figcaption>
+              </figure>
+            </div>
           </motion.div>
         </div>
       </section>
