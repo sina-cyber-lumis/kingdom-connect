@@ -16,7 +16,7 @@ const projectTimeline = [
     title: "Aramco Residential Compounds",
     description: "Buy-and-lease-back structure. 15-year tenure. 50% ownership. Later divested Riyadh compound to Kuwait Sovereign Wealth Fund.",
     status: "completed",
-    image: oxagonImage
+    image: abuAliImage
   },
   {
     year: "2021",
@@ -32,7 +32,7 @@ const projectTimeline = [
     title: "Haradh & Wudayhi Compounds",
     description: "1,330+ units expansion at Haradh. New compound at Wudayhi. Under construction.",
     status: "construction",
-    image: eastWestImage
+    image: oxagonImage
   },
   {
     year: "2023",
@@ -40,7 +40,7 @@ const projectTimeline = [
     title: "Abu Ali Residential Project",
     description: "500 units for Abu Ali Island workers. Under financial close.",
     status: "financial-close",
-    image: abuAliImage
+    image: oxagonImage
   },
   {
     year: "2017",
