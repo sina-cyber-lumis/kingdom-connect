@@ -529,18 +529,43 @@ const Healthcare = () => {
             </div>
           </motion.div>
 
-          {/* EMC Image Gallery */}
+          {/* EMC Facilities Gallery */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="mt-10 grid grid-cols-2 md:grid-cols-5 gap-4"
+            className="mt-10"
           >
-            <img src={emcBuilding} alt="European Medical Center building exterior" loading="lazy" className="col-span-2 md:col-span-2 w-full h-56 md:h-72 object-cover rounded-xl shadow-card" />
-            <img src={swissLab3} alt="EMC reception area" loading="lazy" className="col-span-2 md:col-span-3 w-full h-56 md:h-72 object-cover rounded-xl shadow-card" />
-            <img src={emcClinical2} alt="EMC imaging and radiology room" loading="lazy" className="w-full h-40 md:h-56 object-cover rounded-xl shadow-card" />
-            <img src={swissLab1} alt="EMC X-ray imaging equipment" loading="lazy" className="w-full h-40 md:h-56 object-cover rounded-xl shadow-card" />
-            <img src={emcCare1} alt="EMC clinical microscopy" loading="lazy" className="col-span-2 md:col-span-3 w-full h-40 md:h-56 object-cover rounded-xl shadow-card" />
+            <p className="text-accent font-semibold tracking-wider uppercase text-sm mb-4">Facility & Patient Experience</p>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+              <img src={emcExteriorDay} alt="European Medical Centre building exterior in daylight" loading="lazy" className="col-span-2 md:col-span-2 w-full h-56 md:h-72 object-cover rounded-xl shadow-card" />
+              <img src={emcReceptionWide} alt="EMC main reception desk" loading="lazy" className="col-span-2 md:col-span-2 w-full h-56 md:h-72 object-cover rounded-xl shadow-card" />
+              <img src={emcReceptionMain} alt="EMC welcome reception" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={emcLobby} alt="EMC patient waiting lobby" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={emcLobbySecondary} alt="EMC lobby seating area" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={emcCorridor} alt="EMC clinical corridor" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+            </div>
+          </motion.div>
+
+          {/* EMC Clinical & Specialty Equipment Gallery */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="mt-10"
+          >
+            <p className="text-accent font-semibold tracking-wider uppercase text-sm mb-4">Clinical Suites & Specialty Equipment</p>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+              <img src={emcMriRoom} alt="EMC MRI scanner room" loading="lazy" className="col-span-2 md:col-span-2 w-full h-56 md:h-72 object-cover rounded-xl shadow-card" />
+              <img src={emcSurgicalSuite} alt="EMC surgical and imaging suite" loading="lazy" className="col-span-2 md:col-span-2 w-full h-56 md:h-72 object-cover rounded-xl shadow-card" />
+              <img src={emcErBay} alt="EMC emergency care bay" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={emcExamRoom} alt="EMC examination room" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={emcExamSkylight} alt="EMC patient room with skylight" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={emcEntEquipment} alt="EMC ENT diagnostic equipment" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={emcMriCloseup} alt="EMC MRI scanner detail" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={emcRehabGym} alt="EMC rehabilitation gym" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={emcPhysiotherapy} alt="EMC physiotherapy parallel bars" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+            </div>
           </motion.div>
         </div>
       </section>
