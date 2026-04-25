@@ -42,9 +42,32 @@ import emcCare3 from "@/assets/healthcare/emc-care-3.jpg";
 import deefBlister from "@/assets/healthcare/deef-blister-packing.jpg";
 import deefLeaflet from "@/assets/healthcare/deef-leaflet-folding.jpg";
 import deefLiquid from "@/assets/healthcare/deef-liquid-compounding.jpg";
-import swissLab1 from "@/assets/healthcare/swisslab-1.jpg";
-import swissLab2 from "@/assets/healthcare/swisslab-2.jpg";
 import swissLab3 from "@/assets/healthcare/swisslab-3.jpg";
+// Additional EMC imagery
+import emcExteriorDay from "@/assets/healthcare/emc-exterior-day.jpg";
+import emcReceptionMain from "@/assets/healthcare/emc-reception-main.jpg";
+import emcReceptionWide from "@/assets/healthcare/emc-reception-wide.jpg";
+import emcLobby from "@/assets/healthcare/emc-lobby.jpg";
+import emcLobbySecondary from "@/assets/healthcare/emc-lobby-secondary.jpg";
+import emcCorridor from "@/assets/healthcare/emc-corridor.jpg";
+import emcExamRoom from "@/assets/healthcare/emc-exam-room.jpg";
+import emcExamSkylight from "@/assets/healthcare/emc-exam-skylight.jpg";
+import emcMriRoom from "@/assets/healthcare/emc-mri-room.jpg";
+import emcMriCloseup from "@/assets/healthcare/emc-mri-closeup.jpg";
+import emcSurgicalSuite from "@/assets/healthcare/emc-surgical-suite.jpg";
+import emcErBay from "@/assets/healthcare/emc-er-bay.jpg";
+import emcEntEquipment from "@/assets/healthcare/emc-ent-equipment.jpg";
+import emcRehabGym from "@/assets/healthcare/emc-rehab-gym.jpg";
+import emcPhysiotherapy from "@/assets/healthcare/emc-physiotherapy.jpg";
+// Additional Deef imagery
+import deefManufacturingTanks from "@/assets/healthcare/deef-manufacturing-tanks.jpg";
+import deefPackagingLine from "@/assets/healthcare/deef-packaging-line.jpg";
+// Additional Swiss Lab imagery
+import swissLabSampleCollection from "@/assets/healthcare/swisslab-sample-collection.jpg";
+import swissLabPathologySlides from "@/assets/healthcare/swisslab-pathology-slides.jpg";
+import swissLabBiosafetyBench from "@/assets/healthcare/swisslab-biosafety-bench.jpg";
+import swissLabMicroscopy from "@/assets/healthcare/swisslab-microscopy.jpg";
+import swissLabTestTubes from "@/assets/healthcare/swisslab-test-tubes.jpg";
 
 const Healthcare = () => {
   return (
@@ -504,18 +527,43 @@ const Healthcare = () => {
             </div>
           </motion.div>
 
-          {/* EMC Image Gallery */}
+          {/* EMC Facilities Gallery */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="mt-10 grid grid-cols-2 md:grid-cols-5 gap-4"
+            className="mt-10"
           >
-            <img src={emcBuilding} alt="European Medical Center building exterior" loading="lazy" className="col-span-2 md:col-span-2 w-full h-56 md:h-72 object-cover rounded-xl shadow-card" />
-            <img src={swissLab3} alt="EMC reception area" loading="lazy" className="col-span-2 md:col-span-3 w-full h-56 md:h-72 object-cover rounded-xl shadow-card" />
-            <img src={emcClinical2} alt="EMC imaging and radiology room" loading="lazy" className="w-full h-40 md:h-56 object-cover rounded-xl shadow-card" />
-            <img src={swissLab1} alt="EMC X-ray imaging equipment" loading="lazy" className="w-full h-40 md:h-56 object-cover rounded-xl shadow-card" />
-            <img src={emcCare1} alt="EMC clinical microscopy" loading="lazy" className="col-span-2 md:col-span-3 w-full h-40 md:h-56 object-cover rounded-xl shadow-card" />
+            <p className="text-accent font-semibold tracking-wider uppercase text-sm mb-4">Facility & Patient Experience</p>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+              <img src={emcExteriorDay} alt="European Medical Centre building exterior in daylight" loading="lazy" className="col-span-2 md:col-span-2 w-full h-56 md:h-72 object-cover rounded-xl shadow-card" />
+              <img src={emcReceptionWide} alt="EMC main reception desk" loading="lazy" className="col-span-2 md:col-span-2 w-full h-56 md:h-72 object-cover rounded-xl shadow-card" />
+              <img src={emcReceptionMain} alt="EMC welcome reception" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={emcLobby} alt="EMC patient waiting lobby" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={emcLobbySecondary} alt="EMC lobby seating area" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={emcCorridor} alt="EMC clinical corridor" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+            </div>
+          </motion.div>
+
+          {/* EMC Clinical & Specialty Equipment Gallery */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="mt-10"
+          >
+            <p className="text-accent font-semibold tracking-wider uppercase text-sm mb-4">Clinical Suites & Specialty Equipment</p>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+              <img src={emcMriRoom} alt="EMC MRI scanner room" loading="lazy" className="col-span-2 md:col-span-2 w-full h-56 md:h-72 object-cover rounded-xl shadow-card" />
+              <img src={emcSurgicalSuite} alt="EMC surgical and imaging suite" loading="lazy" className="col-span-2 md:col-span-2 w-full h-56 md:h-72 object-cover rounded-xl shadow-card" />
+              <img src={emcErBay} alt="EMC emergency care bay" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={emcExamRoom} alt="EMC examination room" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={emcExamSkylight} alt="EMC patient room with skylight" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={emcEntEquipment} alt="EMC ENT diagnostic equipment" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={emcMriCloseup} alt="EMC MRI scanner detail" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={emcRehabGym} alt="EMC rehabilitation gym" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={emcPhysiotherapy} alt="EMC physiotherapy parallel bars" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+            </div>
           </motion.div>
         </div>
       </section>
@@ -658,20 +706,33 @@ const Healthcare = () => {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-4"
+            className="mt-10"
           >
-            <figure className="overflow-hidden rounded-xl shadow-card bg-card">
-              <img src={deefLiquid} alt="Liquid compounding at Deef Pharmaceutical" loading="lazy" className="w-full h-56 object-cover" />
-              <figcaption className="px-4 py-3 text-sm font-medium text-foreground">Liquid Compounding</figcaption>
-            </figure>
-            <figure className="overflow-hidden rounded-xl shadow-card bg-card">
-              <img src={deefBlister} alt="Blister packing line at Deef Pharmaceutical" loading="lazy" className="w-full h-56 object-cover" />
-              <figcaption className="px-4 py-3 text-sm font-medium text-foreground">Blister Packing</figcaption>
-            </figure>
-            <figure className="overflow-hidden rounded-xl shadow-card bg-card">
-              <img src={deefLeaflet} alt="Leaflet folding at Deef Pharmaceutical" loading="lazy" className="w-full h-56 object-cover" />
-              <figcaption className="px-4 py-3 text-sm font-medium text-foreground">Leaflet Folding</figcaption>
-            </figure>
+            <p className="text-accent font-semibold tracking-wider uppercase text-sm mb-4">Inside the Qassim Manufacturing Facility</p>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+              <figure className="overflow-hidden rounded-xl shadow-card bg-card">
+                <img src={deefManufacturingTanks} alt="Stainless-steel formulation tanks at Deef Pharmaceutical" loading="lazy" className="w-full h-64 object-cover" />
+                <figcaption className="px-4 py-3 text-sm font-medium text-foreground">Formulation & Compounding Hall</figcaption>
+              </figure>
+              <figure className="overflow-hidden rounded-xl shadow-card bg-card">
+                <img src={deefPackagingLine} alt="Aseptic packaging line at Deef Pharmaceutical" loading="lazy" className="w-full h-64 object-cover" />
+                <figcaption className="px-4 py-3 text-sm font-medium text-foreground">Aseptic Filling & Packaging Line</figcaption>
+              </figure>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <figure className="overflow-hidden rounded-xl shadow-card bg-card">
+                <img src={deefLiquid} alt="Liquid compounding at Deef Pharmaceutical" loading="lazy" className="w-full h-56 object-cover" />
+                <figcaption className="px-4 py-3 text-sm font-medium text-foreground">Liquid Compounding</figcaption>
+              </figure>
+              <figure className="overflow-hidden rounded-xl shadow-card bg-card">
+                <img src={deefBlister} alt="Blister packing line at Deef Pharmaceutical" loading="lazy" className="w-full h-56 object-cover" />
+                <figcaption className="px-4 py-3 text-sm font-medium text-foreground">Blister Packing</figcaption>
+              </figure>
+              <figure className="overflow-hidden rounded-xl shadow-card bg-card">
+                <img src={deefLeaflet} alt="Leaflet folding at Deef Pharmaceutical" loading="lazy" className="w-full h-56 object-cover" />
+                <figcaption className="px-4 py-3 text-sm font-medium text-foreground">Leaflet Folding</figcaption>
+              </figure>
+            </div>
           </motion.div>
         </div>
       </section>
@@ -833,12 +894,21 @@ const Healthcare = () => {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="mt-10 grid grid-cols-2 md:grid-cols-4 gap-4"
+            className="mt-10"
           >
-            <img src={emcClinical1} alt="Swiss Lab laboratory workbench with microscope and incubator" loading="lazy" className="w-full h-48 md:h-56 object-cover rounded-xl shadow-card" />
-            <img src={emcCare2} alt="Swiss Lab technician handling diagnostic sample" loading="lazy" className="w-full h-48 md:h-56 object-cover rounded-xl shadow-card" />
-            <img src={emcCare3} alt="Swiss Lab patient sample with barcode tracking" loading="lazy" className="w-full h-48 md:h-56 object-cover rounded-xl shadow-card" />
-            <img src={swissLab2} alt="Swiss Lab radiology suite" loading="lazy" className="w-full h-48 md:h-56 object-cover rounded-xl shadow-card" />
+            <p className="text-accent font-semibold tracking-wider uppercase text-sm mb-4">Diagnostic Capabilities</p>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+              <img src={swissLabBiosafetyBench} alt="Swiss Lab biosafety cabinet workstation" loading="lazy" className="col-span-2 md:col-span-2 w-full h-56 md:h-64 object-cover rounded-xl shadow-card" />
+              <img src={swissLabMicroscopy} alt="Swiss Lab technician performing microscopy analysis" loading="lazy" className="w-full h-56 md:h-64 object-cover rounded-xl shadow-card" />
+              <img src={emcClinical1} alt="Swiss Lab incubator and microscope workbench" loading="lazy" className="w-full h-56 md:h-64 object-cover rounded-xl shadow-card" />
+              <img src={swissLabSampleCollection} alt="Swiss Lab patient sample collection" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={swissLabPathologySlides} alt="Swiss Lab pathology slide rack" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={emcCare2} alt="Swiss Lab technician handling diagnostic specimen" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={swissLabTestTubes} alt="Swiss Lab specimen tube rack" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={emcCare3} alt="Swiss Lab barcoded patient sample" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={swissLab3} alt="Swiss Lab patient reception" loading="lazy" className="col-span-2 w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={emcCare1} alt="Swiss Lab microscope close-up" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+            </div>
           </motion.div>
         </div>
       </section>
