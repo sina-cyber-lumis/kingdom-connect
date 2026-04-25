@@ -896,12 +896,21 @@ const Healthcare = () => {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="mt-10 grid grid-cols-2 md:grid-cols-4 gap-4"
+            className="mt-10"
           >
-            <img src={emcClinical1} alt="Swiss Lab laboratory workbench with microscope and incubator" loading="lazy" className="w-full h-48 md:h-56 object-cover rounded-xl shadow-card" />
-            <img src={emcCare2} alt="Swiss Lab technician handling diagnostic sample" loading="lazy" className="w-full h-48 md:h-56 object-cover rounded-xl shadow-card" />
-            <img src={emcCare3} alt="Swiss Lab patient sample with barcode tracking" loading="lazy" className="w-full h-48 md:h-56 object-cover rounded-xl shadow-card" />
-            <img src={swissLab2} alt="Swiss Lab radiology suite" loading="lazy" className="w-full h-48 md:h-56 object-cover rounded-xl shadow-card" />
+            <p className="text-accent font-semibold tracking-wider uppercase text-sm mb-4">Diagnostic Capabilities</p>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+              <img src={swissLabBiosafetyBench} alt="Swiss Lab biosafety cabinet workstation" loading="lazy" className="col-span-2 md:col-span-2 w-full h-56 md:h-64 object-cover rounded-xl shadow-card" />
+              <img src={swissLabMicroscopy} alt="Swiss Lab technician performing microscopy analysis" loading="lazy" className="w-full h-56 md:h-64 object-cover rounded-xl shadow-card" />
+              <img src={emcClinical1} alt="Swiss Lab incubator and microscope workbench" loading="lazy" className="w-full h-56 md:h-64 object-cover rounded-xl shadow-card" />
+              <img src={swissLabSampleCollection} alt="Swiss Lab patient sample collection" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={swissLabPathologySlides} alt="Swiss Lab pathology slide rack" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={emcCare2} alt="Swiss Lab technician handling diagnostic specimen" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={swissLabTestTubes} alt="Swiss Lab specimen tube rack" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={emcCare3} alt="Swiss Lab barcoded patient sample" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={swissLab3} alt="Swiss Lab patient reception" loading="lazy" className="col-span-2 w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+              <img src={emcCare1} alt="Swiss Lab microscope close-up" loading="lazy" className="w-full h-44 md:h-52 object-cover rounded-xl shadow-card" />
+            </div>
           </motion.div>
         </div>
       </section>
